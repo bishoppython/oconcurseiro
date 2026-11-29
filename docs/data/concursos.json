@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T01:54:37+00:00",
+ "atualizado": "2026-11-29T17:25:18+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -36,6 +36,38 @@
  },
  "falhas": [],
  "concursos": [
+  {
+   "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
+   "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
+   "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
+   "vagas": 27279,
+   "vagas_texto": "27279",
+   "salario_max": 4370.0,
+   "cargos": "Recenseador",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-11-30",
+   "inscricao_texto": "Prorrogado até 30/11/2026",
+   "publicado": null,
+   "nacional": true,
+   "ufs": [
+    "br"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL RETIFICADO Nº 03/2026",
+    "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3/2026",
+    "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-11-26",
+   "tags": [
+    "Nacional",
+    "Fundamental",
+    "Temporario"
+   ]
+  },
   {
    "orgao": "Ministério da Saúde",
    "titulo": "SAA MS abre processo seletivo com salários de até R$ 10.354,29",
@@ -815,9 +847,9 @@
    "cargos": "Enfermeiro, Analista de Sistemas Júnior, Médico",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-11-29",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-08",
-   "inscricao_texto": "29/11 a 08/12/2026",
+   "inscricao_texto": "08/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -1149,39 +1181,6 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura da Estância Balneária de Itanhaém",
-   "titulo": "Prefeitura de Itanhaém - SP abre processos seletivos para níveis fundamental e médio",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itanhaem-sp-abre-processos-seletivos-para-niveis-fundamental-e-medio",
-   "vagas": 33,
-   "vagas_texto": "33",
-   "salario_max": 2662.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-28",
-   "inscricao_texto": "28/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLICADO Nº 03/2026",
-    "EDITAL DE PROCESSO SELETIVO SIMPLICADO Nº 04/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-27",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Medio",
-    "Prefeitura",
-    "Temporario"
    ]
   },
   {
@@ -3851,36 +3850,6 @@
   },
   {
    "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-   "titulo": "Mobi-Rio - RJ abre processo seletivo com 45 vagas para motorista de articulado",
-   "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-45-vagas-para-motorista-de-articulado",
-   "vagas": 45,
-   "vagas_texto": "45",
-   "salario_max": 4310.48,
-   "cargos": "Motorista de articulado",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-28",
-   "inscricao_texto": "28/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rj"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 025/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-28",
-   "tags": [
-    "RJ",
-    "Fundamental",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
    "titulo": "Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron",
    "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
    "vagas": 100,
@@ -6025,6 +5994,40 @@
     "Fundamental",
     "Superior",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Recreio",
+   "titulo": "Prefeitura de Recreio - MG abre processo seletivo para Monitor Escolar e Motorista",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-recreio-mg-abre-processo-seletivo-para-monitor-escolar-e-motorista",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 1735.35,
+   "cargos": "Monitor Escolar, Motorista",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-10",
+   "inscricao_fim": "2026-12-16",
+   "inscricao_texto": "10 a 16/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-11-29",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -9514,39 +9517,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Armazém",
-   "titulo": "Prefeitura de Armazém - SC abre processo seletivo para cadastro de reserva",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-armazem-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 4674.45,
-   "cargos": "Auxiliar de Serviços Gerais, Professor",
-   "escolaridade": "Fundamental / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-28",
-   "inscricao_texto": "28/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-29",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Superior",
-    "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Arroio Trinta",
    "titulo": "Prefeitura de Arroio Trinta - SC abre processos seletivos com salários de até R$ 7.221,38",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
@@ -10773,44 +10743,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Nova Trento",
-   "titulo": "Prefeitura de Nova Trento - SC abre três processos seletivos para diversas áreas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-trento-sc-abre-tres-processos-seletivos-para-diversas-areas",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 14189.97,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-28",
-   "inscricao_texto": "28/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 001/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 002/2026 - SECRETARIA DE EDUCAÇÃO",
-    "EDITAL DE PROCESSO SELETIVO Nº 003/2026 DEMAIS SECRETARIAS",
-    "EDITAL RETIFICADO Nº 003/2026",
-    "RETIFICAÇÃO Nº 01/2026 - PROCESSO SELETIVO PÚBLICO Nº 003/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-29",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Nova Veneza",
    "titulo": "Município de Nova Veneza - SC abre processo seletivo para a Secretaria de Educação",
    "link": "https://www.pciconcursos.com.br/noticias/municipio-de-nova-veneza-sc-abre-processo-seletivo-para-a-secretaria-de-educacao",
@@ -11406,38 +11338,6 @@
     "Educacao",
     "Prefeitura",
     "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Tijucas",
-   "titulo": "Prefeitura de Tijucas - SC abre concurso público com vagas para a educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tijucas-sc-abre-concurso-publico-com-vagas-para-a-educacao",
-   "vagas": 250,
-   "vagas_texto": "250",
-   "salario_max": 3847.97,
-   "cargos": "Professor Nível II, Auxiliar de Sala, Auxiliar de Vida Escolar",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-13",
-   "inscricao_texto": "13/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 02/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-28",
-   "tags": [
-    "SC",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Prefeitura"
    ]
   },
   {
@@ -13880,38 +13780,6 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-   "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
-   "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-   "vagas": 27279,
-   "vagas_texto": "27279",
-   "salario_max": 4370.0,
-   "cargos": "Recenseador",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-30",
-   "inscricao_texto": "Prorrogado até 30/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ba"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL RETIFICADO Nº 03/2026",
-    "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3/2026",
-    "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-11-26",
-   "tags": [
-    "BA",
-    "Fundamental",
-    "Temporario"
    ]
   },
   {
