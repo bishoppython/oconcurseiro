@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T02:05:21+00:00",
+ "atualizado": "2026-12-06T17:38:51+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -849,9 +849,9 @@
    "cargos": "Fonoaudiólogo",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-06",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "06 a 15/12/2026",
+   "inscricao_texto": "15/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -3873,36 +3873,6 @@
     "Medio",
     "Superior",
     "Educacao"
-   ]
-  },
-  {
-   "orgao": "CMTC - Companhia Municipal de Transportes Coletivos",
-   "titulo": "Mobi-Rio - RJ abre processo seletivo com 100 vagas para motorista Padron",
-   "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
-   "vagas": 100,
-   "vagas_texto": "100",
-   "salario_max": 3592.09,
-   "cargos": "Motorista",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rj"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 026/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-06",
-   "tags": [
-    "RJ",
-    "Fundamental",
-    "Temporario"
    ]
   },
   {
@@ -7581,9 +7551,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-06",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-06",
-   "inscricao_texto": "06/12/2026 a 06/01/2027",
+   "inscricao_texto": "06/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -9862,43 +9832,6 @@
    ]
   },
   {
-   "orgao": "CEPON - Centro de Pesquisas Oncológicas",
-   "titulo": "FAHECE - SC anuncia processos seletivos para o CEPON com ganhos de até R$ 5.225,66",
-   "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-anuncia-processos-seletivos-para-o-cepon-com-ganhos-de-ate-5225",
-   "vagas": 4,
-   "vagas_texto": "4",
-   "salario_max": 5225.66,
-   "cargos": "Assistente Administrativo I, Enfermeiro I, Técnico de Enfermagem I",
-   "escolaridade": "Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 604/26",
-    "EDITAL DE PROCESSO SELETIVO Nº 605/26",
-    "EDITAL DE PROCESSO SELETIVO Nº 606/26",
-    "EDITAL DE PROCESSO SELETIVO Nº 610/26"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-04",
-   "tags": [
-    "SC",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Saude",
-    "Administrativo",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "CIM-AMFRI - Consórcio Intermunicipal Multifinalitário da Região da AMFRI",
    "titulo": "CIM-AMFRI - SC abre processo seletivo para profissionais de nível superior",
    "link": "https://www.pciconcursos.com.br/noticias/cim-amfri-sc-abre-processo-seletivo-para-profissionais-de-nivel-superior",
@@ -10114,40 +10047,6 @@
     "SC",
     "Medio",
     "Administrativo",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "Hospital e Maternidade Santo Antônio",
-   "titulo": "Hospital e Maternidade Santo Antônio - SC abre processo seletivo com 21 vagas e cadastro de reserva",
-   "link": "https://www.pciconcursos.com.br/noticias/hospital-e-maternidade-santo-antonio-sc-abre-processo-seletivo-com-21-vagas-e-cadastro-de-reserva",
-   "vagas": 21,
-   "vagas_texto": "21",
-   "salario_max": 8492.43,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 07/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-06",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Saude",
     "Temporario"
    ]
   },
@@ -11075,41 +10974,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Lebon Régis e Secretaria Municipal de Educação",
-   "titulo": "Prefeitura de Lebon Régis - SC abre seleções com 85 vagas e salários de até R$ 24,4 mil",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lebon-regis-sc-abre-selecoes-com-85-vagas-e-salarios-de-ate-24-4-mil",
-   "vagas": 85,
-   "vagas_texto": "85",
-   "salario_max": 24488.28,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 05/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 06/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-06",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Educacao",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Macieira",
    "titulo": "Prefeitura de Macieira - SC abre processo seletivo com 15 vagas e salários de até R$ 24.960,42",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-macieira-sc-abre-processo-seletivo-com-15-vagas-e-salarios-de-ate-24960",
@@ -11745,38 +11609,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Urussanga",
-   "titulo": "Prefeitura de Urussanga - SC abre seleção para cadastro de reserva na educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-urussanga-sc-abre-selecao-para-cadastro-de-reserva-na-educacao",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 5685.6,
-   "cargos": "Assistente de Sala da Educação Infantil, Auxiliar de Sala, Professor de AEE",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-03",
-   "tags": [
-    "SC",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Vargem",
    "titulo": "Prefeitura de Vargem - SC abre concurso com 70 vagas e salários de até R$ 24 mil",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-sc-abre-concurso-com-70-vagas-e-salarios-de-ate-24-mil",
@@ -11870,41 +11702,6 @@
     "SC",
     "Fundamental",
     "Medio",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura do Município de Rio Rufino",
-   "titulo": "Prefeitura de Rio Rufino - SC abre seleções para cadastro de reserva em diversas áreas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-rufino-sc-abre-selecoes-para-cadastro-de-reserva-em-diversas-areas",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 5339.5,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 01/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 02/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 03/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-03",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
     "Superior",
     "Prefeitura"
    ]
@@ -15227,38 +15024,6 @@
    ]
   },
   {
-   "orgao": "Câmara de Petrolina",
-   "titulo": "Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
-   "vagas": 17,
-   "vagas_texto": "17",
-   "salario_max": 8561.42,
-   "cargos": "Analista Legislativo, Procurador, Técnico Legislativo",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-05",
-   "inscricao_texto": "05/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-03",
-   "tags": [
-    "PE",
-    "Medio",
-    "Superior",
-    "Juridico",
-    "Legislativo"
-   ]
-  },
-  {
    "orgao": "PC - Polícia Civil",
    "titulo": "Secretaria de Defesa Social e de Administração - PE retificam concurso para a Polícia Civil",
    "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-defesa-social-e-de-administracao-pe-retificam-concurso-para-a-policia-civil",
@@ -15351,6 +15116,38 @@
     "Fundamental",
     "Medio",
     "Superior",
+    "Legislativo"
+   ]
+  },
+  {
+   "orgao": "Câmara de Petrolina",
+   "titulo": "Câmara de Petrolina - PE abre concurso público com salários de até R$ 8.561,42",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-petrolina-pe-abre-concurso-publico-com-salarios-de-ate-8561",
+   "vagas": 17,
+   "vagas_texto": "17",
+   "salario_max": 8561.42,
+   "cargos": "Analista Legislativo, Procurador, Técnico Legislativo",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-05",
+   "inscricao_texto": "05/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-03",
+   "tags": [
+    "PE",
+    "Medio",
+    "Superior",
+    "Juridico",
     "Legislativo"
    ]
   },
