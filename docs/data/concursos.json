@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:10:12+00:00",
+ "atualizado": "2026-12-16T04:08:49+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -71,6 +71,37 @@
    ]
   },
   {
+   "orgao": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
+   "titulo": "AgSUS - Brasil: processo seletivo oferece 500 vagas imediatas para médicos com salários de R$ 15.750,00",
+   "link": "https://www.pciconcursos.com.br/noticias/agsus-brasil-processo-seletivo-oferece-500-vagas-imediatas-para-medicos-com-salarios-de-15750",
+   "vagas": 500,
+   "vagas_texto": "500",
+   "salario_max": 15750.0,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-04",
+   "inscricao_texto": "04/01/2027",
+   "publicado": null,
+   "nacional": true,
+   "ufs": [
+    "br"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "Nacional",
+    "Superior",
+    "Saude",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "APS - Associação das Pioneiras Sociais",
    "titulo": "Associação das Pioneiras Sociais abre processo seletivo para analista de tecnologia da informação",
    "link": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
@@ -93,74 +124,12 @@
     "EDITAL Nº 13/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "Nacional",
     "Superior",
     "TI",
     "Temporario"
-   ]
-  },
-  {
-   "orgao": "IBGE - Fundação Instituto Brasileiro de Geografia e Estatística",
-   "titulo": "IBGE abre processo seletivo com 27.279 vagas para recenseador",
-   "link": "https://www.pciconcursos.com.br/noticias/ibge-abre-processo-seletivo-com-27279-vagas-para-recenseador",
-   "vagas": 27279,
-   "vagas_texto": "27279",
-   "salario_max": 4370.0,
-   "cargos": "Recenseador",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-30",
-   "inscricao_texto": "Prorrogado até 30/11/2026",
-   "publicado": null,
-   "nacional": true,
-   "ufs": [
-    "br"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL RETIFICADO Nº 03/2026",
-    "RETIFICAÇÃO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO DO IBGE Nº 3/2026",
-    "PRORROGAÇÃO DO PRAZO DAS INSCRIÇÕES"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "Nacional",
-    "Fundamental",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "IFPE - Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco",
-   "titulo": "IFPE - PE abre seleção com 10 vagas e reserva para tutores da UAB",
-   "link": "https://www.pciconcursos.com.br/noticias/ifpe-pe-abre-selecao-com-10-vagas-e-reserva-para-tutores-da-uab",
-   "vagas": 10,
-   "vagas_texto": "10",
-   "salario_max": 1100.0,
-   "cargos": "Tutor",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 50"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "PE",
-    "Superior",
-    "Educacao"
    ]
   },
   {
@@ -256,41 +225,6 @@
     "Medio",
     "Policial",
     "Militar"
-   ]
-  },
-  {
-   "orgao": "Prefeitura da Estância Turística de Guaratinguetá",
-   "titulo": "Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540",
-   "vagas": 107,
-   "vagas_texto": "107",
-   "salario_max": 18540.71,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001/2026",
-    "RERRATIFICAÇÃO Nº 01 DO CONCURSO PÚBLICO Nº 001/2026",
-    "RERRATIFICAÇÃO Nº 02 DO CONCURSO PÚBLICO Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura"
    ]
   },
   {
@@ -413,7 +347,7 @@
     "ADIAMENTO DO INÍCIO DO PERÍODO DE INSCRIÇÕES - CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
@@ -474,7 +408,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -505,7 +439,7 @@
     "EDITAL DE ABERTURA DE INSCRIÇÕES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -554,13 +488,13 @@
    "link": "https://www.pciconcursos.com.br/noticias/cetesb-sp-abre-concursos-publicos-para-diversos-cargos",
    "vagas": 107,
    "vagas_texto": "107",
-   "salario_max": 8971.98,
+   "salario_max": 12023.52,
    "cargos": "Vários Cargos",
    "escolaridade": "Médio / Técnico / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-14",
-   "inscricao_texto": "14/12/2026",
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -612,6 +546,71 @@
    ]
   },
   {
+   "orgao": "COMAER - Comando da Aeronáutica",
+   "titulo": "Comando da Aeronáutica - SP: Processo seletivo abre 173 vagas para sargentos na EEAR",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear",
+   "vagas": 173,
+   "vagas_texto": "173",
+   "salario_max": null,
+   "cargos": "Sargento da Aeronáutica",
+   "escolaridade": "Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "INSTRUÇÕES ESPECÍFICAS PARA O EXAME DE ADMISSÃO AO ESTÁGIO DE ADAPTAÇÃO À GRADUAÇÃO DE SARGENTO DA AERONÁUTICA DO ANO DE 2028"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Medio",
+    "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "CONISCA - Consórcio Intermunicipal de Saúde do Circuito das Águas",
+   "titulo": "CONISCA - SP abre seleção pública com 25 vagas para níveis fundamental, médio, técnico e superior",
+   "link": "https://www.pciconcursos.com.br/noticias/conisca-sp-abre-selecao-publica-com-25-vagas-para-niveis-fundamental-medio-tecnico-e-superior",
+   "vagas": 25,
+   "vagas_texto": "25",
+   "salario_max": 5390.02,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "21/12/2026 a 03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
    "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
    "titulo": "FAMESP - SP abre processos seletivos para médicos e psicólogos",
    "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-e-psicologos",
@@ -644,18 +643,18 @@
    ]
   },
   {
-   "orgao": "Famesp - Fundação para o Desenvolvimento Médico e Hospitalar",
-   "titulo": "Famesp - SP abre vaga para fonoaudiólogo com salário de R$ 2.923,97",
-   "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-vaga-para-fonoaudiologo-com-salario-de-2923",
-   "vagas": 1,
-   "vagas_texto": "1",
-   "salario_max": 2923.97,
-   "cargos": "Fonoaudiólogo",
-   "escolaridade": "Superior",
+   "orgao": "FAMESP - Fundação para o Desenvolvimento Médico e Hospitalar",
+   "titulo": "FAMESP - SP abre oito processos seletivos com salários de até R$ 6.577,10 em Bauru e Botucatu",
+   "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-oito-processos-seletivos-com-salarios-de-ate-6577-em-bauru-e-botucatu",
+   "vagas": 8,
+   "vagas_texto": "8",
+   "salario_max": 6577.1,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
    "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
+   "inscricao_inicio": "2026-12-18",
+   "inscricao_fim": "2026-12-27",
+   "inscricao_texto": "18 a 27/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -663,14 +662,70 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 332/2026"
+    "EDITAL Nº 338/2026",
+    "EDITAL Nº 335/2026",
+    "EDITAL Nº 336/2026",
+    "EDITAL Nº 337/2026",
+    "EDITAL Nº 358/2026",
+    "EDITAL Nº 359/2026",
+    "EDITAL Nº 360/2026",
+    "EDITAL Nº 361/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Saude",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Famesp - Fundação para o Desenvolvimento Médico e Hospitalar",
+   "titulo": "Famesp - SP abre processos seletivos para médicos com salários de até R$ 4.934,38 em Bauru",
+   "link": "https://www.pciconcursos.com.br/noticias/famesp-sp-abre-processos-seletivos-para-medicos-com-salarios-de-ate-4934-em-bauru",
+   "vagas": 10,
+   "vagas_texto": "10",
+   "salario_max": 4934.38,
+   "cargos": "Médico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-18",
+   "inscricao_fim": "2026-12-27",
+   "inscricao_texto": "18 a 27/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 357/2026",
+    "EDITAL Nº 356/2026",
+    "EDITAL Nº 355/2026",
+    "EDITAL Nº 354/2026",
+    "EDITAL Nº 353/2026",
+    "EDITAL Nº 352/2026",
+    "EDITAL Nº 351/2026",
+    "EDITAL Nº 350/2026",
+    "EDITAL Nº 349/2026",
+    "EDITAL Nº 348/2026",
+    "FAMESP 347 PS",
+    "FAMESP 346 PS",
+    "FAMESP 345 PS",
+    "FAMESP 344 PS",
+    "FAMESP 341 PS",
+    "FAMESP 340 PS"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
-    "Saude"
+    "Saude",
+    "Temporario"
    ]
   },
   {
@@ -711,6 +766,37 @@
    ]
   },
   {
+   "orgao": "FAUSCS - Fundação de Apoio à Universidade Municipal de São Caetano do Sul",
+   "titulo": "FAUSCS - SP abre seleção para Auxiliar de Médico Veterinário com 10 vagas em cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/fauscs-sp-abre-selecao-para-auxiliar-de-medico-veterinario-com-10-vagas-em-cadastro-reserva",
+   "vagas": 10,
+   "vagas_texto": "10",
+   "salario_max": 2601.0,
+   "cargos": "Auxiliar de Médico Veterinário",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 012/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Medio",
+    "Saude",
+    "Educacao"
+   ]
+  },
+  {
    "orgao": "FCAT - Faculdade de Ciências Agrárias e Tecnológicas da Universidade Estadual Paulista (Unesp)",
    "titulo": "Unesp Dracena - SP abre concurso público com salário de R$ 6.537,74 para nível médio",
    "link": "https://www.pciconcursos.com.br/noticias/unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio",
@@ -720,9 +806,9 @@
    "cargos": "Assistente Administrativo II",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-26",
-   "inscricao_texto": "16/12/2026 a 26/01/2027",
+   "inscricao_texto": "26/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -972,9 +1058,9 @@
    "cargos": "Técnico em Radiologia",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-26",
-   "inscricao_texto": "16/12/2026 a 26/01/2027",
+   "inscricao_texto": "26/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -1055,38 +1141,6 @@
    ]
   },
   {
-   "orgao": "IPREJUN - Instituto de Previdência do Município de Jundiaí",
-   "titulo": "IPREJUN de Jundiaí - SP abre concurso público com salários de até R$ 15.123,99",
-   "link": "https://www.pciconcursos.com.br/noticias/iprejun-de-jundiai-sp-abre-concurso-publico-com-salarios-de-ate-15123",
-   "vagas": 4,
-   "vagas_texto": "4",
-   "salario_max": 15123.99,
-   "cargos": "Assistente de Administração, Analista de Planejamento, Gestão e Orçamento",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 015"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Medio",
-    "Superior",
-    "Administrativo",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura da Estância Turística de Apiaí",
    "titulo": "Prefeitura de Apiaí - SP abre processo seletivo com 105 vagas para níveis médio",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-apiai-sp-abre-processo-seletivo-com-105-vagas-para-niveis-medio",
@@ -1109,7 +1163,7 @@
     "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -1151,6 +1205,41 @@
   },
   {
    "orgao": "Prefeitura da Estância Turística de Guaratinguetá",
+   "titulo": "Prefeitura de Guaratinguetá - SP abre concurso público com salários de até R$ 18.540,71",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540",
+   "vagas": 107,
+   "vagas_texto": "107",
+   "salario_max": 18540.71,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-15",
+   "inscricao_texto": "15/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 001/2026",
+    "RERRATIFICAÇÃO Nº 01 DO CONCURSO PÚBLICO Nº 001/2026",
+    "RERRATIFICAÇÃO Nº 02 DO CONCURSO PÚBLICO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-15",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura da Estância Turística de Guaratinguetá",
    "titulo": "Prefeitura de Guaratinguetá - SP abre processo seletivo com 33 vagas para profissionais da educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-processo-seletivo-com-33-vagas-para-profissionais-da-educacao",
    "vagas": 33,
@@ -1172,7 +1261,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 1/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
@@ -1239,7 +1328,7 @@
     "ERRATA Nº 002 AO EDITAL Nº 011/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -1322,9 +1411,9 @@
    "cargos": "Agente de Desenvolvimento Infantil",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-27",
-   "inscricao_texto": "16 a 27/12/2026",
+   "inscricao_texto": "27/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -1366,7 +1455,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -1412,6 +1501,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Borborema",
+   "titulo": "Prefeitura de Borborema - SP abre concurso com 29 vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-borborema-sp-abre-concurso-com-29-vagas",
+   "vagas": 29,
+   "vagas_texto": "29",
+   "salario_max": 11117.76,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-18",
+   "inscricao_texto": "18/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Campos do Jordão",
    "titulo": "Prefeitura de Campos do Jordão - SP abre seleção na Educação com salários de até R$ 8.172,78",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campos-do-jordao-sp-abre-selecao-na-educacao-com-salarios-de-ate-8172",
@@ -1447,36 +1569,6 @@
   },
   {
    "orgao": "Prefeitura de Capela do Alto",
-   "titulo": "Prefeitura de Capela do Alto - SP abre vagas para operador de máquina com salário de R$ 3.242,00",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-vagas-para-operador-de-maquina-com-salario-de-3242",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 3242.0,
-   "cargos": "Operador de máquina",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 010/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Capela do Alto",
    "titulo": "Prefeitura de Capela do Alto - SP abre concurso com vagas para professores e psicopedagogo",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-vagas-para-professores-e-psicopedagogo",
    "vagas": 4,
@@ -1499,7 +1591,7 @@
     "CRONOGRAMA DAS ATIVIDADES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
@@ -1626,7 +1718,7 @@
     "EDITAL DE ABERTURA DO PROCESSO SELETIVO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -1658,7 +1750,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -1708,9 +1800,9 @@
    "cargos": "Monitor da Casa da Criança e do Adolescente",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-27",
-   "inscricao_texto": "16 a 27/12/2026",
+   "inscricao_texto": "27/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -1817,7 +1909,7 @@
     "ANEXO I - CRONOGRAMA"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -1851,7 +1943,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -1917,7 +2009,7 @@
     "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Medio",
@@ -2242,7 +2334,7 @@
     "EDITAL Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -2381,39 +2473,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Leme",
-   "titulo": "Prefeitura de Leme - SP abre concurso público com salários de até R$ 13.359,44",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leme-sp-abre-concurso-publico-com-salarios-de-ate-13359",
-   "vagas": 29,
-   "vagas_texto": "29",
-   "salario_max": 13359.44,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-30",
-   "inscricao_texto": "30/11/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 02/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Mesópolis",
    "titulo": "Prefeitura de Mesópolis - SP abre concurso público com 52 vagas e salários de até R$ 5.167,48",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mesopolis-sp-abre-concurso-publico-com-52-vagas-e-salarios-de-ate-5167",
@@ -2510,6 +2569,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Nipoã",
+   "titulo": "Prefeitura de Nipoã - SP abre concurso público com salários de até R$ 5.331,62",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nipoa-sp-abre-concurso-publico-com-salarios-de-ate-5331",
+   "vagas": 9,
+   "vagas_texto": "9",
+   "salario_max": 5331.62,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-19",
+   "inscricao_fim": "2027-01-17",
+   "inscricao_texto": "19/12/2026 a 17/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA DAS INSCRIÇÕES DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Paraíso",
    "titulo": "Prefeitura de Paraíso - SP abre concurso com 57 vagas e salários de até R$ 13,9 mil",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-abre-concurso-com-57-vagas-e-salarios-de-ate-13-9-mil",
@@ -2565,7 +2657,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -2598,7 +2690,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
@@ -2956,7 +3048,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Superior",
@@ -3119,7 +3211,7 @@
     "EDITAL DE ABERTURA DE INSCRIÇÕES DO CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -3151,44 +3243,13 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
     "Medio",
     "Superior",
     "Saude",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Vargem Grande do Sul",
-   "titulo": "Prefeitura de Vargem Grande do Sul - SP abre concurso público com salários de até R$ 10.788,32",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-grande-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-10788",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 10788.32,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Medio",
-    "Superior",
     "Prefeitura"
    ]
   },
@@ -3321,37 +3382,6 @@
   },
   {
    "orgao": "Prefeitura do Município de Santana de Parnaíba",
-   "titulo": "Prefeitura de Santana de Parnaíba - SP abre concurso para vice-diretor de escola",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-vice-diretor-de-escola",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 6020.35,
-   "cargos": "Vice-Diretor de Escola",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 08/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Superior",
-    "Educacao",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura do Município de Santana de Parnaíba",
    "titulo": "Prefeitura de Santana de Parnaíba - SP abre concurso público com salários de R$ 3.587,62",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-publico-com-salarios-de-3587",
    "vagas": 24,
@@ -3404,7 +3434,7 @@
     "EDITAL DE ABERTURA DO CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -3435,7 +3465,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental",
@@ -3497,7 +3527,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SP",
     "Fundamental"
@@ -3549,9 +3579,9 @@
    "cargos": "Assistente Administrativo II",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-26",
-   "inscricao_texto": "16/12/2026 a 26/01/2027",
+   "inscricao_texto": "26/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -3712,8 +3742,8 @@
   },
   {
    "orgao": "Prefeitura de São Gonçalo",
-   "titulo": "São Gonçalo suspende cronograma da Guarda Nível II; Psicólogo recebe inscrições até 15/12",
-   "link": "https://www.pciconcursos.com.br/noticias/sao-goncalo-suspende-cronograma-da-guarda-nivel-ii-psicologo-recebe-inscricoes-ate-15-12",
+   "titulo": "São Gonçalo recebe inscrições para Guarda Nível II até 23/12",
+   "link": "https://www.pciconcursos.com.br/noticias/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12",
    "vagas": 101,
    "vagas_texto": "101",
    "salario_max": 4535.54,
@@ -3721,8 +3751,8 @@
    "escolaridade": "Médio / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "Prorrogado até 15/12/2026",
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "Prorrogado até 23/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -3740,12 +3770,11 @@
     "RETIFICAÇÃO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RJ",
     "Medio",
     "Superior",
-    "Saude",
     "Policial",
     "Prefeitura"
    ]
@@ -3773,7 +3802,7 @@
     "EDITAL NO 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RJ",
     "Medio",
@@ -3932,7 +3961,7 @@
     "ERRATA AO EDITAL Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RJ",
     "Fundamental",
@@ -3966,7 +3995,7 @@
     "RETIFICAÇÃO Nº 01 AO EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RJ",
     "Medio",
@@ -4068,6 +4097,98 @@
     "Medio",
     "Saude",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Saúde de Teresópolis",
+   "titulo": "Saúde de Teresópolis - RJ abre seleção com 560 vagas de nível superior",
+   "link": "https://www.pciconcursos.com.br/noticias/saude-de-teresopolis-rj-abre-selecao-com-560-vagas-de-nivel-superior",
+   "vagas": 560,
+   "vagas_texto": "560",
+   "salario_max": 13207.2,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-17",
+   "inscricao_texto": "17/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026",
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026 - REPUBLICAÇÃO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RJ",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
+   "orgao": "SEMAS - Secretaria Municipal de Desenvolvimento e Assistência Social de Rio das Ostras",
+   "titulo": "SEMAS de Rio das Ostras - RJ abre 27 vagas para Entrevistador Social",
+   "link": "https://www.pciconcursos.com.br/noticias/semas-de-rio-das-ostras-rj-abre-27-vagas-para-entrevistador-social",
+   "vagas": 27,
+   "vagas_texto": "27",
+   "salario_max": 1689.46,
+   "cargos": "Entrevistador Social",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-16",
+   "inscricao_texto": "Apenas dia 16/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 006"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RJ",
+    "Medio",
+    "Social"
+   ]
+  },
+  {
+   "orgao": "SEPM - Secretaria de Estado de Polícia Militar",
+   "titulo": "SEPM - RJ abre concurso público para o Curso de Formação de Oficiais da PMERJ",
+   "link": "https://www.pciconcursos.com.br/noticias/sepm-rj-abre-concurso-publico-para-o-curso-de-formacao-de-oficiais-da-pmerj",
+   "vagas": 100,
+   "vagas_texto": "100",
+   "salario_max": 11544.0,
+   "cargos": "Oficial do Quadro de Oficiais do Estado Maior",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-12",
+   "inscricao_texto": "12/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 90"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RJ",
+    "Superior",
+    "Policial",
+    "Militar"
    ]
   },
   {
@@ -4896,7 +5017,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 053/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Tecnico",
@@ -4958,7 +5079,7 @@
     "EDITAL Nº 1"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
@@ -5161,9 +5282,9 @@
    "cargos": "Médico, Médico Especialista",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-22",
-   "inscricao_texto": "16 a 22/12/2026",
+   "inscricao_texto": "22/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -5339,41 +5460,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Alvinópolis",
-   "titulo": "Prefeitura de Alvinópolis - MG publica retificações de concurso público com salários de até R$ 17.954,23",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alvinopolis-mg-publica-retificacoes-de-concurso-publico-com-salarios-de-ate-17954",
-   "vagas": 172,
-   "vagas_texto": "172",
-   "salario_max": 17954.23,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 1",
-    "RETIFICAÇÃO I",
-    "RETIFICAÇÃO II"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Antônio Prado de Minas",
    "titulo": "Prefeitura de Antônio Prado de Minas - MG prorroga inscrições de concurso público e exclui cargo",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-prado-de-minas-mg-prorroga-inscricoes-de-concurso-publico-e-exclui-cargo",
@@ -5429,7 +5515,7 @@
     "EDITAL Nº 01"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
@@ -5462,7 +5548,7 @@
     "EDITAL Nº 02"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Superior",
@@ -5529,7 +5615,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Superior",
@@ -5837,9 +5923,9 @@
    "cargos": "Neuropsicopedagogo, Tradutor Intérprete de Libras",
    "escolaridade": "Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-21",
-   "inscricao_texto": "16 a 21/12/2026",
+   "inscricao_texto": "21/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -5894,6 +5980,37 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Guarda-Mor",
+   "titulo": "Prefeitura de Guarda-Mor - MG abre seleção para Psicopedagogo de Apoio à Educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarda-mor-mg-abre-selecao-para-psicopedagogo-de-apoio-a-educacao",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 3519.86,
+   "cargos": "Psicopedagogo de Apoio à Educação",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-16",
+   "inscricao_texto": "16/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 004/2027"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Guaxupé",
    "titulo": "Prefeitura de Guaxupé - MG abre processo seletivo para Médico do Trabalho",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaxupe-mg-abre-processo-seletivo-para-medico-do-trabalho",
@@ -5923,132 +6040,6 @@
     "Saude",
     "Prefeitura",
     "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Guiricema",
-   "titulo": "Prefeitura de Guiricema - MG abre seleção para cadastro reserva em diversas áreas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiricema-mg-abre-selecao-para-cadastro-reserva-em-diversas-areas",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 3629.38,
-   "cargos": "Assistente Social Educacional, Nutricionista, Atendente de Consultório Dentário",
-   "escolaridade": "Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 034/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "MG",
-    "Tecnico",
-    "Superior",
-    "Saude",
-    "Social",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Guiricema",
-   "titulo": "Prefeitura de Guiricema - MG abre seleção para Auxiliar de Serviços Gerais e Pedreiro",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiricema-mg-abre-selecao-para-auxiliar-de-servicos-gerais-e-pedreiro",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 1814.68,
-   "cargos": "Auxiliar de Serviços Gerais, Pedreiro",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 33/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Guiricema",
-   "titulo": "Prefeitura de Guiricema - MG abre processo seletivo para Educador Físico",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiricema-mg-abre-processo-seletivo-para-educador-fisico",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 2303.27,
-   "cargos": "Educador Físico",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 31/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "MG",
-    "Superior",
-    "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Guiricema",
-   "titulo": "Prefeitura de Guiricema - MG abre seleção para Agente Comunitário de Saúde",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guiricema-mg-abre-selecao-para-agente-comunitario-de-saude",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 3242.0,
-   "cargos": "Agente Comunitário de Saúde",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 032/2024"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "MG",
-    "Medio",
-    "Saude",
-    "Prefeitura"
    ]
   },
   {
@@ -6220,9 +6211,9 @@
    "cargos": "Motorista, Agente de Serviços Gerais",
    "escolaridade": "Fundamental",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-22",
-   "inscricao_texto": "16 a 22/12/2026",
+   "inscricao_texto": "22/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -6237,6 +6228,37 @@
    "tags": [
     "MG",
     "Fundamental",
+    "Saude",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Japaraíba",
+   "titulo": "Prefeitura de Japaraíba - MG abre vaga para farmacêutico com jornada de 40 horas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-japaraiba-mg-abre-vaga-para-farmaceutico-com-jornada-de-40-horas",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 3492.02,
+   "cargos": "Farmacêutico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-18",
+   "inscricao_texto": "18/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Superior",
     "Saude",
     "Prefeitura"
    ]
@@ -6264,7 +6286,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
@@ -6283,9 +6305,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-18",
-   "inscricao_texto": "16/12/2026 a 18/01/2027",
+   "inscricao_texto": "18/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -6392,43 +6414,11 @@
     "EDITAL SMAS Nº 010/2026 E ANEXO I - RECORTE DO DIÁRIO OFICIAL"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Superior",
     "Saude",
-    "Social",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Leopoldina",
-   "titulo": "Prefeitura de Leopoldina - MG abre seleção com 8 vagas e cadastro reserva na assistência social",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leopoldina-mg-abre-selecao-com-8-vagas-e-cadastro-reserva-na-assistencia-social",
-   "vagas": 8,
-   "vagas_texto": "8",
-   "salario_max": 2060.32,
-   "cargos": "Oficial de Serviços Administrativos Oficial Administrativo, Entrevistador/Cadastrador",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 009/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "MG",
-    "Medio",
-    "Administrativo",
     "Social",
     "Prefeitura"
    ]
@@ -6501,6 +6491,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Mantena",
+   "titulo": "Prefeitura de Mantena - MG abre processo seletivo com 54 vagas para a educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mantena-mg-abre-processo-seletivo-com-54-vagas-para-a-educacao",
+   "vagas": 54,
+   "vagas_texto": "54",
+   "salario_max": 3053.28,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-17",
+   "inscricao_texto": "17/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Monte Belo",
    "titulo": "Prefeitura de Monte Belo - MG abre processo seletivo para formação de cadastro reserva",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-belo-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva",
@@ -6554,11 +6578,43 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 013/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
     "Saude",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Monte Sião",
+   "titulo": "Prefeitura de Monte Sião - MG abre processo seletivo para cadastro reserva em 9 cargos",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-monte-siao-mg-abre-processo-seletivo-para-cadastro-reserva-em-9-cargos",
+   "vagas": 9,
+   "vagas_texto": "9",
+   "salario_max": 4381.02,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-22",
+   "inscricao_texto": "22/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Superior",
     "Prefeitura",
     "Temporario"
    ]
@@ -6681,7 +6737,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
@@ -6745,7 +6801,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Fundamental",
@@ -6856,40 +6912,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Pimenta",
-   "titulo": "Prefeitura de Pimenta - MG abre processo seletivo com 101 vagas na área da educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pimenta-mg-abre-processo-seletivo-com-101-vagas-na-area-da-educacao",
-   "vagas": 101,
-   "vagas_texto": "101",
-   "salario_max": 2372.48,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Piranguçu",
    "titulo": "Prefeitura de Piranguçu - MG abre processo seletivo para cadastro de reserva em diversas áreas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirangucu-mg-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
@@ -6909,10 +6931,11 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 005/2026"
+    "EDITAL Nº 005/2026",
+    "ERRATA Nº 01 - EDITAL Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Fundamental",
@@ -6932,9 +6955,9 @@
    "cargos": "Professor de Educação Infantil, Professor de Educação Básica, Especialista em Educação Básica",
    "escolaridade": "Médio / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-29",
-   "inscricao_texto": "16 a 29/12/2026",
+   "inscricao_texto": "29/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -7052,6 +7075,38 @@
     "Fundamental",
     "Medio",
     "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Rochedo de Minas",
+   "titulo": "Prefeitura de Rochedo de Minas - MG abre processo seletivo para Auxiliar de Serviços da Educação I",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rochedo-de-minas-mg-abre-processo-seletivo-para-auxiliar-de-servicos-da-educacao-i",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 1621.0,
+   "cargos": "Auxiliar de Serviços da Educação I",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "21 a 23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 09/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Medio",
     "Educacao",
     "Prefeitura",
     "Temporario"
@@ -7190,6 +7245,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de São Félix de Minas",
+   "titulo": "Prefeitura de São Félix de Minas - MG abre processo seletivo para diversos cargos com salários de até R$ 3.328,28",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-felix-de-minas-mg-abre-processo-seletivo-para-diversos-cargos-com-salarios-de-ate-3328",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 3328.28,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-17",
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "17 a 23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de São João do Paraíso",
    "titulo": "Prefeitura de São João do Paraíso - MG abre processo seletivo para a Educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-abre-processo-seletivo-para-a-educacao",
@@ -7212,13 +7301,47 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Fundamental",
     "Medio",
     "Superior",
     "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de São José da Barra",
+   "titulo": "Prefeitura de São José da Barra - MG abre processo seletivo para as áreas de educação e administrativa",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-barra-mg-abre-processo-seletivo-para-as-areas-de-educacao-e-administrativa",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 4315.5,
+   "cargos": "Secretário(a) Escolar, Professor(a)",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-18",
+   "inscricao_texto": "18/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 006/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Administrativo",
     "Prefeitura",
     "Temporario"
    ]
@@ -7507,7 +7630,7 @@
     "EDITAL DE PROCESSO SELETIVO N. 006/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
@@ -7527,9 +7650,9 @@
    "cargos": "Técnico Médio, Psicólogo, Assistente Social",
    "escolaridade": "Médio / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-17",
-   "inscricao_texto": "16 a 17/12/2026",
+   "inscricao_texto": "17/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -7672,12 +7795,74 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 10/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Medio",
     "Fiscal",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de São Lourenço",
+   "titulo": "SAAE de São Lourenço - MG abre processo seletivo com salários de R$ 4.004,17",
+   "link": "https://www.pciconcursos.com.br/noticias/saae-de-sao-lourenco-mg-abre-processo-seletivo-com-salarios-de-4004",
+   "vagas": 3,
+   "vagas_texto": "3",
+   "salario_max": 4004.17,
+   "cargos": "Operador de ETA",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-28",
+   "inscricao_texto": "28/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Medio",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Educação de Eugenópolis",
+   "titulo": "Secretaria Municipal de Educação de Eugenópolis - MG abre seleção para profissionais de ensino",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-eugenopolis-mg-abre-selecao-para-profissionais-de-ensino",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-17",
+   "inscricao_texto": "Reaberto até 17/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2027",
+    "RETIFICAÇÃO Nº 02 AO EDITAL Nº 01/2027"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Superior",
+    "Educacao"
    ]
   },
   {
@@ -7738,7 +7923,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 13/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MG",
     "Fundamental",
@@ -7812,39 +7997,6 @@
     "MG",
     "Superior",
     "Educacao"
-   ]
-  },
-  {
-   "orgao": "Secretaria Municipal de Educação, Esporte e Lazer de Ituiutaba",
-   "titulo": "Secretaria Municipal de Educação de Ituiutaba - MG abre 194 vagas em processo seletivo",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-ituiutaba-mg-abre-194-vagas-em-processo-seletivo",
-   "vagas": 194,
-   "vagas_texto": "194",
-   "salario_max": 3913.2,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Temporario"
    ]
   },
   {
@@ -7942,34 +8094,33 @@
    ]
   },
   {
-   "orgao": "Câmara de Aracruz",
-   "titulo": "Câmara de Aracruz - ES abre concurso público com salários de até R$ 6.614,93",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-aracruz-es-abre-concurso-publico-com-salarios-de-ate-6614",
-   "vagas": 9,
-   "vagas_texto": "9",
-   "salario_max": 6614.93,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
+   "orgao": "Semusa - Secretaria Municipal de Saúde de Divinópolis",
+   "titulo": "Secretaria Municipal de Saúde de Divinópolis - MG abre seleção para cirurgiões-dentistas",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-divinopolis-mg-abre-selecao-para-cirurgioes-dentistas",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2822.52,
+   "cargos": "Cirurgião Dentista",
+   "escolaridade": "Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-11-30",
-   "inscricao_texto": "30/11/2026",
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "23/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
-    "es"
+    "mg"
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE CONCURSO PÚBLICO - Nº 01/2026"
+    "EDITAL Nº 12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
-    "ES",
-    "Medio",
+    "MG",
     "Superior",
-    "Legislativo"
+    "Saude"
    ]
   },
   {
@@ -8000,6 +8151,136 @@
     "ES",
     "Superior",
     "Legislativo"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Afonso Cláudio",
+   "titulo": "Prefeitura de Afonso Cláudio - ES abre seleção para cadastro reserva em diversos cargos",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-afonso-claudio-es-abre-selecao-para-cadastro-reserva-em-diversos-cargos",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 2762.49,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 005/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Fundamental",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Anchieta",
+   "titulo": "Prefeitura de Anchieta - ES abre concurso com salários de até R$ 14.000,00",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-salarios-de-ate-14000",
+   "vagas": 25,
+   "vagas_texto": "25",
+   "salario_max": 14000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "Prorrogado até 21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 003/2026",
+    "1ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 003/2026",
+    "2ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 003/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Anchieta",
+   "titulo": "Prefeitura de Anchieta - ES abre concurso com ganhos de até R$ 7.362,50",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anchieta-es-abre-concurso-com-ganhos-de-ate-7362",
+   "vagas": 33,
+   "vagas_texto": "33",
+   "salario_max": 7362.5,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "Prorrogado até 21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 002/2026",
+    "RETIFICAÇÃO - CONCURSO PÚBLICO Nº 002/2026",
+    "2ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 002/2026",
+    "3ª RETIFICAÇÃO - CONCURSO PÚBLICO Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Aracruz",
+   "titulo": "Prefeitura de Aracruz - ES reabre seleção para guarda-vidas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aracruz-es-reabre-selecao-para-guarda-vidas",
+   "vagas": 35,
+   "vagas_texto": "35",
+   "salario_max": 2181.48,
+   "cargos": "Guarda-Vidas",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "Reaberto até 21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 006/2026",
+    "REABERTURA DAS INSCRIÇÕES Nº 01/2026 E CRONOGRAMA"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Fundamental",
+    "Prefeitura"
    ]
   },
   {
@@ -8037,6 +8318,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Castelo",
+   "titulo": "Prefeitura de Castelo - ES abre processo seletivo para formação de cadastro reserva em diversas áreas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-castelo-es-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-diversas-areas",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 3127.8,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-17",
+   "inscricao_texto": "17/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 07/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Fundamental",
+    "Medio",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Fundão",
    "titulo": "Prefeitura de Fundão - ES abre seleção para instrutores de nível médio e superior",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fundao-es-abre-selecao-para-instrutores-de-nivel-medio-e-superior",
@@ -8064,6 +8377,37 @@
     "ES",
     "Medio",
     "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Guaçuí",
+   "titulo": "Prefeitura de Guaçuí - ES abre seleção para cadastro reserva na educação com salários de até R$ 3.206,64",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guacui-es-abre-selecao-para-cadastro-reserva-na-educacao-com-salarios-de-ate-3206",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 3206.64,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-17",
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "17 a 21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 003/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "ES",
+    "Superior",
+    "Educacao",
     "Prefeitura"
    ]
   },
@@ -8121,7 +8465,7 @@
     "EDITAL Nº 038/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Fundamental",
@@ -8187,7 +8531,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 010/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Medio",
@@ -8217,7 +8561,7 @@
     "EDITAL Nº 1/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Fundamental",
@@ -8237,9 +8581,9 @@
    "cargos": "Professor, Pedagogo",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-22",
-   "inscricao_texto": "16 a 22/12/2026",
+   "inscricao_texto": "22/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -8486,18 +8830,18 @@
    ]
   },
   {
-   "orgao": "Secretaria Municipal de Saúde de Divino de São Lourenço",
-   "titulo": "Prefeitura de Divino de São Lourenço - ES abre vagas para nutricionista e professor de educação física",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divino-de-sao-lourenco-es-abre-vagas-para-nutricionista-e-professor-de-educacao-fisica",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 2000.0,
-   "cargos": "Nutricionista, Professor",
+   "orgao": "SEME - Secretaria Municipal de Educação de Cariacica",
+   "titulo": "Secretaria Municipal de Educação de Cariacica - ES abre seleção para cadastro reserva no magistério",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-cariacica-es-abre-selecao-para-cadastro-reserva-no-magisterio",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 5874.48,
+   "cargos": "Vários Cargos",
    "escolaridade": "Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "21/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -8505,32 +8849,29 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 006/2026",
-    "ANEXO III - CRONOGRAMA DE REALIZAÇÃO"
+    "EDITAL Nº 006/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Superior",
-    "Saude",
-    "Educacao",
-    "Prefeitura"
+    "Educacao"
    ]
   },
   {
-   "orgao": "Secretaria Municipal de Saúde de Divino de São Lourenço",
-   "titulo": "Prefeitura de Divino de São Lourenço - ES abre seleção com salários de até R$ 4.300,00 na Saúde",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divino-de-sao-lourenco-es-abre-selecao-com-salarios-de-ate-4300-na-saude",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 4300.0,
+   "orgao": "SEME - Secretaria Municipal de Educação de Cariacica",
+   "titulo": "Secretaria Municipal de Educação de Cariacica - ES abre processo seletivo para professores e pedagogos",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-cariacica-es-abre-processo-seletivo-para-professores-e-pedagogos",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 5874.48,
    "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
+   "escolaridade": "Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "21/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -8538,37 +8879,30 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO EMERGENCIAL Nº 007/2026",
-    "ANEXO I - PRÉ-REQUISITO",
-    "ANEXO II",
-    "ANEXO III - CRONOGRAMA DE REALIZAÇÃO",
-    "ANEXO IV - FORMULÁRIO DE INSCRIÇÃO",
-    "ANEXO V - PROTOCOLO DE RECURSO"
+    "EDITAL Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
-    "Medio",
-    "Tecnico",
     "Superior",
-    "Saude",
-    "Prefeitura"
+    "Educacao",
+    "Temporario"
    ]
   },
   {
-   "orgao": "Secretaria Municipal de Saúde de Divino de São Lourenço",
-   "titulo": "Secretaria Municipal de Saúde de Divino de São Lourenço - ES abre seleção para níveis fundamental incompleto e completo",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-divino-de-sao-lourenco-es-abre-selecao-para-niveis-fundamental-incompleto-e-completo",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 1901.39,
-   "cargos": "Servente, Operador de serviço público municipal",
-   "escolaridade": "Fundamental",
+   "orgao": "Semed - Secretaria Municipal de Educação de Fundão",
+   "titulo": "Prefeitura de Fundão - ES abre processo seletivo para cadastro reserva na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-fundao-es-abre-processo-seletivo-para-cadastro-reserva-na-educacao",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 2231.46,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
    "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
+   "inscricao_inicio": "2026-12-17",
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "17 a 21/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -8576,20 +8910,17 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO EMERGENCIAL Nº 008/2026",
-    "ANEXO I - PRÉ-REQUISITO",
-    "ANEXO II - PROCESSO SELETIVO PÚBLICO EMERGENCIAL Nº 08/2026",
-    "ANEXO III - CRONOGRAMA DE REALIZAÇÃO",
-    "ERRATA Nº 01 AO EDITAL Nº 008/2026 - PROCESSO SELETIVO PÚBLICO EMERGENCIAL",
-    "ANEXO IV - FORMULÁRIO DE INSCRIÇÃO CORRIGIDO (ERRATA Nº 01)",
-    "ANEXO V - PROTOCOLO DE RECURSO"
+    "EDITAL Nº 10"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Fundamental",
-    "Saude"
+    "Medio",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -8615,7 +8946,7 @@
     "EDITAL Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Superior",
@@ -8646,7 +8977,7 @@
     "EDITAL Nº 12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "ES",
     "Superior",
@@ -8834,12 +9165,42 @@
     "CRONOGRAMA DE ATIVIDADES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PR",
     "Medio",
     "Superior",
     "Legislativo"
+   ]
+  },
+  {
+   "orgao": "CAU/PR - Conselho de Arquitetura e Urbanismo do Paraná",
+   "titulo": "CAU - PR abre seleção de jovem aprendiz para atuação em Curitiba",
+   "link": "https://www.pciconcursos.com.br/noticias/cau-pr-abre-selecao-de-jovem-aprendiz-para-atuacao-em-curitiba",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 1068.45,
+   "cargos": "Jovem aprendiz",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-31",
+   "inscricao_texto": "31/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PR",
+    "Medio",
+    "Engenharia"
    ]
   },
   {
@@ -9063,6 +9424,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Itaguajé",
+   "titulo": "Prefeitura de Itaguajé - PR abre concurso público com 10 vagas e cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaguaje-pr-abre-concurso-publico-com-10-vagas-e-cadastro-reserva",
+   "vagas": 10,
+   "vagas_texto": "10",
+   "salario_max": 5656.41,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-18",
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "18/12/2026 a 14/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PR",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Mallet",
    "titulo": "Prefeitura de Mallet - PR abre seleção para Assistente Social com salário de R$ 5.501,10",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-selecao-para-assistente-social-com-salario-de-5501",
@@ -9117,7 +9510,7 @@
     "RETIFICAÇÃO - PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PR",
     "Fundamental",
@@ -9375,7 +9768,7 @@
     "EDITAL DE ABERTURA Nº 01.001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PR",
     "Fundamental",
@@ -9383,37 +9776,6 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de São José da Boa Vista",
-   "titulo": "Prefeitura de São José da Boa Vista - PR abre processo seletivo para operários com salário de R$ 1.624,62",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-boa-vista-pr-abre-processo-seletivo-para-operarios-com-salario-de-1624",
-   "vagas": 13,
-   "vagas_texto": "13",
-   "salario_max": 1624.62,
-   "cargos": "Operário",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pr"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 135/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "PR",
-    "Fundamental",
-    "Prefeitura",
-    "Temporario"
    ]
   },
   {
@@ -9439,7 +9801,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 545/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PR",
     "Fundamental",
@@ -9570,7 +9932,7 @@
     "ANEXO IV - CRONOGRAMA"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PR",
     "Medio",
@@ -9696,7 +10058,7 @@
     "EDITAL Nº 7"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio",
@@ -9731,7 +10093,7 @@
     "RETIFICAÇÃO DO EDITAL DE ABERTURA - CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio",
@@ -9763,7 +10125,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio"
@@ -9792,7 +10154,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -9947,46 +10309,17 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02"
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02",
+    "EDITAL Nº 02/2026 - RETIFICAÇÃO DO PSS Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
     "Medio",
     "Tecnico",
     "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Arroio do Tigre",
-   "titulo": "Prefeitura de Arroio do Tigre - RS abre seleção para Técnico em Segurança do Trabalho",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-tigre-rs-abre-selecao-para-tecnico-em-seguranca-do-trabalho",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 2667.0,
-   "cargos": "Técnico em Segurança do Trabalho",
-   "escolaridade": "Ensino Técnico",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rs"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 011/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "RS",
-    "Tecnico",
     "Prefeitura"
    ]
   },
@@ -10048,6 +10381,37 @@
     "RS",
     "Fundamental",
     "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Carazinho",
+   "titulo": "Prefeitura de Carazinho - RS abre seleção para Auxiliar de Consultório Dentário e Motorista",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carazinho-rs-abre-selecao-para-auxiliar-de-consultorio-dentario-e-motorista",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 2339.33,
+   "cargos": "Auxiliar de Consultório Dentário, Motorista",
+   "escolaridade": "Fundamental / Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 11/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RS",
+    "Fundamental",
+    "Medio",
     "Prefeitura"
    ]
   },
@@ -10114,7 +10478,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 05/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio",
@@ -10125,18 +10489,18 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Cotiporã",
-   "titulo": "Prefeitura de Cotiporã - RS abre seleção para agente de combate a endemias",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cotipora-rs-abre-selecao-para-agente-de-combate-a-endemias",
+   "orgao": "Prefeitura de Encruzilhada do Sul",
+   "titulo": "Prefeitura de Encruzilhada do Sul - RS abre seleção para Servente e Secretário de Escola",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-servente-e-secretario-de-escola",
    "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 3242.0,
-   "cargos": "Agente de Combate a Endemias",
-   "escolaridade": "Fundamental",
+   "vagas_texto": "Várias",
+   "salario_max": 2349.72,
+   "cargos": "Servente, Secretário de Escola I",
+   "escolaridade": "Fundamental / Médio",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
+   "inscricao_fim": "2026-12-25",
+   "inscricao_texto": "25/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -10144,13 +10508,16 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 016/2026"
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 006/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
+    "Medio",
+    "Educacao",
+    "Administrativo",
     "Prefeitura"
    ]
   },
@@ -10368,10 +10735,40 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 008/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Imigrante",
+   "titulo": "Prefeitura de Imigrante - RS abre vaga e cadastro reserva para merendeira",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-imigrante-rs-abre-vaga-e-cadastro-reserva-para-merendeira",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2600.0,
+   "cargos": "Merendeira",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 009/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RS",
+    "Fundamental",
     "Prefeitura"
    ]
   },
@@ -10429,7 +10826,7 @@
     "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 10/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -10461,7 +10858,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -10493,7 +10890,7 @@
     "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Medio",
@@ -10526,7 +10923,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -10559,7 +10956,7 @@
     "EDITAL DO PROCESSO SELETIVO Nº 001"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -10567,39 +10964,6 @@
     "Superior",
     "Prefeitura",
     "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Santana da Boa Vista",
-   "titulo": "Prefeitura de Santana da Boa Vista - RS prorroga prazo para Médico Pediatra e Fonoaudiólogo",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-prorroga-prazo-para-medico-pediatra-e-fonoaudiologo",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 6388.16,
-   "cargos": "Médico, Fonoaudiólogo",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "Prorrogado até 15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rs"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 091/2026",
-    "EDITAL Nº 092/2026",
-    "PRORROGAÇÃO"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "RS",
-    "Superior",
-    "Saude",
-    "Prefeitura"
    ]
   },
   {
@@ -10679,9 +11043,9 @@
    "cargos": "Guarda Municipal",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-17",
-   "inscricao_texto": "16/12/2026 a 17/01/2027",
+   "inscricao_texto": "17/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -10923,43 +11287,11 @@
     "EDITAL DE PROCESSO SELETIVO PÚBLICO SIMPLIFICADO Nº 168/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Superior",
     "Saude",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Tunas",
-   "titulo": "Prefeitura de Tunas - RS anuncia seleção para cadastro reserva de monitor escolar com salário de R$ 1.590,52",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 1590.52,
-   "cargos": "Monitor Escolar",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rs"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 032/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "RS",
-    "Medio",
-    "Superior",
-    "Educacao",
     "Prefeitura"
    ]
   },
@@ -11016,7 +11348,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -11050,7 +11382,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -11082,7 +11414,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RS",
     "Fundamental",
@@ -11115,7 +11447,7 @@
     "EDITAL DE ABERTURA Nº 01.01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Medio",
@@ -11184,7 +11516,7 @@
     "1º ADITIVO AO EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -11286,43 +11618,12 @@
     "EDITAL Nº 65/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Superior",
     "Administrativo",
     "Temporario"
-   ]
-  },
-  {
-   "orgao": "Fundação InoversaSul",
-   "titulo": "Fundação InoversaSul - SC abre 32 vagas para auxiliar de sala e professores",
-   "link": "https://www.pciconcursos.com.br/noticias/fundacao-inoversasul-sc-abre-32-vagas-para-auxiliar-de-sala-e-professores",
-   "vagas": 32,
-   "vagas_texto": "32",
-   "salario_max": null,
-   "cargos": "Auxiliar de Sala, Professor",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO EMERGENCIAL Nº 10/2026",
-    "EDITAL DE PROCESSO SELETIVO EMERGENCIAL Nº 11/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "SC",
-    "Superior",
-    "Educacao"
    ]
   },
   {
@@ -11411,12 +11712,44 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 612/26"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Medio",
     "Administrativo",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
+   "titulo": "IMA - SC abre concurso público com salários de até R$ 12.300,00",
+   "link": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
+   "vagas": 18,
+   "vagas_texto": "18",
+   "salario_max": 12300.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "Prorrogado até 21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026",
+    "ERRATA Nº 01",
+    "ERRATA Nº 02"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SC",
+    "Tecnico",
+    "Superior"
    ]
   },
   {
@@ -11478,7 +11811,7 @@
     "EDITAL Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -11557,69 +11890,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Anita Garibaldi",
-   "titulo": "Prefeitura de Anita Garibaldi - SC abre processo seletivo com 8 vagas e cadastro de reserva",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-com-8-vagas-e-cadastro-de-reserva",
-   "vagas": 8,
-   "vagas_texto": "8",
-   "salario_max": 4986.22,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "SC",
-    "Medio",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Balneário Camboriú",
-   "titulo": "Prefeitura de Balneário Camboriú - SC abre concurso para Guarda Municipal com 90 vagas e salários atrativos",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-camboriu-sc-abre-concurso-para-guarda-municipal-com-90-vagas-e-salarios-atrativos",
-   "vagas": 90,
-   "vagas_texto": "90",
-   "salario_max": 3768.23,
-   "cargos": "Guarda Municipal",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": "2027-01-05",
-   "inscricao_fim": "2027-02-03",
-   "inscricao_texto": "05/01 a 03/02/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SC",
-    "Medio",
-    "Policial",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Balneário Camboriú",
    "titulo": "Prefeitura de Balneário Camboriú - SC abre concurso com 90 vagas para Guarda Municipal",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda-municipal",
@@ -11673,7 +11943,7 @@
     "EDITAL PROCESSO SELETIVO SIMPLIFICADO EMERGENCIAL Nº 13/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Superior",
@@ -11740,7 +12010,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -11809,37 +12079,6 @@
     "SC",
     "Fundamental",
     "Medio",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Canelinha",
-   "titulo": "Prefeitura de Canelinha - SC abre novo concurso público para diversos cargos",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canelinha-sc-abre-novo-concurso-publico-para-diversos-cargos",
-   "vagas": 27,
-   "vagas_texto": "27",
-   "salario_max": 4182.55,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "SC",
-    "Fundamental",
     "Superior",
     "Prefeitura"
    ]
@@ -11969,7 +12208,7 @@
     "RETIFICAÇÃO - CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Medio",
@@ -12078,6 +12317,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Iomerê",
+   "titulo": "Prefeitura de Iomerê - SC abre processo seletivo com salários de até R$ 34,7 mil",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iomere-sc-abre-processo-seletivo-com-salarios-de-ate-34-7-mil",
+   "vagas": 6,
+   "vagas_texto": "6",
+   "salario_max": 34749.9,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-12",
+   "inscricao_texto": "12/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SC",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Itapema",
    "titulo": "Prefeitura de Itapema - SC abre concurso com 75 vagas e salários de até R$ 12.308,00",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-75-vagas-e-salarios-de-ate-12308",
@@ -12100,7 +12372,7 @@
     "EDITAL Nº 011/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12180,41 +12452,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Jupiá",
-   "titulo": "Prefeitura de Jupiá - SC abre concurso e processo seletivo com salários de até R$ 6.812,00",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jupia-sc-abre-concurso-e-processo-seletivo-com-salarios-de-ate-6812",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 6812.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 002/2026",
-    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Lages",
    "titulo": "Município de Lages - SC abre processo seletivo com salários de até R$ 21.487,18",
    "link": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
@@ -12257,9 +12494,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-17",
-   "inscricao_texto": "16/12/2026 a 17/01/2027",
+   "inscricao_texto": "17/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -12270,7 +12507,7 @@
     "EDITAL DE ABERTURA Nº 01.001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12468,7 +12705,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO EMERGENCIAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Superior",
@@ -12568,7 +12805,7 @@
     "EDITAL DO PROCESSO SELETIVO Nº 001"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12638,7 +12875,7 @@
     "RETIFICAÇÃO Nº 01/2026 - PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12671,7 +12908,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12874,7 +13111,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Medio",
@@ -12906,7 +13143,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 028/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -12938,7 +13175,7 @@
     "EDITAL DE ABERTURA Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -13005,7 +13242,7 @@
     "EDITAL Nº 015/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -13037,7 +13274,7 @@
     "EDITAL Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Fundamental",
@@ -13203,7 +13440,7 @@
     "EDITAL Nº 009/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Superior",
@@ -13303,7 +13540,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Medio",
@@ -13401,7 +13638,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 025/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SC",
     "Tecnico",
@@ -13438,36 +13675,6 @@
     "Superior",
     "Saude",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "SES - Secretaria de Estado da Saúde",
-   "titulo": "SES - SC abre seleção para médicos em diversas especialidades na Grande Florianópolis",
-   "link": "https://www.pciconcursos.com.br/noticias/ses-sc-abre-selecao-para-medicos-em-diversas-especialidades-na-grande-florianopolis",
-   "vagas": 9,
-   "vagas_texto": "9",
-   "salario_max": 8513.06,
-   "cargos": "Médico",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 049/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SC",
-    "Superior",
-    "Saude"
    ]
   },
   {
@@ -13555,7 +13762,7 @@
     "EDITAL Nº 14/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "DF",
     "Superior",
@@ -13645,10 +13852,11 @@
    "editais": [
     "EDITAL Nº 1",
     "RETIFICAÇÃO",
-    "EDITAL RETIFICADO Nº 1"
+    "EDITAL RETIFICADO Nº 1",
+    "EDITAL Nº 3 - DPDF - RETIFICAÇÃO (DODF, EXCERTO)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "DF",
     "Superior",
@@ -13695,37 +13903,39 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Aparecida de Goiânia",
-   "titulo": "Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
-   "vagas": 2956,
-   "vagas_texto": "2956",
-   "salario_max": 4508.28,
-   "cargos": "Agente Educativo, Auxiliar de Secretaria, Profissional da Educação I (PE-I)",
-   "escolaridade": "Médio / Técnico / Superior",
+   "orgao": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
+   "titulo": "IGESDF - DF anuncia processos seletivos para níveis fundamental, médio e superior",
+   "link": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 4451.35,
+   "cargos": "Analista I, Recepcionista, Auxiliar de Manutenção Predial",
+   "escolaridade": "Fundamental / Médio / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "Prorrogado até 15/12/2026",
+   "inscricao_fim": "2026-12-24",
+   "inscricao_texto": "24/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
-    "go"
+    "df"
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE ABERTURA Nº 01/2026",
-    "EDITAL COMPLEMENTAR Nº 2 - REFERENTE AO EDITAL Nº 01/2026"
+    "EDITAL Nº 140/2026",
+    "EDITAL Nº 141/2026",
+    "EDITAL Nº 142/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
+   "detalhado_em": "2026-12-16",
    "tags": [
-    "GO",
+    "DF",
+    "Fundamental",
     "Medio",
-    "Tecnico",
     "Superior",
-    "Educacao",
-    "Prefeitura"
+    "Saude",
+    "Administrativo",
+    "Temporario"
    ]
   },
   {
@@ -13783,7 +13993,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "GO",
     "Fundamental",
@@ -13803,9 +14013,9 @@
    "cargos": "Enfermeiro, Técnico em Enfermagem",
    "escolaridade": "Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-18",
-   "inscricao_texto": "16 a 18/12/2026",
+   "inscricao_texto": "18/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -13816,7 +14026,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "GO",
     "Tecnico",
@@ -13855,6 +14065,40 @@
     "Superior",
     "Educacao",
     "Administrativo"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Aparecida de Goiânia",
+   "titulo": "Prefeitura de Aparecida de Goiânia - GO abre concurso público com vagas na área da educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-de-goiania-go-abre-concurso-publico-com-vagas-na-area-da-educacao",
+   "vagas": 2956,
+   "vagas_texto": "2956",
+   "salario_max": 4508.28,
+   "cargos": "Agente Educativo, Auxiliar de Secretaria, Profissional da Educação I (PE-I)",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-15",
+   "inscricao_texto": "Prorrogado até 15/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01/2026",
+    "EDITAL COMPLEMENTAR Nº 2 - REFERENTE AO EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-15",
+   "tags": [
+    "GO",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
    ]
   },
   {
@@ -13956,39 +14200,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Minaçu",
-   "titulo": "Prefeitura de Minaçu - GO abre processo seletivo com 200 vagas para a educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-minacu-go-abre-processo-seletivo-com-200-vagas-para-a-educacao",
-   "vagas": 200,
-   "vagas_texto": "200",
-   "salario_max": 1621.0,
-   "cargos": "Auxiliar de Desenvolvimento Infantil, Auxiliar de Serviços Gerais",
-   "escolaridade": "Fundamental / Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "go"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "GO",
-    "Fundamental",
-    "Medio",
-    "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Santa Cruz de Goiás",
    "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre seleção para Professor e Cuidador Infantil",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-goias-go-abre-selecao-para-professor-e-cuidador-infantil",
@@ -14077,13 +14288,44 @@
     "EDITAL COMPLEMENTAR Nº 1"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "GO",
     "Fundamental",
     "Medio",
     "Superior",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Infraestrutura",
+   "titulo": "Prefeitura de Goianésia - GO abre processo seletivo com 27 vagas na área de infraestrutura",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-goianesia-go-abre-processo-seletivo-com-27-vagas-na-area-de-infraestrutura",
+   "vagas": 27,
+   "vagas_texto": "27",
+   "salario_max": 3360.0,
+   "cargos": "Auxiliar de serviços gerais, Pedreiro",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "GO",
+    "Fundamental",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -14109,7 +14351,7 @@
     "AVISO DE RECONVOCAÇÃO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MS",
     "Superior",
@@ -14144,7 +14386,7 @@
     "PRORROGAÇÃO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MS",
     "Superior",
@@ -14240,7 +14482,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MS",
     "Medio",
@@ -14306,7 +14548,7 @@
     "EDITAL DE ABERTURA DO CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MS",
     "Fundamental",
@@ -14426,9 +14668,9 @@
    "cargos": "Auxiliar de Desenvolvimento Infantil",
    "escolaridade": "Ensino Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-17",
-   "inscricao_texto": "16 a 17/12/2026",
+   "inscricao_texto": "17/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -14471,7 +14713,7 @@
     "EDITAL RETIFICADO Nº 152"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MS",
     "Medio",
@@ -14535,12 +14777,44 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MT",
     "Superior",
     "Saude",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Brasnorte",
+   "titulo": "Prefeitura de Brasnorte - MT abre processo seletivo com 14 vagas na saúde",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brasnorte-mt-abre-processo-seletivo-com-14-vagas-na-saude",
+   "vagas": 14,
+   "vagas_texto": "14",
+   "salario_max": 1956.45,
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-18",
+   "inscricao_fim": "2027-02-22",
+   "inscricao_texto": "18/01 a 22/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MT",
+    "Medio",
+    "Saude",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -14566,7 +14840,7 @@
     "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MT",
     "Fundamental",
@@ -14610,6 +14884,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Itiquira",
+   "titulo": "Prefeitura de Itiquira - MT abre processo seletivo para diversos cargos com salários de até R$ 6 mil",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itiquira-mt-abre-processo-seletivo-para-diversos-cargos-com-salarios-de-ate-6-mil",
+   "vagas": 68,
+   "vagas_texto": "68",
+   "salario_max": 6204.59,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-12",
+   "inscricao_texto": "04 a 12/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MT",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Juruena",
    "titulo": "Prefeitura de Juruena - MT abre processo seletivo para o cargo de psicólogo",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruena-mt-abre-processo-seletivo-para-o-cargo-de-psicologo",
@@ -14632,7 +14939,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MT",
     "Superior",
@@ -14651,9 +14958,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-20",
-   "inscricao_texto": "16/12/2026 a 20/01/2027",
+   "inscricao_texto": "20/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -14780,9 +15087,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-20",
-   "inscricao_texto": "Prorrogado de 16/12/2026 a 20/01/2027",
+   "inscricao_texto": "Prorrogado até 20/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -14829,7 +15136,7 @@
     "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MT",
     "Medio",
@@ -14904,6 +15211,37 @@
     "Medio",
     "Superior",
     "Saude",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Unemat - Universidade do Estado de Mato Grosso",
+   "titulo": "Unemat - MT abre processo seletivo para mediadores pedagógicos com bolsas de R$ 1.100,00",
+   "link": "https://www.pciconcursos.com.br/noticias/unemat-mt-abre-processo-seletivo-para-mediadores-pedagogicos-com-bolsas-de-1100",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 1100.0,
+   "cargos": "Mediador pedagógico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-31",
+   "inscricao_texto": "31/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 22/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "MT",
+    "Superior",
+    "Educacao",
     "Temporario"
    ]
   },
@@ -15028,7 +15366,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "AM",
     "Medio",
@@ -15071,36 +15409,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Pauini",
-   "titulo": "Prefeitura de Pauini - AM abre 30 vagas para brigadistas florestais com salários de R$ 2.505,00",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pauini-am-abre-30-vagas-para-brigadistas-florestais-com-salarios-de-2505",
-   "vagas": 30,
-   "vagas_texto": "30",
-   "salario_max": 2505.0,
-   "cargos": "Brigadista Florestal",
-   "escolaridade": "Fundamental",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "am"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "AM",
-    "Fundamental",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "SEMED - Secretaria Municipal de Educação de Itamarati",
    "titulo": "Prefeitura de Itamarati - AM abre seleção com 60 vagas e salários de até R$ 2.565,32 para educação indígena",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itamarati-am-abre-selecao-com-60-vagas-e-salarios-de-ate-2565-para-educacao-indigena",
@@ -15123,7 +15431,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "AM",
     "Fundamental",
@@ -15162,6 +15470,73 @@
     "AC",
     "Superior",
     "Policial"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Cruzeiro do Sul",
+   "titulo": "Prefeitura de Cruzeiro do Sul - AC abre processo seletivo para cadastro reserva na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cruzeiro-do-sul-ac-abre-processo-seletivo-para-cadastro-reserva-na-educacao",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 5130.63,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "04 a 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ac"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "AC",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Sena Madureira",
+   "titulo": "Prefeitura de Sena Madureira - AC abre seleção com 532 vagas para a área da educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sena-madureira-ac-abre-selecao-com-532-vagas-para-a-area-da-educacao",
+   "vagas": 532,
+   "vagas_texto": "532",
+   "salario_max": 3206.64,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-13",
+   "inscricao_texto": "13/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ac"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "AC",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
    ]
   },
   {
@@ -15206,9 +15581,9 @@
    "cargos": "Professor Formador I ou II, Formador Convidado",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-16",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-21",
-   "inscricao_texto": "16 a 21/12/2026",
+   "inscricao_texto": "21/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -15219,7 +15594,7 @@
     "EDITAL Nº 12"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "AP",
     "Superior",
@@ -15316,7 +15691,7 @@
     "EDITAL Nº 005"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PA",
     "Fundamental",
@@ -15508,7 +15883,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RO",
     "Medio",
@@ -15537,10 +15912,19 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 01/2026"
+    "EDITAL Nº 01/2026",
+    "ANEXO I - CARGOS, ESCOLARIDADES/REQUISITOS PARA INGRESSO, JORNADAS DE TRABALHO, VAGAS E VENCIMENTO INICIAL",
+    "ANEXO II - ATRIBUIÇÕES DOS CARGOS",
+    "ANEXO III - QUADRO DE PROVAS",
+    "ANEXO IV - CONTEÚDOS PROGRAMÁTICOS",
+    "ANEXO V - MODELO DE DECLARAÇÃO E DE LAUDO MÉDICO PARA PCD E/OU SOLICITAÇÃO DE CONDIÇÃO ESPECIAL",
+    "ANEXO VI - CRITÉRIOS DE AVALIAÇÃO PARA A PROVA DE TÍTULOS",
+    "ANEXO VII - MODELO DE AUTODECLARAÇÃO E DE DECLARAÇÃO DE PERTENCIMENTO ÉTNICO INDÍGENA",
+    "ANEXO VIII - REGULAMENTO E CRITÉRIOS DE AVALIAÇÃO DA PROVA PRÁTICA",
+    "ANEXO IX - TERMO DE RESPONSABILIDADE PARA CONDUÇÃO DE VEÍCULOS E EQUIPAMENTOS DURANTE A PROVA PRÁTICA"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RO",
     "Fundamental",
@@ -15675,7 +16059,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RR",
     "Medio",
@@ -15867,46 +16251,12 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "AL",
     "Medio",
     "Tecnico",
     "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Coqueiro Seco",
-   "titulo": "Prefeitura de Coqueiro Seco - AL abre seleção para cadastro reserva na educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coqueiro-seco-al-abre-selecao-para-cadastro-reserva-na-educacao",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 3206.64,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "al"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "AL",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Educacao",
     "Prefeitura"
    ]
   },
@@ -15933,7 +16283,7 @@
     "EDITAL Nº 01"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "BA",
     "Medio",
@@ -15972,36 +16322,6 @@
    ]
   },
   {
-   "orgao": "FESF-SUS - Fundação Estatal Saúde da Família",
-   "titulo": "FESF-SUS - BA abre seleção para médicos com remuneração de até R$ 16.614,74",
-   "link": "https://www.pciconcursos.com.br/noticias/fesf-sus-ba-abre-selecao-para-medicos-com-remuneracao-de-ate-16614",
-   "vagas": 3,
-   "vagas_texto": "3",
-   "salario_max": 11076.49,
-   "cargos": "Médico(a), Preceptor(a)",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ba"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "BA",
-    "Superior",
-    "Saude"
-   ]
-  },
-  {
    "orgao": "IF Baiano - Instituto Federal de Educação, Ciência e Tecnologia Baiano",
    "titulo": "IF Baiano - BA abre seleção para bolsistas em curso de Apoio Escolar e Educação Inclusiva",
    "link": "https://www.pciconcursos.com.br/noticias/if-baiano-ba-abre-selecao-para-bolsistas-em-curso-de-apoio-escolar-e-educacao-inclusiva",
@@ -16024,7 +16344,7 @@
     "EDITAL Nº 234"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "BA",
     "Medio",
@@ -16055,7 +16375,7 @@
     "REPUBLICAÇÃO DO EDITAL E REABERTURA DAS INSCRIÇÕES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "BA",
     "Medio",
@@ -16093,37 +16413,6 @@
     "Medio",
     "Tecnico",
     "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Teixeira de Freitas",
-   "titulo": "Teixeira de Freitas - BA abre seleção interna para 62 funções de diretor escolar",
-   "link": "https://www.pciconcursos.com.br/noticias/teixeira-de-freitas-ba-abre-selecao-interna-para-62-funcoes-de-diretor-escolar",
-   "vagas": 62,
-   "vagas_texto": "62",
-   "salario_max": null,
-   "cargos": "Diretor Escolar",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ba"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "BA",
-    "Superior",
-    "Educacao",
     "Prefeitura"
    ]
   },
@@ -16218,7 +16507,7 @@
     "ADITIVO Nº 05 AO EDITAL Nº 2026/250"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Superior",
@@ -16249,7 +16538,7 @@
     "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/302"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Superior",
@@ -16280,7 +16569,7 @@
     "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/303"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Superior",
@@ -16407,7 +16696,7 @@
     "EDITAL Nº 0005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Superior",
@@ -16635,7 +16924,7 @@
     "EDITAL DE CONCURSO E PROCESSO SELETIVO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Fundamental",
@@ -16668,7 +16957,7 @@
     "EDITAL Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "CE",
     "Fundamental",
@@ -16677,6 +16966,69 @@
     "Educacao",
     "Legislativo",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal da Educação de Baturité",
+   "titulo": "Prefeitura de Baturité - CE abre seleção pública com 195 vagas para a educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-baturite-ce-abre-selecao-publica-com-195-vagas-para-a-educacao",
+   "vagas": 195,
+   "vagas_texto": "195",
+   "salario_max": 2719.08,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-17",
+   "inscricao_fim": "2026-12-18",
+   "inscricao_texto": "17 a 18/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "CE",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Educação de Mucambo",
+   "titulo": "Secretaria Municipal de Educação de Mucambo - CE abre seleção para diretores escolares",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-mucambo-ce-abre-selecao-para-diretores-escolares",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": null,
+   "cargos": "Diretor Escolar",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-18",
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "18 a 23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "CE",
+    "Superior",
+    "Educacao"
    ]
   },
   {
@@ -16766,7 +17118,7 @@
     "EDITAL DO PROCESSO SELETIVO SIMPLIFICADO Nº 002"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "MA",
     "Superior",
@@ -16811,75 +17163,6 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "SEAP - Secretaria de Estado de Administração Penitenciária",
-   "titulo": "SEAP - MA abre seleções para cadastro reserva com salários de até R$ 3.952,58",
-   "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-selecoes-para-cadastro-reserva-com-salarios-de-ate-3952",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 3952.58,
-   "cargos": "Especialista Penitenciário, Agente Penitenciário, Auxiliar Penitenciário",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ma"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 165/2026",
-    "EDITAL Nº 166/2026",
-    "EDITAL Nº 167/2026",
-    "EDITAL Nº 168/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "MA",
-    "Medio",
-    "Superior",
-    "Policial"
-   ]
-  },
-  {
-   "orgao": "SEAP - Secretaria de Estado de Administração Penitenciária",
-   "titulo": "SEAP - MA abre seletivos para diversas áreas em unidades prisionais",
-   "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-seletivos-para-diversas-areas-em-unidades-prisionais",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 3952.58,
-   "cargos": "Agente Penitenciário, Auxiliar Penitenciário, Especialista Penitenciário",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ma"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 172/2026",
-    "EDITAL Nº 171/2026",
-    "EDITAL Nº 170/2026",
-    "EDITAL Nº 169/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
-   "tags": [
-    "MA",
-    "Medio",
-    "Superior",
-    "Policial",
-    "Temporario"
    ]
   },
   {
@@ -17076,7 +17359,7 @@
     "BAÍA DA TRAIÇÃO 1 CP EDITAL RETIFICADO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PB",
     "Fundamental",
@@ -17142,13 +17425,47 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PB",
     "Fundamental",
     "Medio",
     "Tecnico",
     "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de São José de Piranhas",
+   "titulo": "Prefeitura de São José de Piranhas - PB abre seleção com 36 vagas na saúde",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-piranhas-pb-abre-selecao-com-36-vagas-na-saude",
+   "vagas": 36,
+   "vagas_texto": "36",
+   "salario_max": 2200.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-16",
+   "inscricao_texto": "16/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pb"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL NORMATIVO DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PB",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Saude",
     "Prefeitura"
    ]
   },
@@ -17209,7 +17526,7 @@
     "EDITAL RETIFICADO - SAD/SDS PE"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PE",
     "Superior",
@@ -17369,7 +17686,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PE",
     "Fundamental",
@@ -17402,7 +17719,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PE",
     "Medio",
@@ -17518,6 +17835,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de São Caetano",
+   "titulo": "Prefeitura de São Caetano - PE abre concurso público com salários de até R$ 3.242,00",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-caetano-pe-abre-concurso-publico-com-salarios-de-ate-3242",
+   "vagas": 46,
+   "vagas_texto": "46",
+   "salario_max": 3242.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "Prorrogado até 07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026",
+    "EDITAL Nº 001/2026 CONSOLIDADO CRONOGRAMA ATUALIZADO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PE",
+    "Medio",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Triunfo",
    "titulo": "Prefeitura de Triunfo - PE abre seleção com 11 vagas de nível superior na saúde",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-triunfo-pe-abre-selecao-com-11-vagas-de-nivel-superior-na-saude",
@@ -17611,6 +17960,70 @@
    ]
   },
   {
+   "orgao": "Secretaria de Infraestrutura de Bonito",
+   "titulo": "Secretaria de Infraestrutura de Bonito - PE abre seleção com 20 vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-infraestrutura-de-bonito-pe-abre-selecao-com-20-vagas",
+   "vagas": 20,
+   "vagas_texto": "20",
+   "salario_max": 1621.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "14/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 003/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PE",
+    "Fundamental",
+    "Medio"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Saúde de Bonito",
+   "titulo": "Prefeitura de Bonito - PE abre seleção com 198 vagas na saúde",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bonito-pe-abre-selecao-com-198-vagas-na-saude",
+   "vagas": 198,
+   "vagas_texto": "198",
+   "salario_max": 1621.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "14/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "PE",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Saude",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Secretaria Municipal de Saúde de Goiana",
    "titulo": "Secretaria Municipal de Saúde de Goiana - PE abre seleção com 454 vagas e salários de até R$ 4.750,00",
    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-goiana-pe-abre-selecao-com-454-vagas-e-salarios-de-ate-4750",
@@ -17676,36 +18089,6 @@
    ]
   },
   {
-   "orgao": "Secretaria Municipal de Saúde de Jataúba",
-   "titulo": "Secretaria Municipal de Saúde de Jataúba - PE abre 13 vagas para agentes de saúde e endemias",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-saude-de-jatauba-pe-abre-13-vagas-para-agentes-de-saude-e-endemias",
-   "vagas": 13,
-   "vagas_texto": "13",
-   "salario_max": 1621.0,
-   "cargos": "Agente Comunitário de Saúde, Agente Comunitário de Endemias",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": null,
-   "inscricao_texto": "Cancelado",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE SELEÇÃO PÚBLICA SIMPLIFICADA Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "PE",
-    "Medio",
-    "Saude"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Angical do Piauí",
    "titulo": "Prefeitura de Angical do Piauí - PI abre concurso público com 31 vagas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-concurso-publico-com-31-vagas",
@@ -17728,7 +18111,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PI",
     "Fundamental",
@@ -17761,7 +18144,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PI",
     "Medio",
@@ -17859,7 +18242,7 @@
     "EDITAL DE CONCURSO PÚBLICO MUNICIPAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "PI",
     "Medio",
@@ -17954,7 +18337,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "RN",
     "Medio",
@@ -17990,6 +18373,38 @@
     "RN",
     "Superior",
     "Juridico"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Caraúbas",
+   "titulo": "Prefeitura de Caraúbas - RN abre processo seletivo com 82 vagas e cadastro de reserva para professores e supervisores",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caraubas-rn-abre-processo-seletivo-com-82-vagas-e-cadastro-de-reserva-para-professores-e-supervisores",
+   "vagas": 82,
+   "vagas_texto": "82",
+   "salario_max": 2565.32,
+   "cargos": "Professor, Professor Intérprete, Supervisor Escolar",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-17",
+   "inscricao_fim": "2027-01-03",
+   "inscricao_texto": "17/12/2026 a 03/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rn"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DO PROCESSO SELETIVO PÚBLICO SIMPLIFICADO Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RN",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -18090,39 +18505,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de São Bento do Norte",
-   "titulo": "Prefeitura de São Bento do Norte - RN abre vagas com salários de até R$ 3.000,00",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bento-do-norte-rn-abre-vagas-com-salarios-de-ate-3000",
-   "vagas": 3,
-   "vagas_texto": "3",
-   "salario_max": 3000.0,
-   "cargos": "Técnico Agrícola, Médico Veterinário, Técnico de Segurança do Trabalho",
-   "escolaridade": "Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-15",
-   "inscricao_texto": "15/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rn"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 003/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-13",
-   "tags": [
-    "RN",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Saude",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Secretaria Municipal de Educação de São José de Mipibu",
    "titulo": "Prefeitura de São José de Mipibu - RN abre processo seletivo com 178 vagas para a educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-de-mipibu-rn-abre-processo-seletivo-com-178-vagas-para-a-educacao",
@@ -18155,6 +18537,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Arauá",
+   "titulo": "Prefeitura de Arauá - SE abre processo seletivo com 395 vagas em diversas áreas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araua-se-abre-processo-seletivo-com-395-vagas-em-diversas-areas",
+   "vagas": 395,
+   "vagas_texto": "395",
+   "salario_max": 8000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "se"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "SE",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Semed - Secretaria Municipal de Educação de Rosário do Catete",
    "titulo": "Prefeitura de Rosário do Catete - SE abre processo seletivo com 67 vagas para diversas áreas na educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rosario-do-catete-se-abre-processo-seletivo-com-67-vagas-para-diversas-areas-na-educacao",
@@ -18177,7 +18593,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-12",
+   "detalhado_em": "2026-12-16",
    "tags": [
     "SE",
     "Fundamental",
@@ -19165,30 +19581,6 @@
    "cargos": "",
    "escolaridade": "",
    "publicado": "2026-06-09",
-   "nacional": false,
-   "ufs": [
-    "rj"
-   ],
-   "fonte": "cnb",
-   "tags": [
-    "RJ",
-    "Previsto"
-   ]
-  },
-  {
-   "orgao": "PMERJ",
-   "titulo": "Concurso PMERJ já tem banca para edital com 100 vagas para o CFO",
-   "link": "https://concursosnobrasil.com/concursos/rj/2026/06/05/concurso-pmerj-tem-edital-autorizado-com-100-vagas-para-o-cfo/",
-   "vagas": 100,
-   "vagas_texto": "100",
-   "salario_max": null,
-   "status": "previsto",
-   "inscricao_inicio": null,
-   "inscricao_fim": null,
-   "inscricao_texto": "",
-   "cargos": "",
-   "escolaridade": "",
-   "publicado": "2026-06-05",
    "nacional": false,
    "ufs": [
     "rj"
