@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-17T15:36:40+00:00",
+ "atualizado": "2026-12-18T00:11:14+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -292,6 +292,71 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura do Município de Osasco",
+   "titulo": "Prefeitura de Osasco - SP abre concurso com 107 vagas e salários de até R$ 8.856,70",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
+   "vagas": 107,
+   "vagas_texto": "107",
+   "salario_max": 8856.7,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-18",
+   "inscricao_texto": "18/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 003/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-15",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Seduc - Secretaria da Educação do Estado de São Paulo",
+   "titulo": "Seduc-SP - Concurso Público oferece 5.000 vagas para professores de Ensino Fundamental e Médio",
+   "link": "https://www.pciconcursos.com.br/noticias/seduc-sp-concurso-publico-oferece-5000-vagas-para-professores-de-ensino-fundamental-e-medio",
+   "vagas": 5000,
+   "vagas_texto": "5000",
+   "salario_max": 5565.0,
+   "cargos": "Professor de Ensino Fundamental e Médio",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-15",
+   "inscricao_texto": "15/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026",
+    "RETIFICAÇÃO Nº 01 DO EDITAL DE ABERTURA DE INSCRIÇÕES Nº 01/2026",
+    "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SP",
+    "Superior",
+    "Educacao"
    ]
   },
   {
@@ -1470,6 +1535,68 @@
     "Medio",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Aparecida",
+   "titulo": "Prefeitura de Aparecida - SP abre concurso público com 15 vagas e salários de até R$ 7.607,00",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-concurso-publico-com-15-vagas-e-salarios-de-ate-7607",
+   "vagas": 15,
+   "vagas_texto": "15",
+   "salario_max": 7607.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-18",
+   "inscricao_texto": "18/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SP",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Aparecida",
+   "titulo": "Prefeitura de Aparecida - SP abre seleção para Agente de Combate às Endemias",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-aparecida-sp-abre-selecao-para-agente-de-combate-as-endemias",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 3242.0,
+   "cargos": "Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-18",
+   "inscricao_texto": "18/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO DE SELEÇÃO PÚBLICA Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SP",
+    "Medio",
+    "Prefeitura"
    ]
   },
   {
@@ -3127,6 +3254,41 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Santópolis do Aguapeí",
+   "titulo": "Prefeitura de Santópolis do Aguapeí - SP abre concurso e processo seletivo para diversos cargos",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santopolis-do-aguapei-sp-abre-concurso-e-processo-seletivo-para-diversos-cargos",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 3708.83,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2027-01-09",
+   "inscricao_texto": "21/12/2026 a 09/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026",
+    "EDITAL DE PROCESSO SELETIVO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de São Miguel Arcanjo",
    "titulo": "Prefeitura de São Miguel Arcanjo - SP abre seleção para fonoaudiólogo com registro profissional",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-selecao-para-fonoaudiologo-com-registro-profissional",
@@ -3445,39 +3607,6 @@
    "tags": [
     "SP",
     "Fundamental",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura do Município de Osasco",
-   "titulo": "Prefeitura de Osasco - SP abre concurso com 107 vagas e salários de até R$ 8.856,70",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osasco-sp-abre-concurso-com-107-vagas-e-salarios-de-ate-8856",
-   "vagas": 107,
-   "vagas_texto": "107",
-   "salario_max": 8856.7,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-18",
-   "inscricao_texto": "18/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 003/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
     "Prefeitura"
    ]
   },
@@ -3873,6 +4002,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Angra dos Reis",
+   "titulo": "Prefeitura de Angra dos Reis - RJ abre concurso para Guarda Civil Municipal com 450 vagas totalizadas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+   "vagas": 200,
+   "vagas_texto": "200",
+   "salario_max": 3872.27,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-21",
+   "inscricao_texto": "21/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026",
+    "RETIFICAÇÃO Nº 01 AO EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-16",
+   "tags": [
+    "RJ",
+    "Medio",
+    "Policial",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de São Gonçalo",
    "titulo": "São Gonçalo recebe inscrições para Guarda Nível II até 23/12",
    "link": "https://www.pciconcursos.com.br/noticias/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12",
@@ -4100,38 +4261,6 @@
     "Medio",
     "Superior",
     "Educacao",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Angra dos Reis",
-   "titulo": "Prefeitura de Angra dos Reis - RJ abre concurso para Guarda Civil Municipal com 450 vagas totalizadas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
-   "vagas": 200,
-   "vagas_texto": "200",
-   "salario_max": 3872.27,
-   "cargos": "Guarda Civil Municipal",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-21",
-   "inscricao_texto": "21/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rj"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026",
-    "RETIFICAÇÃO Nº 01 AO EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-16",
-   "tags": [
-    "RJ",
-    "Medio",
-    "Policial",
     "Prefeitura"
    ]
   },
@@ -5148,7 +5277,7 @@
     "EDITAL Nº 16/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "MG",
     "Medio",
@@ -6875,7 +7004,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "MG",
     "Fundamental",
@@ -7740,7 +7869,7 @@
     "EDITAL Nº 12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "MG",
     "Medio",
@@ -8066,7 +8195,7 @@
     "COMUNICADO - AUSÊNCIA DE INTERPOSIÇÃO DE RECURSOS"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "MG",
     "Superior",
@@ -8285,6 +8414,36 @@
    ],
    "links_oficiais": [],
    "detalhado_em": "2026-12-17",
+   "tags": [
+    "ES",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
+   "orgao": "ICEPi - Instituto Capixaba de Ensino, Pesquisa e Inovação em Saúde",
+   "titulo": "ICEPi - ES abre seleção para mediador de orientação de TCC com bolsa de R$ 2.500,00",
+   "link": "https://www.pciconcursos.com.br/noticias/icepi-es-abre-selecao-para-mediador-de-orientacao-de-tcc-com-bolsa-de-2500",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2500.0,
+   "cargos": "Mediador de orientação de TCC",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-29",
+   "inscricao_texto": "29/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 045/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
    "tags": [
     "ES",
     "Superior",
@@ -8926,7 +9085,7 @@
     "EDITAL Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "ES",
     "Fundamental",
@@ -10749,7 +10908,7 @@
     "PRORROGAÇÃO - PROCESSO SELETIVO SIMPLIFICADO Nº 009/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "RS",
     "Medio",
@@ -11728,6 +11887,36 @@
    ]
   },
   {
+   "orgao": "Câmara de Celso Ramos",
+   "titulo": "Câmara de Celso Ramos - SC abre concurso para controlador interno",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2498.49,
+   "cargos": "Controlador Interno",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-15",
+   "inscricao_texto": "15/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SC",
+    "Superior",
+    "Legislativo"
+   ]
+  },
+  {
    "orgao": "Câmara de São Francisco do Sul",
    "titulo": "Câmara de São Francisco do Sul - SC retifica edital de concurso público",
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-do-sul-sc-retifica-edital-de-concurso-publico",
@@ -12179,6 +12368,39 @@
    ],
    "links_oficiais": [],
    "detalhado_em": "2026-12-17",
+   "tags": [
+    "SC",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Antônio Carlos",
+   "titulo": "Prefeitura de Antônio Carlos - SC abre processo seletivo com salários de até R$ 5.130,63",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 5130.63,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-28",
+   "inscricao_texto": "28/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
    "tags": [
     "SC",
     "Fundamental",
@@ -12936,7 +13158,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "SC",
     "Fundamental",
@@ -14072,6 +14294,40 @@
    ]
   },
   {
+   "orgao": "UNC - Universidade do Contestado",
+   "titulo": "UNC - SC abre processos seletivos para cargos de níveis médio e superior em Mafra",
+   "link": "https://www.pciconcursos.com.br/noticias/unc-sc-abre-processos-seletivos-para-cargos-de-niveis-medio-e-superior-em-mafra",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 4637.99,
+   "cargos": "Auxiliar Administrativo I, Analista Administrativo I",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-02",
+   "inscricao_texto": "02/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 2737/2026",
+    "EDITAL Nº 2728/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "SC",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Administrativo",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "UNESC - Universidade do Extremo Sul Catarinense",
    "titulo": "UNESC - SC abre processo seletivo para mestrado em Ciência e Engenharia de Materiais com oferta de bolsas",
    "link": "https://www.pciconcursos.com.br/noticias/unesc-sc-abre-processo-seletivo-para-mestrado-em-ciencia-e-engenharia-de-materiais-com-oferta-de-bolsas",
@@ -14366,6 +14622,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Corumbaíba",
+   "titulo": "Prefeitura de Corumbaíba - GO abre concurso público com 838 vagas no total",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
+   "vagas": 209,
+   "vagas_texto": "209",
+   "salario_max": 11912.14,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-26",
+   "inscricao_texto": "04 a 26/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-15",
+   "tags": [
+    "GO",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Câmara de Santa Helena de Goiás",
    "titulo": "Câmara de Santa Helena de Goiás - GO abre concurso público com salários de até R$ 3.386,33",
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
@@ -14594,39 +14883,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Corumbaíba",
-   "titulo": "Prefeitura de Corumbaíba - GO abre concurso público com 838 vagas no total",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-corumbaiba-go-abre-concurso-publico-com-838-vagas-no-total",
-   "vagas": 209,
-   "vagas_texto": "209",
-   "salario_max": 11912.14,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": "2027-01-04",
-   "inscricao_fim": "2027-01-26",
-   "inscricao_texto": "04 a 26/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "go"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "GO",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Santa Cruz de Goiás",
    "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre seleção para Professor e Cuidador Infantil",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-goias-go-abre-selecao-para-professor-e-cuidador-infantil",
@@ -14654,6 +14910,37 @@
     "GO",
     "Medio",
     "Superior",
+    "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Santa Cruz de Goiás",
+   "titulo": "Prefeitura de Santa Cruz de Goiás - GO abre vaga para Motorista de Transporte Escolar",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-goias-go-abre-vaga-para-motorista-de-transporte-escolar",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": null,
+   "cargos": "Motorista",
+   "escolaridade": "Fundamental",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "04 a 07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE PUBLICAÇÃO DE EDITAL PROCESSO SELETIVO SIMPLIFICADO - EDITAL Nº 14/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "GO",
+    "Fundamental",
     "Educacao",
     "Prefeitura"
    ]
@@ -14943,7 +15230,7 @@
     "DECRETO Nº 135"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "MS",
     "Medio",
@@ -15705,6 +15992,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Terra Nova do Norte",
+   "titulo": "Prefeitura de Terra Nova do Norte - MT abre processo seletivo com 38 vagas e cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-nova-do-norte-mt-abre-processo-seletivo-com-38-vagas-e-cadastro-reserva",
+   "vagas": 38,
+   "vagas_texto": "38",
+   "salario_max": 16104.5,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-28",
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "28/12/2026 a 05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "MT",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Secretaria Municipal de Saúde de Confresa",
    "titulo": "Prefeitura de Confresa - MT abre processo seletivo com 206 vagas na área da saúde",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-confresa-mt-abre-processo-seletivo-com-206-vagas-na-area-da-saude",
@@ -16450,7 +16771,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "RO",
     "Medio",
@@ -16745,7 +17066,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-14",
+   "detalhado_em": "2026-12-18",
    "tags": [
     "BA",
     "Fundamental"
@@ -17922,6 +18243,37 @@
    ]
   },
   {
+   "orgao": "CRC - Conselho Regional de Contabilidade de Pernambuco",
+   "titulo": "CRC-PE abre concurso público com vagas para níveis médio e superior em Recife",
+   "link": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
+   "vagas": 4,
+   "vagas_texto": "4",
+   "salario_max": 4908.39,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-19",
+   "inscricao_texto": "19/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 1"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-15",
+   "tags": [
+    "PE",
+    "Medio",
+    "Superior",
+    "Fiscal"
+   ]
+  },
+  {
    "orgao": "Câmara de Ipubi",
    "titulo": "Câmara de Ipubi - PE abre concurso público com 7 vagas imediatas",
    "link": "https://www.pciconcursos.com.br/noticias/camara-de-ipubi-pe-abre-concurso-publico-com-7-vagas-imediatas",
@@ -17984,37 +18336,6 @@
     "Superior",
     "Juridico",
     "Legislativo"
-   ]
-  },
-  {
-   "orgao": "CRC - Conselho Regional de Contabilidade de Pernambuco",
-   "titulo": "CRC-PE abre concurso público com vagas para níveis médio e superior em Recife",
-   "link": "https://www.pciconcursos.com.br/noticias/crc-pe-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior-em-recife",
-   "vagas": 4,
-   "vagas_texto": "4",
-   "salario_max": 4908.39,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-19",
-   "inscricao_texto": "19/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 1"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-15",
-   "tags": [
-    "PE",
-    "Medio",
-    "Superior",
-    "Fiscal"
    ]
   },
   {
@@ -18314,6 +18635,38 @@
     "PE",
     "Medio",
     "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Serra Talhada",
+   "titulo": "Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": 3052.4,
+   "cargos": "Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-26",
+   "inscricao_texto": "26/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001-9"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "PE",
+    "Medio",
+    "Superior",
+    "Social",
     "Prefeitura"
    ]
   },
@@ -18766,6 +19119,42 @@
    ]
   },
   {
+   "orgao": "Prefeitura de São Julião",
+   "titulo": "Prefeitura de São Julião - PI retoma concurso público com 110 vagas efetivas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-juliao-pi-retoma-concurso-publico-com-110-vagas-efetivas",
+   "vagas": 110,
+   "vagas_texto": "110",
+   "salario_max": 6000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-22",
+   "inscricao_fim": "2027-01-22",
+   "inscricao_texto": "Reabertura de 22/12/2026 a 22/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pi"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 1/2026",
+    "SUSPENSÃO",
+    "OFÍCIO Nº 111/2026",
+    "EDITAL Nº 1/2026 RETIFICADO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "PI",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Secretaria Municipal de Educação de Dom Expedito Lopes",
    "titulo": "Secretaria Municipal de Educação de Dom Expedito Lopes - PI abre seleção com 27 vagas",
    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-dom-expedito-lopes-pi-abre-selecao-com-27-vagas",
@@ -19019,6 +19408,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Passa e Fica",
+   "titulo": "Prefeitura de Passa e Fica - RN abre processo seletivo com 60 vagas em diversos níveis",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-passa-e-fica-rn-abre-processo-seletivo-com-60-vagas-em-diversos-niveis",
+   "vagas": 60,
+   "vagas_texto": "60",
+   "salario_max": 3000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2026-12-29",
+   "inscricao_texto": "21 a 29/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rn"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO UNIFICADO Nº 002/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-18",
+   "tags": [
+    "RN",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Arauá",
    "titulo": "Prefeitura de Arauá - SE abre processo seletivo com 395 vagas em diversas áreas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-araua-se-abre-processo-seletivo-com-395-vagas-em-diversas-areas",
@@ -19084,6 +19506,30 @@
     "Educacao",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "SANEAGO",
+   "titulo": "Concurso Saneago GO terá banca FGV e edital previsto para 2027",
+   "link": "https://concursosnobrasil.com/concursos/go/2026/12/17/concurso-saneago-go-tera-banca-fgv-e-edital-previsto-para-2027/",
+   "vagas": null,
+   "vagas_texto": "Várias",
+   "salario_max": null,
+   "status": "previsto",
+   "inscricao_inicio": null,
+   "inscricao_fim": null,
+   "inscricao_texto": "",
+   "cargos": "",
+   "escolaridade": "",
+   "publicado": "2026-12-17",
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "cnb",
+   "tags": [
+    "GO",
+    "Previsto"
    ]
   },
   {
