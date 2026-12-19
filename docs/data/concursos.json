@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T19:00:10+00:00",
+ "atualizado": "2026-12-19T23:43:10+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -3909,6 +3909,38 @@
     "Fundamental",
     "Medio",
     "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Vera Cruz",
+   "titulo": "Prefeitura de Vera Cruz - SP abre concurso com salários de até R$ 3.405,96",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vera-cruz-sp-abre-concurso-com-salarios-de-ate-3405",
+   "vagas": 3,
+   "vagas_texto": "3",
+   "salario_max": 3405.96,
+   "cargos": "Auxiliar de Saúde Bucal, Agente Comunitário de Saúde, Operador de Máquinas",
+   "escolaridade": "Fundamental / Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-17",
+   "inscricao_texto": "17/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Saude",
     "Prefeitura"
    ]
   },
@@ -7885,6 +7917,38 @@
     "MG",
     "Superior",
     "Saude"
+   ]
+  },
+  {
+   "orgao": "SMS - Secretaria Municipal de Saúde de Sete Lagoas",
+   "titulo": "Prefeitura de Sete Lagoas - MG abre processo seletivo para médico generalista na área de radiologia",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sete-lagoas-mg-abre-processo-seletivo-para-medico-generalista-na-area-de-radiologia",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2043.83,
+   "cargos": "Médico generalista",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-22",
+   "inscricao_texto": "22/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL SMS Nº 25/2026 (RECORTE DO DIÁRIO OFICIAL)"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "MG",
+    "Superior",
+    "Saude",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -11890,8 +11954,8 @@
    "orgao": "Prefeitura de Chapadão do Lageado",
    "titulo": "Prefeitura de Chapadão do Lageado - SC abre processo seletivo com salários de até R$ 21.291,71",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-chapadao-do-lageado-sc-abre-processo-seletivo-com-salarios-de-ate-21291",
-   "vagas": 9,
-   "vagas_texto": "9",
+   "vagas": 21,
+   "vagas_texto": "21",
    "salario_max": 21291.71,
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
@@ -12577,6 +12641,37 @@
     "Superior",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Peritiba",
+   "titulo": "Prefeitura de Peritiba - SC abre vaga para Farmacêutico com salário de R$ 7.194,51",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-peritiba-sc-abre-vaga-para-farmaceutico-com-salario-de-7194",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 7194.51,
+   "cargos": "Farmacêutico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-23",
+   "inscricao_texto": "23/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 05/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "SC",
+    "Superior",
+    "Saude",
+    "Prefeitura"
    ]
   },
   {
@@ -14822,6 +14917,37 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Boa Esperança do Norte",
+   "titulo": "Prefeitura de Boa Esperança do Norte - MT abre processo seletivo para conselheiro tutelar",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-esperanca-do-norte-mt-abre-processo-seletivo-para-conselheiro-tutelar",
+   "vagas": 5,
+   "vagas_texto": "5",
+   "salario_max": 3500.0,
+   "cargos": "Conselheiro Tutelar",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-22",
+   "inscricao_texto": "22/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "MT",
+    "Medio",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Brasnorte",
    "titulo": "Prefeitura de Brasnorte - MT abre processo seletivo com 14 vagas na saúde",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brasnorte-mt-abre-processo-seletivo-com-14-vagas-na-saude",
@@ -15646,38 +15772,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Pedra Branca do Amapari",
-   "titulo": "Prefeitura de Pedra Branca do Amapari - AP abre concurso público com salários de até R$ 6.000,00",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-abre-concurso-publico-com-salarios-de-ate-6000",
-   "vagas": 171,
-   "vagas_texto": "171",
-   "salario_max": 6000.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-23",
-   "inscricao_texto": "23/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ap"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-19",
-   "tags": [
-    "AP",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "UNIFAP - Universidade Federal do Amapá",
    "titulo": "UNIFAP - AP abre seleção com 25 vagas para professores bolsistas no curso de Licenciatura Indígena",
    "link": "https://www.pciconcursos.com.br/noticias/unifap-ap-abre-selecao-com-25-vagas-para-professores-bolsistas-no-curso-de-licenciatura-indigena",
@@ -15705,6 +15799,40 @@
     "AP",
     "Superior",
     "Educacao"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Pedra Branca do Amapari",
+   "titulo": "Prefeitura de Pedra Branca do Amapari - AP suspende concurso público",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedra-branca-do-amapari-ap-suspende-concurso-publico",
+   "vagas": 171,
+   "vagas_texto": "171",
+   "salario_max": 6000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "suspenso",
+   "inscricao_inicio": null,
+   "inscricao_fim": null,
+   "inscricao_texto": "Suspenso",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ap"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026",
+    "COMUNICADO OFICIAL Nº 01/2026 SUSPENSÃO",
+    "DECRETO MUNICIPAL Nº 270/2026 (DIÁRIO OFICIAL)"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "AP",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
    ]
   },
   {
@@ -15870,11 +15998,11 @@
   },
   {
    "orgao": "Prefeitura de Alto Paraíso",
-   "titulo": "Prefeitura de Alto Paraíso - RO abre processo seletivo com 16 vagas e salários de até R$ 5,3 mil na educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-e-salarios-de-ate-5-3-mil-na-educacao",
+   "titulo": "Prefeitura de Alto Paraíso - RO abre processo seletivo com 16 vagas na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alto-paraiso-ro-abre-processo-seletivo-com-16-vagas-na-educacao",
    "vagas": 16,
    "vagas_texto": "16",
-   "salario_max": 5387.16,
+   "salario_max": null,
    "cargos": "Vários Cargos",
    "escolaridade": "Fundamental / Superior",
    "status": "aberto",
@@ -15976,6 +16104,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Vilhena",
+   "titulo": "Prefeitura de Vilhena - RO abre processo seletivo com salários de até R$ 7.500,00 para engenheiros e técnicos",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vilhena-ro-abre-processo-seletivo-com-salarios-de-ate-7500-para-engenheiros-e-tecnicos",
+   "vagas": 8,
+   "vagas_texto": "8",
+   "salario_max": 7500.0,
+   "cargos": "Engenheiro Civil, Engenheiro Eletricista, Técnico em Edificações",
+   "escolaridade": "Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-29",
+   "inscricao_fim": "2027-01-15",
+   "inscricao_texto": "29/12/2026 a 15/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ro"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "RO",
+    "Tecnico",
+    "Superior",
+    "Engenharia",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "AgSUS - Agência Brasileira de Apoio à Gestão do SUS",
    "titulo": "AgSUS - RR abre seleção para o projeto Saúde nas Fronteiras com salários de até R$ 17 mil",
    "link": "https://www.pciconcursos.com.br/noticias/agsus-rr-abre-selecao-para-o-projeto-saude-nas-fronteiras-com-salarios-de-ate-17-mil",
@@ -16040,6 +16201,37 @@
     "Superior",
     "Educacao",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "UERR - Universidade Estadual de Roraima",
+   "titulo": "UERR - RR reabre seleção com 40 vagas de preceptores para o curso de Medicina",
+   "link": "https://www.pciconcursos.com.br/noticias/uerr-rr-reabre-selecao-com-40-vagas-de-preceptores-para-o-curso-de-medicina",
+   "vagas": 40,
+   "vagas_texto": "40",
+   "salario_max": 3000.0,
+   "cargos": "Preceptor",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-22",
+   "inscricao_texto": "Reaberto até 22/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 76/2026",
+    "PRIMEIRO ADITAMENTO AO EDITAL Nº 76/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "RR",
+    "Superior",
+    "Educacao"
    ]
   },
   {
@@ -16356,6 +16548,67 @@
     "Medio",
     "Superior",
     "Educacao"
+   ]
+  },
+  {
+   "orgao": "PGE - Procuradoria Geral do Estado da Bahia",
+   "titulo": "PGE - BA abre concurso público com 20 vagas para Procurador do Estado",
+   "link": "https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-20-vagas-para-procurador-do-estado",
+   "vagas": 20,
+   "vagas_texto": "20",
+   "salario_max": 11256.87,
+   "cargos": "Procurador do Estado",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-11",
+   "inscricao_fim": "2027-02-19",
+   "inscricao_texto": "11/01 a 19/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ba"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 05/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "BA",
+    "Superior",
+    "Juridico"
+   ]
+  },
+  {
+   "orgao": "PGE - Procuradoria Geral do Estado da Bahia",
+   "titulo": "PGE - BA abre concurso público com 115 vagas de níveis médio e superior",
+   "link": "https://www.pciconcursos.com.br/noticias/pge-ba-abre-concurso-publico-com-115-vagas-de-niveis-medio-e-superior",
+   "vagas": 115,
+   "vagas_texto": "115",
+   "salario_max": 5534.14,
+   "cargos": "Analista de Procuradoria, Assistente de Procuradoria",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-11",
+   "inscricao_fim": "2027-02-19",
+   "inscricao_texto": "11/01 a 19/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ba"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 06/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "BA",
+    "Medio",
+    "Superior",
+    "Juridico"
    ]
   },
   {
@@ -18157,6 +18410,38 @@
     "Fundamental",
     "Medio",
     "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de São Raimundo Nonato",
+   "titulo": "Prefeitura de São Raimundo Nonato - PI abre seleção com 199 vagas e cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-raimundo-nonato-pi-abre-selecao-com-199-vagas-e-cadastro-reserva",
+   "vagas": 199,
+   "vagas_texto": "199",
+   "salario_max": 2600.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2026-12-29",
+   "inscricao_texto": "21 a 29/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pi"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "PI",
+    "Fundamental",
+    "Medio",
     "Superior",
     "Prefeitura"
    ]
