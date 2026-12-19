@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T14:52:21+00:00",
+ "atualizado": "2026-12-19T19:00:10+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -5940,6 +5940,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Cássia",
+   "titulo": "Prefeitura de Cássia - MG abre processo seletivo para Farmacêutico",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cassia-mg-abre-processo-seletivo-para-farmaceutico",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 7122.05,
+   "cargos": "Farmacêutico",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-28",
+   "inscricao_fim": "2027-01-03",
+   "inscricao_texto": "28/12/2026 a 03/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO Nº 005/2026",
+    "RETIFICAÇÃO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "MG",
+    "Superior",
+    "Saude",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Cláudio",
    "titulo": "Prefeitura de Cláudio - MG divulga Processo Seletivo para Fisioterapeuta",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-claudio-mg-divulga-processo-seletivo-para-fisioterapeuta",
@@ -7472,6 +7505,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Virgem da Lapa",
+   "titulo": "Prefeitura de Virgem da Lapa - MG abre processo seletivo com 103 vagas na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-virgem-da-lapa-mg-abre-processo-seletivo-com-103-vagas-na-educacao",
+   "vagas": 103,
+   "vagas_texto": "103",
+   "salario_max": 5130.66,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-21",
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "21/12/2026 a 05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "SAAE - Serviço Autônomo de Água e Esgoto de Guanhães",
    "titulo": "SAAE de Guanhães - MG abre processo seletivo para o cargo de fiscal com salário de R$ 2.229,06",
    "link": "https://www.pciconcursos.com.br/noticias/saae-de-guanhaes-mg-abre-processo-seletivo-para-o-cargo-de-fiscal-com-salario-de-2229",
@@ -7562,6 +7629,40 @@
     "Medio",
     "Educacao",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Educação de Itacarambi",
+   "titulo": "Prefeitura de Itacarambi - MG abre processo seletivo para cadastro reserva em diversos níveis de escolaridade",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis-de-escolaridade",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-25",
+   "inscricao_texto": "25/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 07"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -14227,6 +14328,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Terezópolis de Goiás, Fundo Municipal de Saúde e Fundo Municipal de Assistência Social",
+   "titulo": "Prefeitura de Terezópolis de Goiás - GO abre seleção para 37 vagas imediatas e cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terezopolis-de-goias-go-abre-selecao-para-37-vagas-imediatas-e-cadastro-reserva",
+   "vagas": 37,
+   "vagas_texto": "37",
+   "salario_max": 4590.44,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-29",
+   "inscricao_fim": "2026-12-30",
+   "inscricao_texto": "29 a 30/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "GO",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Saude",
+    "Social",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura e Câmara de Inaciolândia",
    "titulo": "Prefeitura e Câmara de Inaciolândia - GO reabrem inscrições para concurso com 74 vagas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-inaciolandia-go-reabrem-inscricoes-para-concurso-com-74-vagas",
@@ -16221,6 +16356,37 @@
     "Medio",
     "Superior",
     "Educacao"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Riachão das Neves",
+   "titulo": "Prefeitura de Riachão das Neves - BA abre seleção para 9 vagas e cadastro de reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-selecao-para-9-vagas-e-cadastro-de-reserva",
+   "vagas": 9,
+   "vagas_texto": "9",
+   "salario_max": 3242.0,
+   "cargos": "Agente Comunitário de Saúde, Agente de Combate às Endemias",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-24",
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "24/12/2026 a 10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ba"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-19",
+   "tags": [
+    "BA",
+    "Medio",
+    "Saude",
+    "Prefeitura"
    ]
   },
   {
