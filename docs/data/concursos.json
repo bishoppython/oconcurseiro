@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T01:05:22+00:00",
+ "atualizado": "2026-12-25T16:14:06+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -99,6 +99,118 @@
    ]
   },
   {
+   "orgao": "Com1ºDN - Comando do 1º Distrito Naval",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG prorroga seleção para oficiais temporários",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-prorroga-selecao-para-oficiais-temporarios",
+   "vagas": 181,
+   "vagas_texto": "181",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj",
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÃO Nº 04/2026 (OFICIAIS-RM2-MD)",
+    "AVISO DE CONVOCAÇÃO Nº 05/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 04/2026 (OFICIAIS-RM2-MD) - VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 05/2026 (OFICIAIS-RM2) - VERSÃO ATUALIZADA",
+    "NOTA INFORMATIVA Nº 13/2026 - PRORROGAÇÃO DOS AVISOS 04 E 05",
+    "NOTA INFORMATIVA Nº 19/2026 - INCLUSÃO E ACRÉSCIMO DE VAGAS"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RJ",
+    "MG",
+    "Superior",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - AM e RO prorroga inscrições de seleção para Oficiais Temporários",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-am-e-ro-prorroga-inscricoes-de-selecao-para-oficiais-temporarios",
+   "vagas": 23,
+   "vagas_texto": "23",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "am",
+    "ro"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2) - RETIFICADO EM 25/11/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "AM",
+    "RO",
+    "Superior",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Comando do 7º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 7º Distrito Naval prorroga processo seletivo para 18 vagas de oficiais temporários",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-7-distrito-naval-prorroga-processo-seletivo-para-18-vagas-de-oficiais-temporarios",
+   "vagas": 18,
+   "vagas_texto": "18",
+   "salario_max": null,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "df",
+    "go",
+    "to"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 (OFICIAIS-RM2)",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 04 RETIFICAÇÃO DO AVISO DE CONVOCAÇÃO",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 05 PRORROGAÇÃO DAS INSCRIÇÕES",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 06 ALTERAÇÃO DE VAGAS",
+    "COMUNICADO AOS VOLUNTÁRIOS Nº 07 ALTERAÇÃO DO CALENDÁRIO DE EVENTOS",
+    "AVISO DE CONVOCAÇÃO Nº 01/2026 VERSÃO RETIFICADA"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "DF",
+    "GO",
+    "TO",
+    "Superior",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Marinha do Brasil",
    "titulo": "Marinha do Brasil - SSPM abre concurso com 1.000 vagas para Escolas de Aprendizes-Marinheiros",
    "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
@@ -127,6 +239,86 @@
     "Medio",
     "Educacao",
     "Militar"
+   ]
+  },
+  {
+   "orgao": "Marinha do Brasil - Comando do 3º Distrito Naval",
+   "titulo": "Marinha do Brasil - 3º Distrito Naval prorroga seleção para Oficiais Temporários",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-3-distrito-naval-prorroga-selecao-para-oficiais-temporarios",
+   "vagas": 35,
+   "vagas_texto": "35",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce",
+    "rn",
+    "pb",
+    "pe",
+    "al"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 - VERSÃO ATUALIZADA"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "CE",
+    "RN",
+    "PB",
+    "PE",
+    "AL",
+    "Superior",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Marinha do Brasil - Comando do 4º Distrito Naval",
+   "titulo": "Marinha do Brasil - 4º Distrito Naval prorroga seleção para oficiais temporários com 26 vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-4-distrito-naval-prorroga-selecao-para-oficiais-temporarios-com-26-vagas",
+   "vagas": 26,
+   "vagas_texto": "26",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pa",
+    "ap",
+    "ma",
+    "pi"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2) - RETIFICADO",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD) - RETIFICADO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "PA",
+    "AP",
+    "MA",
+    "PI",
+    "Superior",
+    "Militar",
+    "Temporario"
    ]
   },
   {
@@ -739,6 +931,37 @@
    ]
   },
   {
+   "orgao": "Com8ºDN - Comando do 8º Distrito Naval",
+   "titulo": "Comando do 8º Distrito Naval - SP abre seleção para o Serviço Militar Voluntário com 9 vagas de nível médio técnico",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-8-distrito-naval-sp-abre-selecao-para-o-servico-militar-voluntario-com-9-vagas-de-nivel-medio-tecnico",
+   "vagas": 9,
+   "vagas_texto": "9",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "SP",
+    "Medio",
+    "Tecnico",
+    "Militar"
+   ]
+  },
+  {
    "orgao": "COMAER - Comando da Aeronáutica",
    "titulo": "Comando da Aeronáutica - SP: Processo seletivo abre 173 vagas para sargentos na EEAR",
    "link": "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-processo-seletivo-abre-173-vagas-para-sargentos-na-eear",
@@ -766,6 +989,45 @@
     "SP",
     "Medio",
     "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Comando do 8º Distrito Naval - Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 8º Distrito Naval prorroga seleções com 39 vagas de Oficiais RM2 em SP e PR",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-8-distrito-naval-prorroga-selecoes-com-39-vagas-de-oficiais-rm2-em-sp-e-pr",
+   "vagas": 39,
+   "vagas_texto": "39",
+   "salario_max": null,
+   "cargos": "Oficiais temporários RM2",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 (OFICIAIS-RM2)",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2-MD)",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 02 ACRÉSCIMO DE VAGA",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 01 RETIFICAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 03/2026 PRORROGAÇÃO",
+    "AVISO Nº 03/2026 NOTA INFORMATIVA Nº 02/2026 PRORROGAÇÃO",
+    "AVISO Nº 02/2026 NOTA INFORMATIVA Nº 04 ACRÉSCIMO DE VAGAS",
+    "AVISO DE CONVOCAÇÃO Nº 02/2026 VERSÃO RETIFICADA",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 VERSÃO RETIFICADA"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "SP",
+    "Superior",
     "Militar",
     "Temporario"
    ]
@@ -801,38 +1063,6 @@
     "Tecnico",
     "Superior",
     "Saude"
-   ]
-  },
-  {
-   "orgao": "ETEC - Escola Técnica Estadual Parque Belém",
-   "titulo": "CEETEPS - SP: ETEC Parque Belém abre vaga para auxiliar de docente na área da saúde",
-   "link": "https://www.pciconcursos.com.br/noticias/ceeteps-sp-etec-parque-belem-abre-vaga-para-auxiliar-de-docente-na-area-da-saude",
-   "vagas": 1,
-   "vagas_texto": "1",
-   "salario_max": 3113.11,
-   "cargos": "Auxiliar de Docente",
-   "escolaridade": "Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 220/03/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-25",
-   "tags": [
-    "SP",
-    "Tecnico",
-    "Superior",
-    "Saude",
-    "Educacao"
    ]
   },
   {
@@ -4609,6 +4839,39 @@
    ]
   },
   {
+   "orgao": "Marinha do Brasil",
+   "titulo": "Comando do 1º Distrito Naval - RJ/MG/ES abre seleção com 358 vagas temporárias",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-1-distrito-naval-rj-mg-es-abre-selecao-com-358-vagas-temporarias",
+   "vagas": 358,
+   "vagas_texto": "358",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 08/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RJ",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Angra dos Reis",
    "titulo": "Prefeitura de Angra dos Reis - RJ abre concurso para Guarda Civil Municipal com 450 vagas totalizadas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-abre-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
@@ -6748,6 +7011,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Janaúba",
+   "titulo": "Secretaria Municipal de Educação de Janaúba - MG abre seleção para profissionais em 2027",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-janauba-mg-abre-selecao-para-profissionais-em-2027",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": null,
+   "cargos": "Auxiliar, Profissional de Apoio Escolar, Pedagogo, Professor, Monitor e Motorista",
+   "escolaridade": "Fundamental Incompleto / Médio / Magistério / Superior Incompleto / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-09",
+   "inscricao_texto": "09/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "PORTARIA Nº 188"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Juruaia",
    "titulo": "Prefeitura de Juruaia - MG abre processo seletivo com vagas para educação especial",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruaia-mg-abre-processo-seletivo-com-vagas-para-educacao-especial",
@@ -7521,6 +7817,43 @@
    ]
   },
   {
+   "orgao": "Prefeitura de São João do Paraíso",
+   "titulo": "Prefeitura de São João do Paraíso - MG prorroga inscrições de processo seletivo para a Educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 3078.37,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-01",
+   "inscricao_texto": "Prorrogado até 01/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026",
+    "RETIFICAÇÃO 01/2026 DO EDITAL Nº 001/2026-SME",
+    "RETIFICAÇÃO 02/2026 DO EDITAL Nº 001/2026-SME",
+    "RETIFICAÇÃO 03/2026 DO EDITAL Nº 001/2026-SME"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de São José do Divino",
    "titulo": "Prefeitura de São José do Divino - MG abre concurso público para diversos cargos",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
@@ -7681,39 +8014,6 @@
     "Fundamental",
     "Medio",
     "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Timóteo",
-   "titulo": "Prefeitura de Timóteo - MG abre processo seletivo com 25 vagas para assistência social",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timoteo-mg-abre-processo-seletivo-com-25-vagas-para-assistencia-social",
-   "vagas": 25,
-   "vagas_texto": "25",
-   "salario_max": 4269.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 006/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-25",
-   "tags": [
-    "MG",
-    "Medio",
-    "Superior",
-    "Social",
     "Prefeitura",
     "Temporario"
    ]
@@ -8490,6 +8790,38 @@
    "tags": [
     "ES",
     "Fundamental",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Sooretama",
+   "titulo": "Prefeitura de Sooretama - ES abre processo seletivo para profissionais da educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sooretama-es-abre-processo-seletivo-para-profissionais-da-educacao",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-28",
+   "inscricao_texto": "28/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "es"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 20/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "ES",
+    "Superior",
+    "Educacao",
     "Prefeitura",
     "Temporario"
    ]
@@ -9820,6 +10152,72 @@
    ]
   },
   {
+   "orgao": "Com5ºDN - Comando do 5º Distrito Naval",
+   "titulo": "Marinha do Brasil - RS e SC abre 27 vagas para serviço militar voluntário temporário",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rs-e-sc-abre-27-vagas-para-servico-militar-voluntario-temporario",
+   "vagas": 27,
+   "vagas_texto": "27",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2027"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RS",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Comando do 5º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 5º Distrito Naval prorroga seleção com 6 vagas para Oficiais Médicos Temporários no RS",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-5-distrito-naval-prorroga-selecao-com-6-vagas-para-oficiais-medicos-temporarios-no-rs",
+   "vagas": 6,
+   "vagas_texto": "6",
+   "salario_max": null,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "Prorrogado até 10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "COMANDO DO 5º DISTRITO NAVAL - AVISO DE CONVOCAÇÃO Nº 02/2027",
+    "AVISO DE CONVOCAÇÃO Nº 02/2027 - RETIFICADO (COMUNICADO Nº 009)"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RS",
+    "Superior",
+    "Saude",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "FHSTE - Fundação Hospitalar Santa Terezinha de Erechim",
    "titulo": "Fundação Hospitalar Santa Terezinha de Erechim - RS abre seleção para cadastro reserva e preenchimento imediato",
    "link": "https://www.pciconcursos.com.br/noticias/fundacao-hospitalar-santa-terezinha-de-erechim-rs-abre-selecao-para-cadastro-reserva-e-preenchimento-imediato",
@@ -10530,37 +10928,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Forquetinha",
-   "titulo": "Prefeitura de Forquetinha - RS abre processo seletivo para instrutor de atividades físicas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-forquetinha-rs-abre-processo-seletivo-para-instrutor-de-atividades-fisicas",
-   "vagas": 2,
-   "vagas_texto": "2",
-   "salario_max": 3000.0,
-   "cargos": "Instrutor de Atividades Físicas",
-   "escolaridade": "Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rs"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 30"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-24",
-   "tags": [
-    "RS",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Gramado",
    "titulo": "Prefeitura de Gramado - RS abre concurso com 190 vagas e cadastro reserva na educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-concurso-com-190-vagas-e-cadastro-reserva-na-educacao",
@@ -11027,9 +11394,9 @@
    "cargos": "Merendeira",
    "escolaridade": "Fundamental",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-25",
+   "inscricao_inicio": null,
    "inscricao_fim": "2026-12-31",
-   "inscricao_texto": "25 a 31/12/2026",
+   "inscricao_texto": "31/12/2026",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -14503,6 +14870,40 @@
    ]
   },
   {
+   "orgao": "Com7ºDN - Comando do 7º Distrito Naval",
+   "titulo": "Marinha do Brasil - DF e TO: Processo Seletivo abre 37 vagas para Praças temporários",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-df-e-to-processo-seletivo-abre-37-vagas-para-pracas-temporarios",
+   "vagas": 37,
+   "vagas_texto": "37",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "df"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 02/2026",
+    "COMUNICADO AOS VOLUNTÁRIOS - 02"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "DF",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "CONFEF - Conselho Federal de Educação Física",
    "titulo": "CONFEF - DF abre concurso com 32 vagas e cadastro reserva para níveis médio e superior",
    "link": "https://www.pciconcursos.com.br/noticias/confef-df-abre-concurso-com-32-vagas-e-cadastro-reserva-para-niveis-medio-e-superior",
@@ -14565,42 +14966,6 @@
     "Superior",
     "Tribunais",
     "Juridico"
-   ]
-  },
-  {
-   "orgao": "IGESDF - Instituto de Gestão Estratégica de Saúde do Distrito Federal",
-   "titulo": "IGESDF - DF anuncia processos seletivos para níveis fundamental, médio e superior",
-   "link": "https://www.pciconcursos.com.br/noticias/igesdf-df-anuncia-processos-seletivos-para-niveis-fundamental-medio-e-superior",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 4451.35,
-   "cargos": "Analista I, Recepcionista, Auxiliar de Manutenção Predial",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "df"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 140/2026",
-    "EDITAL Nº 141/2026",
-    "EDITAL Nº 142/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-24",
-   "tags": [
-    "DF",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Saude",
-    "Administrativo",
-    "Temporario"
    ]
   },
   {
@@ -14822,38 +15187,6 @@
    ]
   },
   {
-   "orgao": "Câmara de Santa Helena de Goiás",
-   "titulo": "Câmara de Santa Helena de Goiás - GO abre concurso público com salários de até R$ 3.386,33",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-santa-helena-de-goias-go-abre-concurso-publico-com-salarios-de-ate-3386",
-   "vagas": 25,
-   "vagas_texto": "25",
-   "salario_max": 3386.33,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-13",
-   "inscricao_texto": "13/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "go"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL 01"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-23",
-   "tags": [
-    "GO",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Legislativo"
-   ]
-  },
-  {
    "orgao": "FME - Fundo Municipal de Educação de Cachoeira Dourada",
    "titulo": "Fundo Municipal de Educação de Cachoeira Dourada - GO abre seleção com 52 vagas e cadastro reserva",
    "link": "https://www.pciconcursos.com.br/noticias/fundo-municipal-de-educacao-de-cachoeira-dourada-go-abre-selecao-com-52-vagas-e-cadastro-reserva",
@@ -15027,9 +15360,9 @@
    "cargos": "Nutricionista, Professor",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-21",
-   "inscricao_texto": "21/01/2027",
+   "inscricao_inicio": "2027-01-20",
+   "inscricao_fim": "2027-02-19",
+   "inscricao_texto": "20/01 a 19/02/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -15215,7 +15548,7 @@
    "vagas_texto": "261",
    "salario_max": 4648.64,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
    "status": "aberto",
    "inscricao_inicio": "2027-02-10",
    "inscricao_fim": "2027-03-04",
@@ -15341,6 +15674,38 @@
     "Fundamental",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Comando do 6º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - MS abre seleção para 14 vagas e cadastro de reserva no 6º Distrito Naval",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-ms-abre-selecao-para-14-vagas-e-cadastro-de-reserva-no-6-distrito-naval",
+   "vagas": 14,
+   "vagas_texto": "14",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ms"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 04/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "MS",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar"
    ]
   },
   {
@@ -16234,38 +16599,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de São Pedro da Cipa",
-   "titulo": "Prefeitura de São Pedro da Cipa - MT abre processo seletivo para cadastro reserva com salários de até R$ 6.042,33",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-da-cipa-mt-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-6042",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 6042.33,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mt"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-25",
-   "tags": [
-    "MT",
-    "Medio",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Sorriso",
    "titulo": "Prefeitura de Sorriso - MT abre processo seletivo com 64 vagas na educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sorriso-mt-abre-processo-seletivo-com-64-vagas-na-educacao",
@@ -16458,40 +16791,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Porto Esperidião",
-   "titulo": "Prefeitura de Porto Esperidião - MT suspende processo seletivo antes do início das inscrições",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-esperidiao-mt-suspende-processo-seletivo-antes-do-inicio-das-inscricoes",
-   "vagas": 72,
-   "vagas_texto": "72",
-   "salario_max": 4008.25,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "suspenso",
-   "inscricao_inicio": null,
-   "inscricao_fim": null,
-   "inscricao_texto": "Suspenso",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mt"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026",
-    "DECRETO Nº 39/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-25",
-   "tags": [
-    "MT",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Rio Branco e Câmara de Rio Branco",
    "titulo": "Prefeitura e Câmara de Rio Branco - MT têm concurso público suspenso",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-rio-branco-mt-tem-concurso-publico-suspenso",
@@ -16525,6 +16824,38 @@
     "Superior",
     "Legislativo",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Com9ºDN - Comando do 9º Distrito Naval",
+   "titulo": "Comando do 9º Distrito Naval - AM/RO abre 35 vagas para Serviço Militar Voluntário",
+   "link": "https://www.pciconcursos.com.br/noticias/comando-do-9-distrito-naval-am-ro-abre-35-vagas-para-servico-militar-voluntario",
+   "vagas": 35,
+   "vagas_texto": "35",
+   "salario_max": null,
+   "cargos": "Cabo, Marinheiro Especializado",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "am"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "AM",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar"
    ]
   },
   {
@@ -16977,6 +17308,39 @@
    "tags": [
     "PA",
     "Fundamental",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Com4ºDN - Comando do 4º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - PA: Processo Seletivo abre 27 vagas para praças temporárias em Belém",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-pa-processo-seletivo-abre-27-vagas-para-pracas-temporarias-em-belem",
+   "vagas": 27,
+   "vagas_texto": "27",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pa"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 04/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "PA",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar",
     "Temporario"
    ]
   },
@@ -17741,6 +18105,75 @@
    ]
   },
   {
+   "orgao": "Com2ºDN - Comando do 2º Distrito Naval",
+   "titulo": "Marinha do Brasil - Com2ºDN abre seleção com 65 vagas para praças temporários na BA e SE",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-com2-dn-abre-selecao-com-65-vagas-para-pracas-temporarios-na-ba-e-se",
+   "vagas": 65,
+   "vagas_texto": "65",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ba"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 4/2026",
+    "CRONOGRAMA DE EVENTOS"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "BA",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Comando do 2º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - 2º Distrito Naval prorroga inscrições para 24 vagas de oficiais temporários na Bahia",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-2-distrito-naval-prorroga-inscricoes-para-24-vagas-de-oficiais-temporarios-na-bahia",
+   "vagas": 24,
+   "vagas_texto": "24",
+   "salario_max": null,
+   "cargos": "Oficiais Temporários",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Prorrogado até 11/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ba"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 2/2026 (OFICIAIS-RM2 DEMAIS ÁREAS)",
+    "AVISO DE CONVOCAÇÃO Nº 2/2026 - ALTERAÇÃO 2",
+    "ANEXO I - CALENDÁRIO DE EVENTOS - ALTERAÇÃO 2",
+    "AVISO DE CONVOCAÇÃO Nº 03/2026 (OFICIAIS-RM2 - MÉDICOS) - ALTERAÇÃO 2",
+    "ANEXO I - CALENDÁRIO DE EVENTOS - MÉDICOS - ALTERAÇÃO 2"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "BA",
+    "Superior",
+    "Militar",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "CREF13/BA - Conselho Regional de Educação Física da 13ª Região do Estado da Bahia",
    "titulo": "CREF13/BA - BA abre concurso público com vagas de nível superior em Salvador",
    "link": "https://www.pciconcursos.com.br/noticias/cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador",
@@ -18254,6 +18687,39 @@
    ]
   },
   {
+   "orgao": "ISGH - Hospital Regional do Vale do Jaguaribe",
+   "titulo": "ISGH - CE abre vagas para médicos com salários de R$ 10.117,26 no Hospital Regional do Vale do Jaguaribe",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vagas-para-medicos-com-salarios-de-10117-no-hospital-regional-do-vale-do-jaguaribe",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 10117.26,
+   "cargos": "Médico Cirurgião Torácico, Médico Radiologista",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-31",
+   "inscricao_texto": "31/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/247",
+    "ADITIVO Nº 07 AO EDITAL Nº 2026/247",
+    "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/296",
+    "ADITIVO Nº 02 AO EDITAL Nº 2026/296"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "CE",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
    "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
    "titulo": "ISGH - CE prorroga inscrições para coordenador de psicologia hospitalar no HRN",
    "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-para-coordenador-de-psicologia-hospitalar-no-hrn",
@@ -18282,6 +18748,48 @@
     "CE",
     "Superior",
     "Saude"
+   ]
+  },
+  {
+   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+   "titulo": "ISGH - CE prorroga inscrições de dois dos cinco processos seletivos",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-prorroga-inscricoes-de-dois-dos-cinco-processos-seletivos",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 11306.51,
+   "cargos": "Analista Contábil I, Médico Cardiologista para Ecocardiograma",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-31",
+   "inscricao_texto": "Prorrogado até 31/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/276",
+    "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/283",
+    "ADITIVO Nº 02 AO EDITAL Nº 2026/283",
+    "EDITAL Nº 2026/305 - ANALISTA DE CONTROLE INTERNO",
+    "ADITIVO 03 DO EDITAL Nº 2026/276",
+    "EDITAL Nº 2026/286 - MÉDICO CARDIOLOGISTA PARA ECOCARDIOGRAMA",
+    "ADITIVO 02 DO EDITAL Nº 2026/286",
+    "EDITAL Nº 2026/287 - MÉDICO CARDIOLOGISTA DIARISTA",
+    "ADITIVO 02 DO EDITAL Nº 2026/287",
+    "ADITIVO 04 AO EDITAL Nº 2026/276",
+    "ADITIVO 03 AO EDITAL Nº 2026/286"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "CE",
+    "Superior",
+    "Saude",
+    "Fiscal",
+    "Temporario"
    ]
   },
   {
@@ -18346,6 +18854,37 @@
     "Superior",
     "Saude",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "ISGH - Instituto de Saúde e Gestão Hospitalar",
+   "titulo": "ISGH - CE abre vaga e cadastro reserva para Analista de Desenvolvimento Humano II",
+   "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-vaga-e-cadastro-reserva-para-analista-de-desenvolvimento-humano-ii",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 3770.56,
+   "cargos": "Analista de Desenvolvimento Humano II",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-30",
+   "inscricao_texto": "30/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO EXTERNO Nº 2026/265",
+    "ADITIVO Nº 06 AO EDITAL Nº 2026/265"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "CE",
+    "Superior",
+    "Saude"
    ]
   },
   {
@@ -18901,47 +19440,6 @@
     "Tecnico",
     "Superior",
     "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "SEAP - Secretaria de Estado de Administração Penitenciária",
-   "titulo": "SEAP - MA abre 9 processos seletivos para cadastro reserva em unidades prisionais",
-   "link": "https://www.pciconcursos.com.br/noticias/seap-ma-abre-9-processos-seletivos-para-cadastro-reserva-em-unidades-prisionais",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 3644.68,
-   "cargos": "Auxiliar Penitenciário Temporário, Especialista Penitenciário, Técnico Penitenciário Administrativo",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ma"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 173/2026",
-    "EDITAL Nº 174/2026",
-    "EDITAL Nº 175/2026",
-    "EDITAL Nº 176/2026",
-    "EDITAL Nº 177/2026",
-    "EDITAL Nº 178/2026",
-    "EDITAL Nº 179/2026",
-    "EDITAL Nº 180/2026",
-    "EDITAL Nº 181/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-25",
-   "tags": [
-    "MA",
-    "Medio",
-    "Superior",
-    "Policial",
-    "Administrativo",
-    "Temporario"
    ]
   },
   {
@@ -20174,6 +20672,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Conceição do Canindé",
+   "titulo": "Prefeitura de Conceição do Canindé - PI abre seleção com 65 vagas e cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-conceicao-do-caninde-pi-abre-selecao-com-65-vagas-e-cadastro-reserva",
+   "vagas": 65,
+   "vagas_texto": "65",
+   "salario_max": 2565.32,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pi"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 2/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "PI",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Cristino Castro",
    "titulo": "Prefeitura de Cristino Castro - PI abre processo seletivo com 128 vagas e salários de até R$ 2.565,31",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cristino-castro-pi-abre-processo-seletivo-com-128-vagas-e-salarios-de-ate-2565",
@@ -20656,6 +21186,38 @@
    ]
   },
   {
+   "orgao": "Com3ºDN - Comando do 3º Distrito Naval da Marinha do Brasil",
+   "titulo": "Marinha do Brasil - RN, CE, PE e AL abre seleção com 106 vagas de nível fundamental e médio técnico",
+   "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-rn-ce-pe-e-al-abre-selecao-com-106-vagas-de-nivel-fundamental-e-medio-tecnico",
+   "vagas": 106,
+   "vagas_texto": "106",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-02-03",
+   "inscricao_texto": "03/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rn"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "AVISO DE CONVOCAÇÃO Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RN",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Militar"
+   ]
+  },
+  {
    "orgao": "DPE/RN - Defensoria Pública do Estado do Rio Grande do Norte",
    "titulo": "Defensoria Pública do Rio Grande do Norte - RN abre concurso para Defensor Público Substituto com salário de R$ 32.379,22",
    "link": "https://www.pciconcursos.com.br/noticias/defensoria-publica-do-rio-grande-do-norte-rn-abre-concurso-para-defensor-publico-substituto-com-salario-de-32379",
@@ -20783,40 +21345,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Janduís",
-   "titulo": "Prefeitura de Janduís - RN abre processo seletivo para preencher 8 vagas temporárias",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-janduis-rn-abre-processo-seletivo-para-preencher-8-vagas-temporarias",
-   "vagas": 8,
-   "vagas_texto": "8",
-   "salario_max": 2532.81,
-   "cargos": "Técnico de Referência, Educador Social, Assistente Social",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-24",
-   "inscricao_texto": "24/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rn"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-22",
-   "tags": [
-    "RN",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Social",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Jardim do Seridó",
    "titulo": "Prefeitura de Jardim do Seridó - RN abre processo seletivo com 25 vagas e cadastro de reserva",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardim-do-serido-rn-abre-processo-seletivo-com-25-vagas-e-cadastro-de-reserva",
@@ -20914,6 +21442,37 @@
     "Superior",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Santana do Seridó",
+   "titulo": "Prefeitura de Santana do Seridó - RN reabre concurso público para Odontólogo",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-serido-rn-reabre-concurso-publico-para-odontologo",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 2183.09,
+   "cargos": "Odontólogo",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "Reaberto até 07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rn"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL RETIFICADO Nº 007/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-25",
+   "tags": [
+    "RN",
+    "Superior",
+    "Saude",
+    "Prefeitura"
    ]
   },
   {
