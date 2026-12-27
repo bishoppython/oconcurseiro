@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-27T00:26:43+00:00",
+ "atualizado": "2026-12-27T15:51:14+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -2197,6 +2197,36 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Cajamar",
+   "titulo": "Prefeitura de Cajamar - SP abre seleção para cadastro reserva de estagiários de nível superior",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cajamar-sp-abre-selecao-para-cadastro-reserva-de-estagiarios-de-nivel-superior",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 1502.64,
+   "cargos": "Estagiário",
+   "escolaridade": "Superior Incompleto",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-26",
+   "inscricao_texto": "04 a 26/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "SP",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Campina do Monte Alegre",
    "titulo": "Prefeitura de Campina do Monte Alegre - SP abre seleção para todos os níveis de escolaridade",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campina-do-monte-alegre-sp-abre-selecao-para-todos-os-niveis-de-escolaridade",
@@ -2615,40 +2645,6 @@
     "SP",
     "Medio",
     "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura de Dracena",
-   "titulo": "Prefeitura de Dracena - SP abre seleção para cadastro de reserva na educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 1890.84,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 002"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-24",
-   "tags": [
-    "SP",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Educacao",
     "Prefeitura"
    ]
   },
@@ -4839,6 +4835,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Cordeiro",
+   "titulo": "Prefeitura de Cordeiro - RJ abre processo seletivo com 55 vagas para apoio escolar",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiro-rj-abre-processo-seletivo-com-55-vagas-para-apoio-escolar",
+   "vagas": 55,
+   "vagas_texto": "55",
+   "salario_max": 2407.6,
+   "cargos": "Profissional de Apoio Escolar",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-06",
+   "inscricao_texto": "04 a 06/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "DECRETO Nº 185/2026 E EDITAL Nº 001/2026 - REPUBLICAÇÃO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "RJ",
+    "Medio",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Italva",
    "titulo": "Prefeitura de Italva - RJ abre concurso com salários de até R$ 12.132,37",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-italva-rj-abre-concurso-com-salarios-de-ate-12132",
@@ -5618,7 +5646,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-23",
+   "detalhado_em": "2026-12-27",
    "tags": [
     "MG",
     "Medio",
@@ -5649,7 +5677,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-23",
+   "detalhado_em": "2026-12-27",
    "tags": [
     "MG",
     "Superior",
@@ -6886,6 +6914,40 @@
     "Saude",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Itacarambi",
+   "titulo": "Prefeitura de Itacarambi - MG abre seleção para fonoaudiólogo, motorista e fiscal sanitário",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itacarambi-mg-abre-selecao-para-fonoaudiologo-motorista-e-fiscal-sanitario",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 3747.59,
+   "cargos": "Fiscal Sanitário, Fonoaudiólogo, Motorista",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2026-12-29",
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "29/12/2026 a 05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 10/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Saude",
+    "Fiscal",
+    "Prefeitura"
    ]
   },
   {
@@ -9280,9 +9342,9 @@
    "cargos": "Profissional de Suporte Escolar",
    "escolaridade": "Médio / Magistério / Superior Incompleto / Superior",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-27",
+   "inscricao_inicio": null,
    "inscricao_fim": "2027-01-03",
-   "inscricao_texto": "27/12/2026 a 03/01/2027",
+   "inscricao_texto": "03/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -10121,6 +10183,37 @@
     "Tecnico",
     "Superior",
     "Educacao"
+   ]
+  },
+  {
+   "orgao": "Câmara de Vereadores de São Francisco de Paula",
+   "titulo": "Câmara de São Francisco de Paula - RS abre seleção para Contador",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-de-paula-rs-abre-selecao-para-contador",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 6279.68,
+   "cargos": "Contador",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-04",
+   "inscricao_texto": "04/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "RS",
+    "Superior",
+    "Fiscal",
+    "Legislativo"
    ]
   },
   {
@@ -12503,42 +12596,6 @@
    ]
   },
   {
-   "orgao": "Pedras Grandes (FUMPEG e SAMAE)",
-   "titulo": "Município de Pedras Grandes - SC abre processos seletivos com 11 vagas e cadastro reserva",
-   "link": "https://www.pciconcursos.com.br/noticias/municipio-de-pedras-grandes-sc-abre-processos-seletivos-com-11-vagas-e-cadastro-reserva",
-   "vagas": 11,
-   "vagas_texto": "11",
-   "salario_max": 15741.82,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE PROCESSO SELETIVO Nº 001/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 001/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-27",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Agrolândia",
    "titulo": "Prefeitura de Agrolândia - SC abre processo seletivo para cadastro de reserva com salários de até R$ 4.945,65.",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-agrolandia-sc-abre-processo-seletivo-para-cadastro-de-reserva-com-salarios-de-ate-4945-65",
@@ -13440,13 +13497,13 @@
   },
   {
    "orgao": "Prefeitura de Jacinto Machado",
-   "titulo": "Município de Jacinto Machado - SC abre 4 processos seletivos com 94 vagas e salários de até R$ 16 mil",
-   "link": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
-   "vagas": 94,
-   "vagas_texto": "94",
+   "titulo": "Jacinto Machado - SC suspende parcialmente processos seletivos; 39 vagas permanecem disponíveis",
+   "link": "https://www.pciconcursos.com.br/noticias/jacinto-machado-sc-suspende-parcialmente-processos-seletivos-39-vagas-permanecem-disponiveis",
+   "vagas": 39,
+   "vagas_texto": "39",
    "salario_max": 16707.51,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio Incompleto / Médio / Técnico / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
    "inscricao_fim": "2026-12-27",
@@ -13461,7 +13518,9 @@
     "EDITAL DE PROCESSO SELETIVO Nº 01/2026",
     "EDITAL DE PROCESSO SELETIVO Nº 02/2026",
     "EDITAL DE PROCESSO SELETIVO Nº 03/2026",
-    "EDITAL DE PROCESSO SELETIVO Nº 04/2026"
+    "EDITAL DE PROCESSO SELETIVO Nº 04/2026",
+    "COMUNICADO OFICIAL - PROCESSOS SELETIVOS Nº 02, 03 E 04/2026 - SUSPENSÃO",
+    "EDITAL Nº 01/2026 - RETIFICAÇÃO"
    ],
    "links_oficiais": [],
    "detalhado_em": "2026-12-27",
@@ -14668,40 +14727,6 @@
    ]
   },
   {
-   "orgao": "Secretaria Municipal de Educação de Governador Celso Ramos",
-   "titulo": "Secretaria de Educação de Governador Celso Ramos - SC abre 82 vagas temporárias",
-   "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-de-governador-celso-ramos-sc-abre-82-vagas-temporarias",
-   "vagas": 82,
-   "vagas_texto": "82",
-   "salario_max": 5130.63,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sc"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 014/2026",
-    "EDITAL Nº 015/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-27",
-   "tags": [
-    "SC",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "SEMSA - Secretaria Municipal de Saúde",
    "titulo": "Prefeitura de Schroeder - SC abre vagas para níveis técnico e superior na saúde",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-vagas-para-niveis-tecnico-e-superior-na-saude",
@@ -15053,8 +15078,8 @@
   },
   {
    "orgao": "MS - Ministério da Saúde",
-   "titulo": "Mais Médicos abre seleção com 791 vagas no 46º ciclo",
-   "link": "https://www.pciconcursos.com.br/noticias/mais-medicos-abre-selecao-com-791-vagas-no-46-ciclo",
+   "titulo": "Mais Médicos prorroga inscrições de seleção com 791 vagas no 46º ciclo",
+   "link": "https://www.pciconcursos.com.br/noticias/mais-medicos-prorroga-inscricoes-de-selecao-com-791-vagas-no-46-ciclo",
    "vagas": 791,
    "vagas_texto": "791",
    "salario_max": 14121.63,
@@ -15062,8 +15087,8 @@
    "escolaridade": "Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
+   "inscricao_fim": "2027-01-08",
+   "inscricao_texto": "Prorrogado até 08/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -15072,10 +15097,12 @@
    "fonte": "pci",
    "editais": [
     "EDITAL Nº 33/2026",
-    "CRONOGRAMA DO EDITAL DE MÉDICOS - 46º CICLO"
+    "CRONOGRAMA DO EDITAL DE MÉDICOS - 46º CICLO",
+    "CRONOGRAMA DO EDITAL DE MÉDICOS - 46º CICLO - RETIFICADO 24/12/2026",
+    "COMUNICADO OFICIAL - VAGAS PARA OS DISTRITOS SANITÁRIOS ESPECIAIS INDÍGENAS (DSEI)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-26",
+   "detalhado_em": "2026-12-27",
    "tags": [
     "DF",
     "Superior",
@@ -20482,38 +20509,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Serra Talhada",
-   "titulo": "Prefeitura de Serra Talhada - PE abre seleção para cadastro reserva na Assistência Social",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-talhada-pe-abre-selecao-para-cadastro-reserva-na-assistencia-social",
-   "vagas": null,
-   "vagas_texto": "Várias",
-   "salario_max": 3052.4,
-   "cargos": "Responsável Técnico pelo Trabalho Social, Gestor do Trabalho Social, Mobilizador Social",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001-9"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-26",
-   "tags": [
-    "PE",
-    "Medio",
-    "Superior",
-    "Social",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura do Paulista",
    "titulo": "Prefeitura do Paulista - PE abre seleção com 100 vagas para apoio escolar",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-do-paulista-pe-abre-selecao-com-100-vagas-para-apoio-escolar",
@@ -21217,37 +21212,6 @@
    ],
    "links_oficiais": [],
    "detalhado_em": "2026-12-25",
-   "tags": [
-    "RN",
-    "Medio",
-    "Superior",
-    "Legislativo"
-   ]
-  },
-  {
-   "orgao": "Câmara de Maxaranguape",
-   "titulo": "Câmara de Maxaranguape - RN abre concurso público com vagas para níveis médio e superior",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-maxaranguape-rn-abre-concurso-publico-com-vagas-para-niveis-medio-e-superior",
-   "vagas": 6,
-   "vagas_texto": "6",
-   "salario_max": 2800.0,
-   "cargos": "Agente Legislativo, Controlador Interno",
-   "escolaridade": "Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-26",
-   "inscricao_texto": "26/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "rn"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-24",
    "tags": [
     "RN",
     "Medio",
