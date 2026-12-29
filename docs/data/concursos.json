@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T03:30:13+00:00",
+ "atualizado": "2026-12-29T16:57:19+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -4496,6 +4496,64 @@
    ]
   },
   {
+   "orgao": "CLIN - Companhia Municipal de Limpeza Urbana de Niterói",
+   "titulo": "CLIN Niterói - RJ abre concurso público com 24 vagas para motorista",
+   "link": "https://www.pciconcursos.com.br/noticias/clin-niteroi-rj-abre-concurso-publico-com-24-vagas-para-motorista",
+   "vagas": 24,
+   "vagas_texto": "24",
+   "salario_max": 3233.73,
+   "cargos": "Motorista",
+   "escolaridade": "Fundamental Incompleto",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-05",
+   "inscricao_fim": "2027-02-11",
+   "inscricao_texto": "05/01 a 11/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "RJ",
+    "Fundamental"
+   ]
+  },
+  {
+   "orgao": "CLIN - Companhia Municipal de Limpeza Urbana de Niterói",
+   "titulo": "CLIN Niterói - RJ abre concurso para técnico de segurança do trabalho",
+   "link": "https://www.pciconcursos.com.br/noticias/clin-niteroi-rj-abre-concurso-para-tecnico-de-seguranca-do-trabalho",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 3697.41,
+   "cargos": "Técnico de Segurança do Trabalho",
+   "escolaridade": "Ensino Técnico",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-05",
+   "inscricao_fim": "2027-02-11",
+   "inscricao_texto": "05/01 a 11/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rj"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "RJ",
+    "Tecnico"
+   ]
+  },
+  {
    "orgao": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
    "titulo": "IFFluminense - RJ abre concurso com 91 vagas para cargos técnicos e analistas",
    "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas",
@@ -4822,39 +4880,6 @@
     "RJ",
     "Superior",
     "Educacao"
-   ]
-  },
-  {
-   "orgao": "Hospital Municipal Dr. Gil Alves",
-   "titulo": "Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00",
-   "link": "https://www.pciconcursos.com.br/noticias/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950",
-   "vagas": 183,
-   "vagas_texto": "183",
-   "salario_max": 7950.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Técnico / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-28",
-   "inscricao_texto": "28/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-27",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Medio",
-    "Tecnico",
-    "Superior",
-    "Saude"
    ]
   },
   {
@@ -5950,6 +5975,39 @@
    "detalhado_em": "2026-12-28",
    "tags": [
     "MG",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
+   "orgao": "Hospital Municipal Dr. Gil Alves",
+   "titulo": "Hospital Municipal Dr. Gil Alves - MG abre concurso com salários de até R$ 7.950,00",
+   "link": "https://www.pciconcursos.com.br/noticias/hospital-municipal-dr-gil-alves-mg-abre-concurso-com-salarios-de-ate-7950",
+   "vagas": 183,
+   "vagas_texto": "183",
+   "salario_max": 7950.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-28",
+   "inscricao_texto": "28/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
     "Superior",
     "Saude"
    ]
@@ -7671,6 +7729,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Timóteo",
+   "titulo": "Prefeitura de Timóteo - MG prorroga processo seletivo com 25 vagas para assistência social",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-timoteo-mg-prorroga-processo-seletivo-com-25-vagas-para-assistencia-social",
+   "vagas": 25,
+   "vagas_texto": "25",
+   "salario_max": 4269.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-30",
+   "inscricao_texto": "Prorrogado até 30/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 006/2026",
+    "TERMO DE RETIFICAÇÃO DO EDITAL Nº 006/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "MG",
+    "Medio",
+    "Superior",
+    "Social",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Tocos do Moji",
    "titulo": "Prefeitura de Tocos do Moji - MG retifica edital de processo seletivo para Agente Comunitário de Saúde",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tocos-do-moji-mg-retifica-edital-de-processo-seletivo-para-agente-comunitario-de-saude",
@@ -7699,6 +7791,45 @@
     "MG",
     "Medio",
     "Saude",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Três Corações",
+   "titulo": "Prefeitura de Três Corações - MG abre processos seletivos para a rede municipal de ensino",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tres-coracoes-mg-abre-processos-seletivos-para-a-rede-municipal-de-ensino",
+   "vagas": 2,
+   "vagas_texto": "2",
+   "salario_max": 3186.42,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2027",
+    "EDITAL Nº 002/2027",
+    "EDITAL Nº 003/2027",
+    "EDITAL Nº 004/2027",
+    "EDITAL Nº 007/2027",
+    "RETIFICAÇÃO",
+    "EDITAL Nº 008/2027",
+    "RETIFICAÇÃO"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Superior",
     "Prefeitura",
     "Temporario"
    ]
@@ -8604,8 +8735,8 @@
   },
   {
    "orgao": "CRO/PR - Conselho Regional de Odontologia do Paraná",
-   "titulo": "CRO-PR abre concurso público com 12 vagas e salários de até R$ 14.318,45",
-   "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
+   "titulo": "CRO-PR prorroga inscrições de concurso público com 12 vagas e salários de até R$ 14.318,45",
+   "link": "https://www.pciconcursos.com.br/noticias/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
    "vagas": 12,
    "vagas_texto": "12",
    "salario_max": 14318.45,
@@ -8613,8 +8744,8 @@
    "escolaridade": "Médio / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-29",
-   "inscricao_texto": "29/12/2026",
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "Prorrogado até 14/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -8622,10 +8753,13 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 01/2026"
+    "EDITAL Nº 01/2026",
+    "COMUNICADO - PRORROGAÇÃO DAS INSCRIÇÕES",
+    "EDITAL Nº 01/2026 2ª RETIFICAÇÃO",
+    "EDITAL RETIFICADO - 2ª RETIFICAÇÃO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-27",
+   "detalhado_em": "2026-12-29",
    "tags": [
     "PR",
     "Medio",
@@ -8958,6 +9092,39 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Formosa do Oeste",
+   "titulo": "Prefeitura de Formosa do Oeste - PR abre concurso público com 23 vagas e salários de até R$ 15.484,61",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-oeste-pr-abre-concurso-publico-com-23-vagas-e-salarios-de-ate-15484",
+   "vagas": 23,
+   "vagas_texto": "23",
+   "salario_max": 15484.61,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-31",
+   "inscricao_texto": "31/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "PR",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Itaguajé",
    "titulo": "Prefeitura de Itaguajé - PR abre concurso público com 10 vagas e cadastro reserva",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaguaje-pr-abre-concurso-publico-com-10-vagas-e-cadastro-reserva",
@@ -9116,6 +9283,103 @@
     "PR",
     "Superior",
     "Social",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Mandaguaçu",
+   "titulo": "Prefeitura de Mandaguaçu - PR abre concurso público para todos os níveis de escolaridade",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-para-todos-os-niveis-de-escolaridade",
+   "vagas": 49,
+   "vagas_texto": "49",
+   "salario_max": 9354.62,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-27",
+   "inscricao_texto": "27/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "PR",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Educacao",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Mandaguaçu",
+   "titulo": "Prefeitura de Mandaguaçu - PR abre concurso público com 111 vagas imediatas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-publico-com-111-vagas-imediatas",
+   "vagas": 111,
+   "vagas_texto": "111",
+   "salario_max": 5250.8,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Magistério / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-12",
+   "inscricao_texto": "12/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "PR",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Mandaguaçu",
+   "titulo": "Prefeitura de Mandaguaçu - PR abre concurso com 20 vagas para Guarda Civil Municipal",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguacu-pr-abre-concurso-com-20-vagas-para-guarda-civil-municipal",
+   "vagas": 20,
+   "vagas_texto": "20",
+   "salario_max": 2500.0,
+   "cargos": "Guarda Civil Municipal",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-26",
+   "inscricao_texto": "26/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pr"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "PR",
+    "Medio",
+    "Policial",
     "Prefeitura"
    ]
   },
@@ -9703,6 +9967,38 @@
     "Medio",
     "Superior",
     "Educacao"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Alecrim",
+   "titulo": "Prefeitura de Alecrim - RS abre concurso público com salários de até R$ 5.534,04",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alecrim-rs-abre-concurso-publico-com-salarios-de-ate-5534",
+   "vagas": 3,
+   "vagas_texto": "3",
+   "salario_max": 5534.04,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-26",
+   "inscricao_texto": "26/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "rs"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "RS",
+    "Fundamental",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
    ]
   },
   {
@@ -14907,6 +15203,39 @@
    ]
   },
   {
+   "orgao": "Secretaria Municipal de Educação de Luziânia",
+   "titulo": "Secretaria Municipal de Educação de Luziânia - GO abre 20 vagas e cadastro reserva em processos seletivos",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-luziania-go-abre-20-vagas-e-cadastro-reserva-em-processos-seletivos",
+   "vagas": 20,
+   "vagas_texto": "20",
+   "salario_max": 5130.63,
+   "cargos": "Professor de Educação Básica I, Auxiliar em Educação",
+   "escolaridade": "Fundamental / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-06",
+   "inscricao_texto": "04 a 06/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 105/2026",
+    "EDITAL Nº 106/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "GO",
+    "Fundamental",
+    "Superior",
+    "Educacao",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Secretaria Municipal de Infraestrutura",
    "titulo": "Prefeitura de Goianésia - GO abre processo seletivo com 27 vagas na área de infraestrutura",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-goianesia-go-abre-processo-seletivo-com-27-vagas-na-area-de-infraestrutura",
@@ -14935,6 +15264,37 @@
     "Fundamental",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "SME - Secretaria Municipal de Educação de Luziânia",
+   "titulo": "SME de Luziânia - GO abre seleção para 45 vagas imediatas e 1.000 em cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/sme-de-luziania-go-abre-selecao-para-45-vagas-imediatas-e-1000-em-cadastro-reserva",
+   "vagas": 45,
+   "vagas_texto": "45",
+   "salario_max": 2558.98,
+   "cargos": "Assistente de Educação, Agente de Educação",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-07",
+   "inscricao_texto": "04 a 07/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 102/2026",
+    "EDITAL Nº 103/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "GO",
+    "Medio",
+    "Educacao"
    ]
   },
   {
@@ -16330,17 +16690,17 @@
   },
   {
    "orgao": "Prefeitura de São Paulo de Olivença",
-   "titulo": "Prefeitura de São Paulo de Olivença - AM abre processo seletivo com 346 vagas para SEMED",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-346-vagas-para-semed",
-   "vagas": 346,
-   "vagas_texto": "346",
-   "salario_max": null,
+   "titulo": "Prefeitura de São Paulo de Olivença - AM divulga processo seletivo com 355 vagas para SEMED",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-divulga-processo-seletivo-com-355-vagas-para-semed",
+   "vagas": 355,
+   "vagas_texto": "355",
+   "salario_max": 1743.0,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio",
    "status": "aberto",
-   "inscricao_inicio": "2026-12-30",
+   "inscricao_inicio": "2027-01-06",
    "inscricao_fim": "2027-01-08",
-   "inscricao_texto": "30/12/2026 a 08/01/2027",
+   "inscricao_texto": "06 a 08/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -16348,14 +16708,46 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 007/2026: ANEXOS DE VAGAS E CRONOGRAMA"
+    "EDITAL Nº 007/2026: ANEXOS DE VAGAS E CRONOGRAMA",
+    "EDITAL Nº 002/2027 PMSPO/SEMED"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2026-12-29",
    "tags": [
     "AM",
     "Fundamental",
     "Medio",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de São Paulo de Olivença",
+   "titulo": "Prefeitura de São Paulo de Olivença - AM abre processo seletivo com 194 vagas de nível superior",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-paulo-de-olivenca-am-abre-processo-seletivo-com-194-vagas-de-nivel-superior",
+   "vagas": 194,
+   "vagas_texto": "194",
+   "salario_max": 4434.52,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-06",
+   "inscricao_fim": "2027-01-08",
+   "inscricao_texto": "06 a 08/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "am"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2027"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "AM",
+    "Superior",
     "Prefeitura",
     "Temporario"
    ]
@@ -16622,37 +17014,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Marabá",
-   "titulo": "Prefeitura de Marabá - PA abre concurso público para Guarda Municipal",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal",
-   "vagas": 60,
-   "vagas_texto": "60",
-   "salario_max": 2076.4,
-   "cargos": "Guarda Municipal",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-28",
-   "inscricao_texto": "28/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pa"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 01/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-27",
-   "tags": [
-    "PA",
-    "Medio",
-    "Policial",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "CIABA - Centro de Instrução Almirante Braz de Aguiar",
    "titulo": "CIABA - PA: Processo seletivo oferece 240 vagas para cursos de formação de aquaviários",
    "link": "https://www.pciconcursos.com.br/noticias/ciaba-pa-processo-seletivo-oferece-240-vagas-para-cursos-de-formacao-de-aquaviarios",
@@ -16713,6 +17074,37 @@
     "Tecnico",
     "Militar",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Marabá",
+   "titulo": "Prefeitura de Marabá - PA abre concurso público para Guarda Municipal",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maraba-pa-abre-concurso-publico-para-guarda-municipal",
+   "vagas": 60,
+   "vagas_texto": "60",
+   "salario_max": 2076.4,
+   "cargos": "Guarda Municipal",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2026-12-28",
+   "inscricao_texto": "28/12/2026",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pa"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-27",
+   "tags": [
+    "PA",
+    "Medio",
+    "Policial",
+    "Prefeitura"
    ]
   },
   {
@@ -18229,6 +18621,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Irauçuba",
+   "titulo": "Prefeitura de Irauçuba - CE abre seleção para cadastro reserva em diversas áreas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-iraucuba-ce-abre-selecao-para-cadastro-reserva-em-diversas-areas",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 3000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-05",
+   "inscricao_texto": "05/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "ce"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 13"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "CE",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Itaitinga",
    "titulo": "Prefeitura de Itaitinga - CE abre concursos públicos com centenas de vagas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaitinga-ce-abre-concursos-publicos-com-centenas-de-vagas",
@@ -19330,39 +19754,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Glória do Goitá",
-   "titulo": "Prefeitura de Glória do Goitá - PE abre 279 vagas na área da educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-abre-279-vagas-na-area-da-educacao",
-   "vagas": 279,
-   "vagas_texto": "279",
-   "salario_max": 2800.0,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-08",
-   "inscricao_texto": "08/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "pe"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-26",
-   "tags": [
-    "PE",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Jurema",
    "titulo": "Prefeitura de Jurema - PE abre concurso público com 113 vagas em diversos cargos",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jurema-pe-abre-concurso-publico-com-113-vagas-em-diversos-cargos",
@@ -19619,6 +20010,40 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Glória do Goitá",
+   "titulo": "Prefeitura de Glória do Goitá - PE revoga processo seletivo com 279 vagas na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gloria-do-goita-pe-revoga-processo-seletivo-com-279-vagas-na-educacao",
+   "vagas": 279,
+   "vagas_texto": "279",
+   "salario_max": 2800.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": null,
+   "inscricao_texto": "Revogado",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2026-12-29",
+   "tags": [
+    "PE",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Angical do Piauí",
    "titulo": "Prefeitura de Angical do Piauí - PI abre concurso público com 31 vagas",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angical-do-piaui-pi-abre-concurso-publico-com-31-vagas",
@@ -19783,17 +20208,17 @@
   },
   {
    "orgao": "Prefeitura de Francisco Ayres",
-   "titulo": "Prefeitura de Francisco Ayres - PI anuncia continuidade de processo seletivo",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-anuncia-continuidade-de-processo-seletivo",
-   "vagas": 15,
-   "vagas_texto": "15",
-   "salario_max": 2579.92,
-   "cargos": "Professor, Psicólogo, Psicopedagogo",
-   "escolaridade": "Superior",
+   "titulo": "Prefeitura de Francisco Ayres - PI retoma processo seletivo com 17 vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-francisco-ayres-pi-retoma-processo-seletivo-com-17-vagas",
+   "vagas": 17,
+   "vagas_texto": "17",
+   "salario_max": 2969.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Magistério / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-09",
-   "inscricao_texto": "09/01/2027",
+   "inscricao_fim": "2027-01-11",
+   "inscricao_texto": "Reaberto até 11/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -19803,15 +20228,14 @@
    "editais": [
     "EDITAL Nº 1/2026",
     "SUSPENSÃO - EDITAL Nº 1/2026",
-    "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO"
+    "COMUNICADO Nº 01/2026 - CONTINUIDADE DO PROCESSO SELETIVO",
+    "EDITAL Nº 1/2026 - 28 DE DEZEMBRO DE 2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-26",
+   "detalhado_em": "2026-12-29",
    "tags": [
     "PI",
     "Superior",
-    "Saude",
-    "Educacao",
     "Prefeitura",
     "Temporario"
    ]
@@ -21333,30 +21757,6 @@
     "SP",
     "Policial",
     "Militar",
-    "Previsto"
-   ]
-  },
-  {
-   "orgao": "SEDUC",
-   "titulo": "Edital do concurso SEDUC (AM) irá ocupar mais de 7.800 vagas",
-   "link": "https://concursosnobrasil.com/concursos/am/2026/06/25/edital-do-concurso-seduc-am-ira-ocupar-mais-de-7-800-vagas/",
-   "vagas": 7862,
-   "vagas_texto": "7.862",
-   "salario_max": null,
-   "status": "previsto",
-   "inscricao_inicio": null,
-   "inscricao_fim": null,
-   "inscricao_texto": "",
-   "cargos": "",
-   "escolaridade": "",
-   "publicado": "2026-06-25",
-   "nacional": false,
-   "ufs": [
-    "am"
-   ],
-   "fonte": "cnb",
-   "tags": [
-    "AM",
     "Previsto"
    ]
   },
