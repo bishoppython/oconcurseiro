@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-31T16:58:40+00:00",
+ "atualizado": "2027-01-01T01:50:08+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -56,10 +56,10 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 1"
+    "EDITAL Nº 1 - ANPD, DE 18 DE DEZEMBRO DE 2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "Nacional",
     "Superior"
@@ -85,10 +85,10 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 1/2026"
+    "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "Nacional",
     "Superior",
@@ -116,10 +116,10 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 2/2026"
+    "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "Nacional",
     "Medio",
@@ -697,7 +697,7 @@
     "ANEXO I - EXTRATO QUADRO DE VAGAS"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior"
@@ -824,7 +824,7 @@
     "ADIAMENTO DO INÍCIO DO PERÍODO DE INSCRIÇÕES - CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -834,8 +834,8 @@
   },
   {
    "orgao": "Câmara de Natividade da Serra",
-   "titulo": "Câmara de Natividade da Serra - SP abre concurso para Controlador Interno",
-   "link": "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-abre-concurso-para-controlador-interno",
+   "titulo": "Câmara de Natividade da Serra - SP prorroga inscrições de concurso para Controlador Interno",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-natividade-da-serra-sp-prorroga-inscricoes-de-concurso-para-controlador-interno",
    "vagas": 1,
    "vagas_texto": "1",
    "salario_max": 2889.0,
@@ -843,8 +843,8 @@
    "escolaridade": "Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-05",
-   "inscricao_texto": "05/01/2027",
+   "inscricao_fim": "2027-02-04",
+   "inscricao_texto": "Prorrogado até 04/02/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -852,10 +852,12 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL DE CONCURSO PÚBLICO"
+    "EDITAL DE CONCURSO PÚBLICO",
+    "RETIFICAÇÃO Nº 01 DO EDITAL DE ABERTURA",
+    "EDITAL DE ABERTURA RETIFICADO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -885,7 +887,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -916,7 +918,7 @@
     "EDITAL DE ABERTURA DE INSCRIÇÕES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -1138,7 +1140,7 @@
     "INSTRUÇÕES ESPECÍFICAS PARA O EXAME DE ADMISSÃO AO ESTÁGIO DE ADAPTAÇÃO À GRADUAÇÃO DE SARGENTO DA AERONÁUTICA DO ANO DE 2028"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -1239,7 +1241,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -1342,7 +1344,7 @@
     "EDITAL Nº 012/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -1405,7 +1407,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 140/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Tecnico",
@@ -1470,7 +1472,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 143/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -1500,7 +1502,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 144/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -1530,7 +1532,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 147/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -1560,7 +1562,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 142/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -1591,7 +1593,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 145/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -1622,7 +1624,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 146/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -1652,7 +1654,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 141/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Tecnico",
@@ -1802,7 +1804,7 @@
     "EDITAL DE RESIDÊNCIA MÉDICA - 03/2027"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -2054,7 +2056,7 @@
     "ERRATA Nº 002 AO EDITAL Nº 011/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -2216,7 +2218,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -2327,7 +2329,7 @@
     "ERRATA Nº 001 AO EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -2552,7 +2554,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -2685,7 +2687,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -2947,7 +2949,7 @@
     "EDITAL Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -3238,7 +3240,7 @@
     "EDITAL DE ABERTURA DAS INSCRIÇÕES DE CONCURSO PÚBLICO Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -3337,7 +3339,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -3370,7 +3372,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Superior",
@@ -3452,7 +3454,7 @@
    "vagas_texto": "17",
    "salario_max": 15048.06,
    "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
    "inscricao_fim": "2027-01-13",
@@ -3472,6 +3474,39 @@
     "SP",
     "Fundamental",
     "Medio",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Regente Feijó",
+   "titulo": "Prefeitura de Regente Feijó - SP abre concurso para formação de cadastro reserva em diversos níveis",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-regente-feijo-sp-abre-concurso-para-formacao-de-cadastro-reserva-em-diversos-niveis",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 5130.63,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental Incompleto / Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-24",
+   "inscricao_texto": "24/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sp"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "SP",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
     "Superior",
     "Prefeitura"
    ]
@@ -3733,7 +3768,7 @@
     "EDITAL DE ABERTURA DE INSCRIÇÕES Nº 05/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -4090,7 +4125,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -4150,7 +4185,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Medio",
@@ -4242,7 +4277,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental"
@@ -4304,7 +4339,7 @@
     "EDITAL R-006/2026 - RETIFICAÇÕES Nº 02, 03 E 04"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SP",
     "Fundamental",
@@ -4791,7 +4826,7 @@
     "EDITAL DE PROCESSO SELETIVO DA RESIDÊNCIA DE MEDICINA DE FAMÍLIA E COMUNIDADE"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RJ",
     "Superior",
@@ -4822,7 +4857,7 @@
     "RETIFICAÇÃO DO EDITAL Nº 90 - 23/12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RJ",
     "Superior",
@@ -5740,7 +5775,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 054/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -5836,12 +5871,41 @@
     "EDITAL Nº 009/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Tecnico",
     "Saude",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "Conselho Tutelar de Monte Santo de Minas",
+   "titulo": "CMDCA de Monte Santo de Minas - MG abre processo de escolha para conselheiro tutelar",
+   "link": "https://www.pciconcursos.com.br/noticias/cmdca-de-monte-santo-de-minas-mg-abre-processo-de-escolha-para-conselheiro-tutelar",
+   "vagas": 1,
+   "vagas_texto": "1",
+   "salario_max": 1767.29,
+   "cargos": "Conselheiro Tutelar",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-08",
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "08 a 14/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO DE ESCOLHA SUPLEMENTAR DE MEMBROS DO CONSELHO TUTELAR"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "MG",
+    "Medio"
    ]
   },
   {
@@ -5868,7 +5932,7 @@
     "COMUNICADO - REABERTURA DO PERÍODO DE INSCRIÇÕES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Medio",
@@ -5977,7 +6041,7 @@
     "EDITAL Nº 013/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -6044,7 +6108,7 @@
     "EDITAL Nº 201/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Superior",
@@ -6075,7 +6139,7 @@
     "EDITAL Nº 02/2027"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Tecnico",
@@ -6109,7 +6173,7 @@
     "FORMULÁRIO DE INSCRIÇÃO - PRÉ-REQUISITO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Superior",
@@ -6176,6 +6240,39 @@
     "Tecnico",
     "Superior",
     "Saude"
+   ]
+  },
+  {
+   "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+   "titulo": "Hospital Metropolitano Odilon Behrens - MG abre processos seletivos para diferentes áreas",
+   "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-diferentes-areas",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 6091.61,
+   "cargos": "Técnico em Segurança do Trabalho, Enfermeiro, Analista de Sistemas",
+   "escolaridade": "Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAIS Nº 066, 068 E 069/2026 - DOM BH EDIÇÃO 7654 (PÁGINAS 52 A 59)"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "MG",
+    "Tecnico",
+    "Superior",
+    "Saude",
+    "TI",
+    "Temporario"
    ]
   },
   {
@@ -6376,7 +6473,7 @@
     "DECRETO Nº 195"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -6442,7 +6539,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Superior",
@@ -6576,7 +6673,7 @@
     "EDITAL Nº 47/2026-CPS"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -7470,7 +7567,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Medio",
@@ -7605,7 +7702,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -7643,6 +7740,45 @@
    "tags": [
     "MG",
     "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Prefeitura de Pedro Leopoldo",
+   "titulo": "Prefeitura de Pedro Leopoldo - MG abre concurso público para níveis médio e superior",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-leopoldo-mg-abre-concurso-publico-para-niveis-medio-e-superior",
+   "vagas": 10,
+   "vagas_texto": "10",
+   "salario_max": null,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-04-07",
+   "inscricao_fim": "2027-05-06",
+   "inscricao_texto": "07/04 a 06/05/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026",
+    "ANEXO I - CARGOS, ESCOLARIDADES/REQUISITOS PARA INGRESSO, JORNADAS DE TRABALHO, VAGAS E VENCIMENTO INICIAL",
+    "ANEXO II - ATRIBUIÇÕES DOS CARGOS",
+    "ANEXO III - QUADRO DE PROVAS",
+    "ANEXO IV - CONTEÚDOS PROGRAMÁTICOS",
+    "ANEXO V - DECLARAÇÃO PARA SOLICITAÇÃO DE ISENÇÃO DE PAGAMENTO DA TAXA DE INSCRIÇÃO",
+    "ANEXO VI - MODELO DE DECLARAÇÃO E DE LAUDO MÉDICO PARA VAGAS DE PESSOAS COM DEFICIÊNCIA E/OU SOLICITAÇÃO DE CONDIÇÃO ESPECIAL PARA REALIZAÇÃO DAS PROVAS",
+    "ANEXO VII - CRITÉRIOS DE AVALIAÇÃO PARA A PROVA DE TÍTULOS"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "MG",
     "Medio",
     "Tecnico",
     "Superior",
@@ -7811,7 +7947,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -7917,7 +8053,7 @@
     "EDITAL DE SELEÇÃO Nº 013/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -8051,7 +8187,7 @@
     "RETIFICAÇÃO Nº 01/2026 DO EDITAL Nº 006/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -8423,7 +8559,7 @@
     "CRONOGRAMA PRELIMINAR"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Medio",
@@ -8808,7 +8944,7 @@
     "DECRETO Nº 6.263/2026 SUSPENSÃO DO CONCURSO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MG",
     "Fundamental",
@@ -8874,7 +9010,7 @@
     "RETIFICAÇÃO I AO EDITAL Nº 1/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "ES",
     "Fundamental",
@@ -9388,7 +9524,7 @@
     "EDITAL SETHADES Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "ES",
     "Fundamental",
@@ -9486,7 +9622,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Medio",
@@ -9516,7 +9652,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Superior",
@@ -9875,7 +10011,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Medio",
@@ -10003,7 +10139,7 @@
     "EDITAL DE ABERTURA Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10035,7 +10171,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10067,7 +10203,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Medio",
@@ -10100,7 +10236,7 @@
     "ANEXO I - CONTEÚDO PROGRAMÁTICO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10296,7 +10432,7 @@
     "EDITAL Nº 003/2026 RETIFICADO - DIÁRIO OFICIAL Nº 3678, PÁGINAS 960 A 968"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Medio",
@@ -10393,7 +10529,7 @@
     "EDITAL DE ABERTURA Nº 01.001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10426,7 +10562,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 545/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10528,7 +10664,7 @@
     "ANEXO I - CONTEÚDO PROGRAMÁTICO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PR",
     "Fundamental",
@@ -10752,7 +10888,7 @@
     "EDITAL Nº 7"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -10785,7 +10921,7 @@
     "EDITAL Nº 53/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -10879,7 +11015,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 16/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -10941,7 +11077,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11070,7 +11206,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 014/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -11170,7 +11306,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11236,7 +11372,7 @@
     "EDITAL DE ABERTURA Nº 01/2026 - INTEGRAL"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11267,7 +11403,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11331,7 +11467,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 022"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Superior",
@@ -11519,7 +11655,7 @@
     "EDITAL Nº 07/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11619,7 +11755,7 @@
     "EDITAL Nº 098/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Superior",
@@ -11651,7 +11787,7 @@
     "EDITAL Nº 269"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Tecnico",
@@ -11684,7 +11820,7 @@
     "EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -11749,7 +11885,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 008"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -11942,7 +12078,7 @@
     "EDITAL DE ABERTURA Nº 662/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12033,7 +12169,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 011/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12132,7 +12268,7 @@
     "EDITAL Nº 104/2026 - PRORROGAÇÃO (ENFERMEIRO)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Tecnico",
@@ -12395,7 +12531,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12595,7 +12731,7 @@
     "EDITAL DE SELEÇÃO PÚBLICA Nº 26/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -12630,7 +12766,7 @@
     "EDITAL DE RETIFICAÇÃO DE 15/12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12663,7 +12799,7 @@
     "EDITAL Nº 394"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -12727,7 +12863,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12761,7 +12897,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12795,7 +12931,7 @@
     "RETIFICAÇÃO Nº 01-B"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Fundamental",
@@ -12860,7 +12996,7 @@
     "EDITAL Nº 205"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -12890,7 +13026,7 @@
     "EDITAL Nº 206"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Medio",
@@ -12922,7 +13058,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 16/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RS",
     "Superior",
@@ -13049,7 +13185,7 @@
     "1º ADITIVO AO EDITAL Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -13175,7 +13311,7 @@
     "EDITAL Nº 65/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Superior",
@@ -13206,7 +13342,7 @@
     "EDITAL Nº 67/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Superior",
@@ -13335,7 +13471,7 @@
     "EDITAL Nº 005/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -13369,7 +13505,7 @@
     "EDITAL DE PROCESSO SELETIVO PÚBLICO Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -13971,7 +14107,7 @@
     "EDITAL DE ABERTURA Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14043,7 +14179,7 @@
     "ERRATA Nº 02"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14076,7 +14212,7 @@
     "EDITAL Nº 056/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Superior",
@@ -14107,7 +14243,7 @@
     "EDITAL Nº 057/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Superior",
@@ -14147,7 +14283,7 @@
     "EDITAL E ANEXOS CONSOLIDADOS - RETIFICAÇÃO 01 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14218,7 +14354,7 @@
     "EDITAL DE ABERTURA Nº 01.001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14250,7 +14386,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 09/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14414,7 +14550,7 @@
     "EDITAL DO PROCESSO SELETIVO Nº 001"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14513,7 +14649,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14749,7 +14885,7 @@
     "EDITAL DE PROCESSO SELETIVO Nº 03/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Medio",
@@ -14781,7 +14917,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 028/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14847,7 +14983,7 @@
     "EDITAL DE ABERTURA Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -14947,7 +15083,7 @@
     "EDITAL Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -15079,7 +15215,7 @@
     "CHAMADA PÚBLICA Nº 06/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -15114,7 +15250,7 @@
     "EDITAL Nº 009/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Superior",
@@ -15248,7 +15384,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Medio",
@@ -15343,7 +15479,7 @@
     "EDITAL Nº 2711/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "SC",
     "Fundamental",
@@ -15503,7 +15639,7 @@
     "EDITAL Nº 1"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "DF",
     "Superior",
@@ -15520,9 +15656,9 @@
    "cargos": "Vários Cargos",
    "escolaridade": "Superior",
    "status": "aberto",
-   "inscricao_inicio": "2027-05-11",
-   "inscricao_fim": "2027-06-03",
-   "inscricao_texto": "11/05 a 03/06/2027",
+   "inscricao_inicio": "2027-01-06",
+   "inscricao_fim": "2027-01-28",
+   "inscricao_texto": "ENAP: 06/01 a 28/01/2027 06 a 28/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -15632,10 +15768,11 @@
     "EDITAL Nº 1",
     "RETIFICAÇÃO",
     "EDITAL RETIFICADO Nº 1",
-    "EDITAL Nº 3 - DPDF - RETIFICAÇÃO (DODF, EXCERTO)"
+    "EDITAL Nº 3 - DPDF - RETIFICAÇÃO (DODF, EXCERTO)",
+    "EDITAL Nº 1 - DPDF - CONSOLIDADO EM 15/12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "DF",
     "Superior",
@@ -15833,6 +15970,43 @@
    ]
   },
   {
+   "orgao": "Câmara de Pires do Rio",
+   "titulo": "Câmara de Pires do Rio - GO reabre inscrições de concurso público com 12 vagas",
+   "link": "https://www.pciconcursos.com.br/noticias/camara-de-pires-do-rio-go-reabre-inscricoes-de-concurso-publico-com-12-vagas",
+   "vagas": 12,
+   "vagas_texto": "12",
+   "salario_max": 6523.44,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Técnico / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-02-01",
+   "inscricao_fim": "2027-02-22",
+   "inscricao_texto": "Reabertura de 01 a 22/02/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE ABERTURA Nº 01/2026",
+    "EDITAL RETIFICADO Nº 01/2026",
+    "EDITAL COMPLEMENTAR Nº 1 - REFERENTE AO EDITAL Nº 01/2026",
+    "EDITAL COMPLEMENTAR Nº 2 - REFERENTE AO EDITAL Nº 01/2026",
+    "EDITAL DE ABERTURA Nº 01/2026 - CONSOLIDADO PELO EDITAL COMPLEMENTAR Nº 02/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "GO",
+    "Fundamental",
+    "Medio",
+    "Tecnico",
+    "Superior",
+    "Legislativo"
+   ]
+  },
+  {
    "orgao": "FME - Fundo Municipal de Educação de Caçu",
    "titulo": "Prefeitura de Caçu - GO abre processo seletivo para 79 vagas no Fundo Municipal de Educação",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cacu-go-abre-processo-seletivo-para-79-vagas-no-fundo-municipal-de-educacao",
@@ -15855,7 +16029,7 @@
     "EXTRATO DO EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "GO",
     "Fundamental",
@@ -15864,6 +16038,69 @@
     "Educacao",
     "Prefeitura",
     "Temporario"
+   ]
+  },
+  {
+   "orgao": "HMDI - Hospital e Maternidade Dona Iris",
+   "titulo": "Instituto Patris - GO abre seleção com salários de até R$ 23.535,90 para diversas áreas",
+   "link": "https://www.pciconcursos.com.br/noticias/instituto-patris-go-abre-selecao-com-salarios-de-ate-23535-para-diversas-areas",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 23535.9,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior Incompleto / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 04/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "GO",
+    "Medio",
+    "Superior",
+    "Saude"
+   ]
+  },
+  {
+   "orgao": "HMMCC - Hospital Municipal da Mulher e Maternidade Célia Câmara",
+   "titulo": "Instituto Patris - GO abre seleção com salários de até R$ 23 mil para o HMMCC",
+   "link": "https://www.pciconcursos.com.br/noticias/instituto-patris-go-abre-selecao-com-salarios-de-ate-23-mil-para-o-hmmcc",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 23000.0,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "go"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 01/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "GO",
+    "Medio",
+    "Superior",
+    "Saude",
+    "Legislativo"
    ]
   },
   {
@@ -16253,7 +16490,7 @@
     "II RETIFICAÇÃO DO EDITAL UNIFICADO - CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "GO",
     "Fundamental",
@@ -16320,7 +16557,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 004/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "GO",
     "Fundamental",
@@ -16418,7 +16655,7 @@
     "PRORROGAÇÃO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MS",
     "Superior",
@@ -16453,7 +16690,7 @@
     "EDITAL Nº 001/2026 - RETIFICADO PELAS ERRATAS 01 E 02"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MS",
     "Medio",
@@ -16773,7 +17010,7 @@
     "EDITAL Nº 1/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Superior",
@@ -16836,7 +17073,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Tecnico",
@@ -16904,7 +17141,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Superior",
@@ -16936,7 +17173,7 @@
     "RETIFICAÇÃO DO EDITAL DE ABERTURA Nº 001/2026 18/12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Medio",
@@ -16968,7 +17205,7 @@
     "EDITAL Nº 001/2026 (DIÁRIO AMM-MT Nº 5137, PÁGINAS 481 A 503)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Fundamental",
@@ -17067,7 +17304,7 @@
     "EDITAL DE ABERTURA DO PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Fundamental",
@@ -17134,7 +17371,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Fundamental",
@@ -17167,7 +17404,7 @@
     "EDITAL DE ABERTURA Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Medio",
@@ -17232,7 +17469,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Fundamental",
@@ -17274,6 +17511,38 @@
    ]
   },
   {
+   "orgao": "Prefeitura de Rondonópolis",
+   "titulo": "Prefeitura de Rondonópolis - MT abre 66 vagas para a área de assistência social",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rondonopolis-mt-abre-66-vagas-para-a-area-de-assistencia-social",
+   "vagas": 66,
+   "vagas_texto": "66",
+   "salario_max": 5787.5,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-08",
+   "inscricao_fim": "2027-01-18",
+   "inscricao_texto": "08 a 18/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mt"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 03/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "MT",
+    "Medio",
+    "Superior",
+    "Social",
+    "Prefeitura"
+   ]
+  },
+  {
    "orgao": "Prefeitura de Santo Antônio do Leverger",
    "titulo": "Prefeitura de Santo Antônio do Leverger - MT retifica processo seletivo com 120 vagas e cadastro reserva",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-leverger-mt-retifica-processo-seletivo-com-120-vagas-e-cadastro-reserva",
@@ -17306,7 +17575,7 @@
     "RETIFICAÇÃO Nº 02"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Fundamental",
@@ -17505,7 +17774,7 @@
     "EDITAL Nº 04/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Medio",
@@ -17536,7 +17805,7 @@
     "EDITAL Nº 22/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MT",
     "Superior",
@@ -17973,7 +18242,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AM",
     "Fundamental",
@@ -18069,7 +18338,7 @@
     "EDITAL DE RETIFICAÇÃO ADENDO I Nº 01/2026/SEMEDEL (CONSOLIDADO)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AC",
     "Fundamental",
@@ -18104,7 +18373,7 @@
     "EDITAL DE ABERTURA Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AC",
     "Medio",
@@ -18136,7 +18405,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AC",
     "Superior",
@@ -18503,7 +18772,7 @@
     "RETIFICAÇÃO Nº 01"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RO",
     "Fundamental",
@@ -18667,7 +18936,7 @@
     "EDITAL DE PROCESSO SELETIVO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RR",
     "Fundamental",
@@ -18865,7 +19134,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AL",
     "Medio",
@@ -18964,7 +19233,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "AL",
     "Medio",
@@ -18994,7 +19263,7 @@
     "EDITAL Nº 01"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "BA",
     "Medio",
@@ -19161,7 +19430,7 @@
     "EDITAL Nº 234"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "BA",
     "Medio",
@@ -19578,7 +19847,7 @@
     "EDITAL DE CONCURSO PÚBLICO Nº 001/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "CE",
     "Fundamental",
@@ -20148,7 +20417,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "CE",
     "Fundamental",
@@ -20181,7 +20450,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "CE",
     "Medio",
@@ -20433,7 +20702,7 @@
     "EDITAL DO CONCURSO PÚBLICO Nº 001"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MA",
     "Medio",
@@ -20547,7 +20816,7 @@
     "EDITAL Nº 193/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "MA",
     "Medio",
@@ -20829,7 +21098,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PB",
     "Fundamental",
@@ -20895,7 +21164,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PB",
     "Superior",
@@ -21059,7 +21328,7 @@
     "COMUNICADO DE 16/12 - HORÁRIO DAS INSCRIÇÕES"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PE",
     "Superior",
@@ -21151,10 +21420,11 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 001/2026"
+    "EDITAL Nº 001/2026",
+    "EDITAL Nº 001/2026 - ATUALIZADO EM 09/12/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PE",
     "Medio",
@@ -21251,7 +21521,7 @@
     "EDITAL Nº 001/2026 CONSOLIDADO CRONOGRAMA ATUALIZADO"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PE",
     "Medio",
@@ -21322,6 +21592,37 @@
    ]
   },
   {
+   "orgao": "Secretaria de Educação do Recife",
+   "titulo": "Secretaria de Educação do Recife - PE abre seleção com 300 vagas para auxiliar de desenvolvimento infantil",
+   "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-educacao-do-recife-pe-abre-selecao-com-300-vagas-para-auxiliar-de-desenvolvimento-infantil",
+   "vagas": 300,
+   "vagas_texto": "300",
+   "salario_max": 2180.56,
+   "cargos": "Auxiliar de Desenvolvimento Infantil",
+   "escolaridade": "Magistério / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-19",
+   "inscricao_texto": "04 a 19/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pe"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 020/2026 - VERSÃO DA BANCA",
+    "EDITAL Nº 020/2026 - PUBLICAÇÃO NO DIÁRIO OFICIAL"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-01",
+   "tags": [
+    "PE",
+    "Superior",
+    "Educacao"
+   ]
+  },
+  {
    "orgao": "Secretaria de Infraestrutura de Bonito",
    "titulo": "Secretaria de Infraestrutura de Bonito - PE abre seleção com 20 vagas",
    "link": "https://www.pciconcursos.com.br/noticias/secretaria-de-infraestrutura-de-bonito-pe-abre-selecao-com-20-vagas",
@@ -21344,7 +21645,7 @@
     "EDITAL Nº 003/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PE",
     "Fundamental",
@@ -21374,7 +21675,7 @@
     "EDITAL Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PE",
     "Fundamental",
@@ -21476,7 +21777,7 @@
     "EDITAL Nº 02/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PI",
     "Fundamental",
@@ -21509,7 +21810,7 @@
     "EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PI",
     "Medio",
@@ -21841,7 +22142,7 @@
     "RETIFICAÇÃO - REGULAMENTO GERAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "PI",
     "Medio",
@@ -22158,7 +22459,7 @@
     "EDITAL DO PROCESSO SELETIVO PÚBLICO SIMPLIFICADO Nº 002/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-28",
+   "detalhado_em": "2027-01-01",
    "tags": [
     "RN",
     "Superior",
@@ -24028,30 +24329,6 @@
    "tags": [
     "AP",
     "Educacao",
-    "Previsto"
-   ]
-  },
-  {
-   "orgao": "IFAL",
-   "titulo": "IFAL publica edital de concurso público para repor 52 vagas",
-   "link": "https://concursosnobrasil.com/concursos/al/2025/12/31/ifal-publica-edital-de-concurso-publico-para-repor-52-vagas/",
-   "vagas": 52,
-   "vagas_texto": "52",
-   "salario_max": null,
-   "status": "previsto",
-   "inscricao_inicio": null,
-   "inscricao_fim": null,
-   "inscricao_texto": "",
-   "cargos": "",
-   "escolaridade": "",
-   "publicado": "2025-12-31",
-   "nacional": false,
-   "ufs": [
-    "al"
-   ],
-   "fonte": "cnb",
-   "tags": [
-    "AL",
     "Previsto"
    ]
   },
