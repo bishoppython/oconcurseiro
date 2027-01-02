@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-02T01:51:38+00:00",
+ "atualizado": "2027-01-02T15:58:35+00:00",
  "fontes": {
   "pci": "https://www.pciconcursos.com.br/concursos/",
   "cnb": "https://concursosnobrasil.com"
@@ -1967,37 +1967,6 @@
    "tags": [
     "SP",
     "Medio",
-    "Prefeitura"
-   ]
-  },
-  {
-   "orgao": "Prefeitura da Estância Turística de Brotas",
-   "titulo": "Prefeitura de Brotas - SP abre concurso público para Guarda Civil Municipal",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-concurso-publico-para-guarda-civil-municipal",
-   "vagas": 1,
-   "vagas_texto": "1",
-   "salario_max": 2614.88,
-   "cargos": "Guarda Civil Municipal",
-   "escolaridade": "Ensino Médio",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-01",
-   "inscricao_texto": "01/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "sp"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL DE CONCURSO PÚBLICO Nº 002/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
-   "tags": [
-    "SP",
-    "Medio",
-    "Policial",
     "Prefeitura"
    ]
   },
@@ -4393,8 +4362,8 @@
   },
   {
    "orgao": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
-   "titulo": "IFFluminense - RJ abre concurso com 40 vagas para professores de nível superior",
-   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-40-vagas-para-professores-de-nivel-superior",
+   "titulo": "IFFluminense - RJ retifica concurso com 40 vagas para professores",
+   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-40-vagas-para-professores",
    "vagas": 40,
    "vagas_texto": "40",
    "salario_max": 13753.96,
@@ -4411,10 +4380,11 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 52/2026"
+    "EDITAL Nº 52/2026",
+    "EDITAL Nº 64/2026 - 1º TERMO DE RETIFICAÇÃO DO EDITAL Nº 52/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
+   "detalhado_em": "2027-01-02",
    "tags": [
     "RJ",
     "Superior",
@@ -4542,8 +4512,8 @@
   },
   {
    "orgao": "IFFluminense - Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
-   "titulo": "IFFluminense - RJ abre concurso com 91 vagas para cargos técnicos e analistas",
-   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-abre-concurso-com-91-vagas-para-cargos-tecnicos-e-analistas",
+   "titulo": "IFFluminense - RJ retifica concurso com 91 vagas para técnicos e analistas",
+   "link": "https://www.pciconcursos.com.br/noticias/iffluminense-rj-retifica-concurso-com-91-vagas-para-tecnicos-e-analistas",
    "vagas": 91,
    "vagas_texto": "91",
    "salario_max": 5215.39,
@@ -4560,10 +4530,11 @@
    ],
    "fonte": "pci",
    "editais": [
-    "EDITAL Nº 53/2026"
+    "EDITAL Nº 53/2026",
+    "EDITAL Nº 63/2026 - 1º TERMO DE RETIFICAÇÃO DO EDITAL Nº 53/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
+   "detalhado_em": "2027-01-02",
    "tags": [
     "RJ",
     "Medio",
@@ -4607,8 +4578,8 @@
   },
   {
    "orgao": "Prefeitura de Angra dos Reis",
-   "titulo": "Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 450 vagas totalizadas",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-450-vagas-totalizadas",
+   "titulo": "Prefeitura de Angra dos Reis - RJ prorroga concurso para Guarda Civil Municipal com 200 vagas e 250 em cadastro reserva",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-angra-dos-reis-rj-prorroga-concurso-para-guarda-civil-municipal-com-200-vagas-e-250-em-cadastro-reserva",
    "vagas": 200,
    "vagas_texto": "200",
    "salario_max": 3872.27,
@@ -4630,7 +4601,7 @@
     "RETIFICAÇÃO Nº 02 AO EDITAL Nº 01/2026"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-30",
+   "detalhado_em": "2027-01-02",
    "tags": [
     "RJ",
     "Medio",
@@ -8174,43 +8145,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de São João do Paraíso",
-   "titulo": "Prefeitura de São João do Paraíso - MG prorroga inscrições de processo seletivo para a Educação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-paraiso-mg-prorroga-inscricoes-de-processo-seletivo-para-a-educacao",
-   "vagas": null,
-   "vagas_texto": "Cadastro reserva",
-   "salario_max": 3078.37,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2027-01-01",
-   "inscricao_texto": "Prorrogado até 01/01/2027",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "mg"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026",
-    "RETIFICAÇÃO 01/2026 DO EDITAL Nº 001/2026-SME",
-    "RETIFICAÇÃO 02/2026 DO EDITAL Nº 001/2026-SME",
-    "RETIFICAÇÃO 03/2026 DO EDITAL Nº 001/2026-SME"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2027-01-02",
-   "tags": [
-    "MG",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Educacao",
-    "Prefeitura",
-    "Temporario"
-   ]
-  },
-  {
    "orgao": "Prefeitura de São José do Divino",
    "titulo": "Prefeitura de São José do Divino - MG abre concurso público para diversos cargos",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-do-divino-mg-abre-concurso-publico-para-diversos-cargos",
@@ -8583,6 +8517,40 @@
     "Superior",
     "Educacao",
     "Prefeitura"
+   ]
+  },
+  {
+   "orgao": "Secretaria Municipal de Educação de Veredinha",
+   "titulo": "Prefeitura de Veredinha - MG abre processo seletivo para cadastro de reserva na educação",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veredinha-mg-abre-processo-seletivo-para-cadastro-de-reserva-na-educacao",
+   "vagas": null,
+   "vagas_texto": "Cadastro reserva",
+   "salario_max": 3078.37,
+   "cargos": "Vários Cargos",
+   "escolaridade": "Fundamental / Médio / Superior",
+   "status": "aberto",
+   "inscricao_inicio": "2027-01-04",
+   "inscricao_fim": "2027-01-10",
+   "inscricao_texto": "04 a 10/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "mg"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 04"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-02",
+   "tags": [
+    "MG",
+    "Fundamental",
+    "Medio",
+    "Superior",
+    "Educacao",
+    "Prefeitura",
+    "Temporario"
    ]
   },
   {
@@ -13004,6 +12972,97 @@
     "SC",
     "Superior",
     "Educacao",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "FEBE - Fundação Educacional de Brusque",
+   "titulo": "FEBE - SC abre processo seletivo para o cargo de auxiliar de apoio operacional",
+   "link": "https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-apoio-operacional",
+   "vagas": 8,
+   "vagas_texto": "8",
+   "salario_max": null,
+   "cargos": "Auxiliar de Apoio Operacional",
+   "escolaridade": "Ensino Médio",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-04-01",
+   "inscricao_texto": "01/04/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 53/2026",
+    "1º TERMO ADITIVO AO EDITAL Nº 53/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-02",
+   "tags": [
+    "SC",
+    "Medio",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "FEBE - Fundação Educacional de Brusque",
+   "titulo": "FEBE - SC abre processo seletivo para o cargo de auxiliar de manutenção II",
+   "link": "https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-o-cargo-de-auxiliar-de-manutencao-ii",
+   "vagas": 3,
+   "vagas_texto": "3",
+   "salario_max": null,
+   "cargos": "Auxiliar de Manutenção II",
+   "escolaridade": "Médio Incompleto",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-05-05",
+   "inscricao_texto": "05/05/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 59/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-02",
+   "tags": [
+    "SC",
+    "Medio",
+    "Temporario"
+   ]
+  },
+  {
+   "orgao": "FEBE - Fundação Educacional de Brusque",
+   "titulo": "Fundação Educacional de Brusque - SC abre processo seletivo para 10 vagas no nível fundamental",
+   "link": "https://www.pciconcursos.com.br/noticias/fundacao-educacional-de-brusque-sc-abre-processo-seletivo-para-10-vagas-no-nivel-fundamental",
+   "vagas": 10,
+   "vagas_texto": "10",
+   "salario_max": null,
+   "cargos": "Auxiliar de Conservação e Limpeza I",
+   "escolaridade": "Alfabetizado / Fundamental Incompleto",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-05-12",
+   "inscricao_texto": "12/05/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "sc"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 60/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-02",
+   "tags": [
+    "SC",
+    "Fundamental",
     "Temporario"
    ]
   },
@@ -18767,8 +18826,8 @@
   },
   {
    "orgao": "Prefeitura de São Miguel dos Milagres",
-   "titulo": "Prefeitura de São Miguel dos Milagres - AL retifica concurso público para diversos cargos",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-retifica-concurso-publico-para-diversos-cargos",
+   "titulo": "Prefeitura de São Miguel dos Milagres - AL reabre inscrições de concurso público",
+   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-dos-milagres-al-reabre-inscricoes-de-concurso-publico",
    "vagas": 231,
    "vagas_texto": "231",
    "salario_max": 10000.0,
@@ -18776,8 +18835,8 @@
    "escolaridade": "Fundamental / Médio / Técnico / Superior",
    "status": "aberto",
    "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-23",
-   "inscricao_texto": "23/12/2026",
+   "inscricao_fim": "2027-01-14",
+   "inscricao_texto": "Reaberto até 14/01/2027",
    "publicado": null,
    "nacional": false,
    "ufs": [
@@ -18786,10 +18845,11 @@
    "fonte": "pci",
    "editais": [
     "EDITAL Nº 01/2026",
-    "EDITAL Nº 01/2026 - RETIFICADO EM 21/12/2026"
+    "EDITAL Nº 01/2026 - RETIFICADO EM 21/12/2026",
+    "EDITAL Nº 01/2026 - 4ª RETIFICAÇÃO (29/12/2026)"
    ],
    "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
+   "detalhado_em": "2027-01-02",
    "tags": [
     "AL",
     "Fundamental",
@@ -19548,39 +19608,6 @@
    ]
   },
   {
-   "orgao": "Prefeitura de Boa Viagem",
-   "titulo": "Prefeitura de Boa Viagem - CE abre concurso público com vagas para diversas áreas de atuação",
-   "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-viagem-ce-abre-concurso-publico-com-vagas-para-diversas-areas-de-atuacao",
-   "vagas": 1001,
-   "vagas_texto": "1001",
-   "salario_max": 14718.92,
-   "cargos": "Vários Cargos",
-   "escolaridade": "Fundamental / Médio / Superior",
-   "status": "aberto",
-   "inscricao_inicio": null,
-   "inscricao_fim": "2026-12-17",
-   "inscricao_texto": "Prorrogado até 17/12/2026",
-   "publicado": null,
-   "nacional": false,
-   "ufs": [
-    "ce"
-   ],
-   "fonte": "pci",
-   "editais": [
-    "EDITAL Nº 001/2026",
-    "ADITIVO Nº 01 AO EDITAL Nº 001/2026"
-   ],
-   "links_oficiais": [],
-   "detalhado_em": "2026-12-31",
-   "tags": [
-    "CE",
-    "Fundamental",
-    "Medio",
-    "Superior",
-    "Prefeitura"
-   ]
-  },
-  {
    "orgao": "Prefeitura de Cariús",
    "titulo": "Prefeitura de Cariús - CE abre seleção para Banco de Gestores Escolares",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-carius-ce-abre-selecao-para-banco-de-gestores-escolares",
@@ -19746,7 +19773,7 @@
    "titulo": "Prefeitura de Itapajé - CE abre seleção com salários de até R$ 2.565,32",
    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapaje-ce-abre-selecao-com-salarios-de-ate-2565",
    "vagas": null,
-   "vagas_texto": "Várias",
+   "vagas_texto": "Cadastro reserva",
    "salario_max": 2565.32,
    "cargos": "Motorista D, Professor de Educação Básica",
    "escolaridade": "Fundamental / Superior Incompleto / Superior",
@@ -20540,6 +20567,34 @@
     "Medio",
     "Superior",
     "Juridico"
+   ]
+  },
+  {
+   "orgao": "FUNESC - Fundação Espaço Cultural da Paraíba",
+   "titulo": "FUNESC - PB abre seleção para monitores bolsistas com remuneração de até R$ 2.000",
+   "link": "https://www.pciconcursos.com.br/noticias/funesc-pb-abre-selecao-para-monitores-bolsistas-com-remuneracao-de-ate-2000",
+   "vagas": 7,
+   "vagas_texto": "7",
+   "salario_max": 2000.0,
+   "cargos": "Monitor",
+   "escolaridade": "Não informada",
+   "status": "aberto",
+   "inscricao_inicio": null,
+   "inscricao_fim": "2027-01-17",
+   "inscricao_texto": "17/01/2027",
+   "publicado": null,
+   "nacional": false,
+   "ufs": [
+    "pb"
+   ],
+   "fonte": "pci",
+   "editais": [
+    "EDITAL Nº 16/2026"
+   ],
+   "links_oficiais": [],
+   "detalhado_em": "2027-01-02",
+   "tags": [
+    "PB"
    ]
   },
   {
